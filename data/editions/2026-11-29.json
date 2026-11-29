@@ -1,0 +1,546 @@
+{
+  "date": "2026-11-29",
+  "headline": {
+    "es": "GTA 6 escala hacia el top de ventas históricas y el caso MindsEye llega a los tribunales británicos",
+    "en": "GTA 6 climbs the all-time sales charts as the MindsEye case reaches British courts"
+  },
+  "intro": {
+    "es": "Un fin de semana tranquilo: GTA 6 sigue sumando cifras, Path of Exile 2 mira a Switch 2 y Build a Rocket Boy defiende en el juzgado su versión del fracaso de MindsEye.",
+    "en": "A quiet weekend: GTA 6 keeps stacking up numbers, Path of Exile 2 eyes Switch 2 and Build a Rocket Boy argues its version of MindsEye's failure in court."
+  },
+  "stories": [
+    {
+      "id": "gta-6-32-millones-primer-dia-estimacion-13-mas-vendido",
+      "category": "juegos",
+      "title": {
+        "es": "GTA 6 ya aspiraría al puesto 13 de los juegos más vendidos de la historia, según una estimación",
+        "en": "GTA 6 would already rank 13th among the best-selling games ever, per an estimate"
+      },
+      "dek": {
+        "es": "Rockstar habla de más de 32 millones de copias el primer día; la proyección semanal de Alinea Analytics no es oficial.",
+        "en": "Rockstar cites more than 32 million copies on day one; Alinea Analytics' weekly projection is unofficial."
+      },
+      "why": {
+        "es": "Los datos oficiales del primer día y las estimaciones de la primera semana no tienen el mismo peso, y conviene no confundirlos.",
+        "en": "Official day-one figures and first-week estimates carry different weight and should not be mixed up."
+      },
+      "image": {
+        "url": "https://i.ytimg.com/vi/VQRLujxTm3c/maxresdefault.jpg",
+        "thumb": "https://i.ytimg.com/vi/VQRLujxTm3c/maxresdefault.jpg",
+        "credit": "Rockstar Games / YouTube",
+        "creditUrl": "https://www.youtube.com/watch?v=VQRLujxTm3c"
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-estaria-a-puertas-top-10-videojuegos-vendidos-historia-apenas-semana-mercado"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026331032/gta-6-ya-habria-vendido-53-millones-de-copias-en-una-semana-y-generado-4700-millones-de-dolares/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según 3DJuegos, Rockstar comunicó cifras oficiales para el primer día de GTA 6: más de 32 millones de copias vendidas y cerca de 3.800 millones de dólares de ingresos. A partir de ahí, Alinea Analytics proyecta unos 53 millones de copias y 4.700 millones en la primera semana, un dato que no es oficial.",
+          "De confirmarse, el juego se colocaría en el puesto 13 de la lista histórica, por delante de Animal Crossing: New Horizons (50,63 millones) y de Cyberpunk 2077 (40 millones), pero aún por detrás de Skyrim, The Witcher 3 o Terraria, con más de 60 millones cada uno. El medio añade que unos 7 millones de jugadores han superado las 50 horas; la versión de PC y el multijugador aún no han salido."
+        ],
+        "en": [
+          "According to 3DJuegos, Rockstar released official day-one figures for GTA 6: more than 32 million copies sold and close to $3.8 billion in revenue. From there, Alinea Analytics projects about 53 million copies and $4.7 billion for the first week, a figure that is not official.",
+          "If confirmed, the game would sit 13th on the all-time list, ahead of Animal Crossing: New Horizons (50.63 million) and Cyberpunk 2077 (40 million), but still behind Skyrim, The Witcher 3 or Terraria, each above 60 million. The outlet adds that around 7 million players have passed 50 hours; the PC version and multiplayer have not launched yet."
+        ]
+      }
+    },
+    {
+      "id": "gta-6-xbox-one-nube-digital-foundry-latencia",
+      "category": "xbox",
+      "title": {
+        "es": "GTA 6 en Xbox One mediante la nube: Digital Foundry dice que funciona mejor de lo esperado",
+        "en": "GTA 6 on Xbox One via the cloud: Digital Foundry says it works better than expected"
+      },
+      "dek": {
+        "es": "La opción de streaming, disponible desde el 19 de noviembre, ejecuta la versión de Series S en los servidores de Microsoft.",
+        "en": "The streaming option, available since November 19, runs the Series S version on Microsoft's servers."
+      },
+      "why": {
+        "es": "Quien aún tiene una Xbox One puede jugar sin cambiar de consola, aunque el resultado depende de la conexión.",
+        "en": "Anyone still on an Xbox One can play without upgrading, though results depend on the connection."
+      },
+      "image": {
+        "url": "https://i.ytimg.com/vi/VQRLujxTm3c/maxresdefault.jpg",
+        "thumb": "https://i.ytimg.com/vi/VQRLujxTm3c/maxresdefault.jpg",
+        "credit": "Rockstar Games / YouTube",
+        "creditUrl": "https://www.youtube.com/watch?v=VQRLujxTm3c"
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/xbox-one/noticias/digital-foundry-pone-a-prueba-gta-6-xbox-one-gracias-a-nube-microsoft-resultado-mejor-esperado"
+        },
+        {
+          "name": "Windows Central",
+          "url": "https://www.windowscentral.com/gaming/xbox/gta-6-on-xbox-one-through-xbox-cloud-gaming-is-a-lot-better-than-you-might-have-thought-it-would-be"
+        }
+      ],
+      "body": {
+        "es": [
+          "Desde el 19 de noviembre, quienes han comprado GTA 6 pueden jugarlo en Xbox One a través de Xbox Cloud Gaming, sin instalarlo: el juego se ejecuta con los ajustes de Xbox Series S en los servidores de Microsoft. Digital Foundry lo probó en una Xbox One S con mando por cable y fibra.",
+          "Según 3DJuegos, la latencia de entrada fue de 184,5 ms en Xbox One S frente a 175,2 ms en Series S nativa, una diferencia de 9,3 ms que consideran imperceptible. Como pegas, la imagen pierde algo de nitidez por la compresión y el ritmo de fotogramas es irregular. Windows Central también lo describe como una experiencia mejor de lo que cabría esperar."
+        ],
+        "en": [
+          "Since November 19, anyone who has bought GTA 6 can play it on Xbox One through Xbox Cloud Gaming without installing it: the game runs at Xbox Series S settings on Microsoft's servers. Digital Foundry tested it on an Xbox One S with a wired controller and fibre internet.",
+          "According to 3DJuegos, input latency was 184.5 ms on Xbox One S versus 175.2 ms on a native Series S, a 9.3 ms gap it calls imperceptible. On the downside, the image loses some sharpness to compression and frame pacing is uneven. Windows Central likewise describes the experience as better than you might expect."
+        ]
+      }
+    },
+    {
+      "id": "build-a-rocket-boy-mindseye-high-court-cyberboi-saboteadores",
+      "category": "industria",
+      "title": {
+        "es": "Build a Rocket Boy lleva a los tribunales a los supuestos «saboteadores» de MindsEye",
+        "en": "Build a Rocket Boy takes alleged MindsEye \"saboteurs\" to court"
+      },
+      "dek": {
+        "es": "Un YouTuber demandado asegura que perderá su casa; las acusaciones de la empresa no están probadas.",
+        "en": "A YouTuber being sued says he will lose his home; the company's allegations are unproven."
+      },
+      "why": {
+        "es": "El caso mezcla las deudas de una desarrolladora en administración con acusaciones de sabotaje que ningún tribunal ha confirmado.",
+        "en": "The case mixes the debts of a developer in administration with sabotage claims no court has confirmed."
+      },
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/build-a-rocket-boy-takes-sabotuers-to-court/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/build-a-rocket-boy-youtuber/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Insider Gaming, Build a Rocket Boy, estudio de MindsEye que entró en administración con una deuda de 61,7 millones de libras, ha acudido a la High Court de Inglaterra y Gales contra Ritual Network «y otros». La audiencia figuraba para el 26 y 27 de noviembre. El co-CEO Mark Gerhard afirmó en llamadas internas que una gran empresa estadounidense pagó un millón de euros para sabotear el juego; son declaraciones suyas, sin verificación independiente.",
+          "El YouTuber británico Cyberboi, uno de los demandados, niega las acusaciones y dice que una orden de agosto permitió copiar sus dispositivos. Asegura que perderá su casa aunque gane y que no espera resolución hasta enero. Ni Build a Rocket Boy ni Ritual Network respondieron al medio."
+        ],
+        "en": [
+          "According to Insider Gaming, Build a Rocket Boy, MindsEye's studio, which entered administration with £61.7 million in debt, has gone to the High Court in England and Wales against Ritual Network \"and others\". The hearing was listed for November 26 and 27. Co-CEO Mark Gerhard claimed in internal calls that a large US company paid €1 million to sabotage the game; these are his statements, not independently verified.",
+          "British YouTuber Cyberboi, one of the defendants, denies the allegations and says an August order let his devices be copied. He says he will lose his home even if he wins and expects no ruling until January. Neither Build a Rocket Boy nor Ritual Network responded to the outlet."
+        ]
+      }
+    },
+    {
+      "id": "path-of-exile-2-switch-2-grinding-gear-games-nintendo",
+      "category": "nintendo",
+      "title": {
+        "es": "Path of Exile 2 no está en desarrollo para Switch 2, según sus creadores",
+        "en": "Path of Exile 2 is not in development for Switch 2, its creators say"
+      },
+      "dek": {
+        "es": "Grinding Gear Games apunta a la plataforma online de Nintendo como obstáculo y no descarta una versión futura.",
+        "en": "Grinding Gear Games points to Nintendo's online platform as the obstacle and does not rule out a future version."
+      },
+      "why": {
+        "es": "El lanzamiento 1.0 llega el 11 de diciembre a PC, PS5 y Xbox Series; Switch 2 queda por ahora fuera.",
+        "en": "The 1.0 launch arrives December 11 on PC, PS5 and Xbox Series; Switch 2 is left out for now."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/capsule_616x353.jpg",
+        "credit": "Grinding Gear Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2694490/"
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026332012/los-desarrolladores-de-path-of-exile-2-quieren-llevarlo-a-switch-2-pero-depende-de-nintendo/"
+        },
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/news/18206-path-exile-2-nintendo-switch-2-no-plans-grinding-gear-games-at-the-moment-interview"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Vandal, el director Jonathan Rogers explica que una versión para Switch 2 no está en desarrollo y que el principal problema es la plataforma online de Nintendo, incompatible por ahora con juegos de servicio en vivo como Path of Exile. Lo resume como «más un problema de plataforma que de voluntad» y dice que Nintendo les ha asegurado que quiere mejorar en ese aspecto.",
+          "El estudio ha optimizado el juego para Steam Deck, donde ya está verificado, con mejoras de CPU que también ayudarían en consolas, y adaptó la interfaz a portátiles. RPG Site ya recogió en 2025 que Switch 2 no estaba en sus planes. La versión 1.0 será free-to-play, con microtransacciones que no afectan a la jugabilidad, y saldrá el 11 de diciembre."
+        ],
+        "en": [
+          "According to Vandal, director Jonathan Rogers says a Switch 2 version is not in development and the main obstacle is Nintendo's online platform, currently incompatible with live-service games like Path of Exile. He frames it as \"more a platform problem than a matter of will\" and says Nintendo has assured the studio it wants to improve on this.",
+          "The studio has optimised the game for Steam Deck, where it is already verified, with CPU gains that would also help consoles, and adapted the interface for handhelds. RPG Site reported back in 2025 that Switch 2 was not in its plans. Version 1.0 will be free-to-play, with microtransactions that do not affect gameplay, and launches December 11."
+        ]
+      }
+    },
+    {
+      "id": "iron-man-motive-web-the-game-awards-especulacion",
+      "category": "playstation",
+      "title": {
+        "es": "Motive estrena web propia y alimenta la especulación sobre Iron Man en The Game Awards",
+        "en": "Motive launches its own website, fuelling speculation about Iron Man at The Game Awards"
+      },
+      "dek": {
+        "es": "Es una conjetura de los fans: nada confirma que el juego aparezca en la gala.",
+        "en": "It is fan conjecture: nothing confirms the game will appear at the show."
+      },
+      "why": {
+        "es": "Marvel's Iron Man sigue sin fecha de lanzamiento desde que el estudio confirmó un tráiler filtrado.",
+        "en": "Marvel's Iron Man still has no release date since the studio confirmed a leaked trailer."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026331012/hay-pistas-el-nuevo-juego-de-iron-man-podria-aparecer-en-the-game-awards-2026-por-primera-vez/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Seguidores del estudio han detectado una nueva página oficial de Motive, desarrolladora de Marvel's Iron Man, alojada en el sitio de EA. Push Square lo interpreta como señal de que podría haber novedades pronto, pero lo presenta como especulación.",
+          "El juego no tiene fecha de lanzamiento. A principios de año se filtró un tráiler interno que el estudio confirmó con un «nos vemos cuando estemos listos». Vandal ya recogía que los aficionados esperan verlo en The Game Awards 2026, sin confirmación alguna."
+        ],
+        "en": [
+          "Fans have spotted a new official page for Motive, developer of Marvel's Iron Man, hosted on EA's site. Push Square reads it as a sign news could come soon, but frames it as speculation.",
+          "The game has no release date. Earlier this year an internal trailer leaked and the studio confirmed it with a \"See you when we're ready\". Vandal had already noted fans hope to see it at The Game Awards 2026, with no confirmation."
+        ]
+      }
+    },
+    {
+      "id": "rayman-legends-retold-rayman-2-3-revival-ubisoft-milan",
+      "category": "juegos",
+      "title": {
+        "es": "Ubisoft no descarta revivir Rayman 2 y 3, pero no hay nada planeado",
+        "en": "Ubisoft doesn't rule out reviving Rayman 2 and 3, but nothing is planned"
+      },
+      "dek": {
+        "es": "El productor de la marca dice que mirará la reacción a Rayman Legends Retold, que sale el 3 de diciembre.",
+        "en": "The brand's producer says the team will watch the reaction to Rayman Legends Retold, out December 3."
+      },
+      "why": {
+        "es": "La acogida de Legends Retold puede marcar qué entregas clásicas de la saga vuelven después.",
+        "en": "Legends Retold's reception may decide which classic entries return next."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/5695af4956c0e3e17f714ebf531a99f412fda639/ss_5695af4956c0e3e17f714ebf531a99f412fda639.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg",
+        "credit": "Ubisoft / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4084710/"
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026332011/ubisoft-quiere-sentar-las-bases-del-futuro-de-rayman-con-su-nuevo-remake-y-poner-orden-en-el-universo-de-la-saga/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Loïc Gounon, productor de la marca Rayman y director creativo de Rayman Legends Retold, dijo a Nintendo Everything, según Nintendo Life, que Rayman 2: The Great Escape y Rayman 3 podrían recibir algún día un remaster o remake, pero que «no está planeado por ahora». El equipo quiere ver primero cómo reaccionan los fans a Legends Retold.",
+          "Vandal añade que Legends Retold llega el 3 de diciembre a PS5, Xbox Series, Switch 2 y PC, y que Ubisoft Milan pretende construir una mitología más coherente y dar más peso a la narrativa en futuros juegos de la saga."
+        ],
+        "en": [
+          "Loïc Gounon, producer of the Rayman brand and creative director of Rayman Legends Retold, told Nintendo Everything, per Nintendo Life, that Rayman 2: The Great Escape and Rayman 3 could get a remaster or remake someday, but it is \"not planned as of now\". The team wants to see how fans react to Legends Retold first.",
+          "Vandal adds that Legends Retold launches December 3 on PS5, Xbox Series, Switch 2 and PC, and that Ubisoft Milan aims to build a more coherent mythology and give narrative more weight in future games in the series."
+        ]
+      }
+    },
+    {
+      "id": "eminence-in-shadow-phantom-echoes-13-mayo-2027",
+      "category": "juegos",
+      "title": {
+        "es": "The Eminence in Shadow: Phantom Echoes saldrá el 13 de mayo de 2027",
+        "en": "The Eminence in Shadow: Phantom Echoes launches May 13, 2027"
+      },
+      "dek": {
+        "es": "El roguelite de acción de Team Caravan llegará a PS5, Switch 2 y PC.",
+        "en": "Team Caravan's action roguelite is coming to PS5, Switch 2 and PC."
+      },
+      "why": {
+        "es": "Suma otro título basado en una franquicia de anime a la ventana de lanzamientos de la primavera de 2027.",
+        "en": "It adds another anime-franchise tie-in to the spring 2027 release window."
+      },
+      "image": {
+        "url": "https://i.ytimg.com/vi/F6-8-Re1pCw/maxresdefault.jpg",
+        "thumb": "https://i.ytimg.com/vi/F6-8-Re1pCw/maxresdefault.jpg",
+        "credit": "PlayStation / YouTube",
+        "creditUrl": "https://www.youtube.com/watch?v=F6-8-Re1pCw"
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027"
+        },
+        {
+          "name": "YouTube · PlayStation",
+          "url": "https://www.youtube.com/watch?v=F6-8-Re1pCw"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Gematsu, The Eminence in Shadow: Phantom Echoes llegará el 13 de mayo de 2027 a PS5, Switch 2 y PC (Steam y Epic Games Store). Lo desarrolla Team Caravan y lo editan Aiming, NIS America y Clouded Leopard Entertainment.",
+          "Es un roguelite de acción. El canal oficial de PlayStation publicó el tráiler de fecha de lanzamiento y señala que las reservas en PS5 abren hoy."
+        ],
+        "en": [
+          "According to Gematsu, The Eminence in Shadow: Phantom Echoes launches May 13, 2027 on PS5, Switch 2 and PC (Steam and Epic Games Store). It is developed by Team Caravan and published by Aiming, NIS America and Clouded Leopard Entertainment.",
+          "It is an action roguelite. PlayStation's official channel posted the release date trailer and says PS5 pre-orders open today."
+        ]
+      }
+    },
+    {
+      "id": "skull-and-bones-demanda-cuadruple-a-retirada-ubisoft",
+      "category": "industria",
+      "title": {
+        "es": "La demanda por llamar «cuádruple A» a Skull and Bones se retiró sin sentencia",
+        "en": "The lawsuit over calling Skull and Bones \"quadruple-A\" was withdrawn without a ruling"
+      },
+      "dek": {
+        "es": "El titular de 3DJuegos habla de victoria de Ubisoft, pero el texto indica que el demandante desistió.",
+        "en": "3DJuegos' headline speaks of a Ubisoft win, but the text says the plaintiff dropped the case."
+      },
+      "why": {
+        "es": "Al no haber sentencia, no hay precedente sobre si estas frases publicitarias son engañosas.",
+        "en": "With no ruling, there is no precedent on whether such marketing claims are misleading."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2853730/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2853730/capsule_616x353.jpg",
+        "credit": "Ubisoft / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2853730/"
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/skull-bones/noticias/ubisoft-se-vino-arriba-llamo-skull-and-bones-cuadruple-a-ha-ganado-su-demanda-publicidad-enganosa-excusa-surrealista"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según 3DJuegos, un jugador estadounidense, Jacob A. Himberger, demandó a Ubisoft en 2025 por publicidad engañosa: sostenía que las declaraciones de Yves Guillemot en febrero de 2024, que calificó el juego de «cuádruple A», infringían la ley de protección del consumidor de Kansas. La reclamación total era de al menos 10,95 millones de dólares.",
+          "Los abogados de Ubisoft respondieron que era «classic puffery», una exageración publicitaria habitual. El 26 de agosto el tribunal trasladó el caso a California y en septiembre el demandante retiró la demanda, por lo que no hubo fallo sobre el fondo, pese a lo que sugiere el titular original."
+        ],
+        "en": [
+          "According to 3DJuegos, a US player, Jacob A. Himberger, sued Ubisoft in 2025 for misleading advertising, arguing that Yves Guillemot's February 2024 remarks calling the game \"quadruple-A\" violated Kansas consumer protection law. The total claim was at least $10.95 million.",
+          "Ubisoft's lawyers answered that it was \"classic puffery\", ordinary marketing exaggeration. On August 26 the court moved the case to California and in September the plaintiff withdrew the suit, so there was no ruling on the merits, despite what the original headline suggests."
+        ]
+      }
+    },
+    {
+      "id": "infinity-ward-call-of-duty-medieval-prototipo-kurosaki",
+      "category": "juegos",
+      "title": {
+        "es": "Infinity Ward llegó a prototipar un Call of Duty medieval, según Taylor Kurosaki",
+        "en": "Infinity Ward prototyped a medieval Call of Duty, says Taylor Kurosaki"
+      },
+      "dek": {
+        "es": "El exdirector cuenta que el protagonista era un caballero con espada; no explica por qué se descartó.",
+        "en": "The former director says the lead was a sword-wielding knight; he does not say why it was dropped."
+      },
+      "why": {
+        "es": "Kurosaki defiende que lo esencial de la saga es la historia de guerra, no las armas de fuego modernas.",
+        "en": "Kurosaki argues the series' core is a war story, not modern firearms."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026332004/casi-tuvimos-un-call-of-duty-medieval-con-espadas-si-es-de-guerra-puede-ser-call-of-duty/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Taylor Kurosaki, antiguo director y guionista de Infinity Ward y codirector de Call of Duty: Infinite Warfare, reveló en una entrevista con PC Gamer, según Vandal, que el estudio desarrolló un prototipo de Call of Duty ambientado en la Edad Media y protagonizado por un caballero con espada.",
+          "El artículo no precisa cuándo se hizo ni por qué se abandonó. Kurosaki sostiene que la saga no tiene por qué ligarse a conflictos modernos: para él lo importante es que cuente una historia de guerra."
+        ],
+        "en": [
+          "Taylor Kurosaki, a former Infinity Ward director and writer and co-director of Call of Duty: Infinite Warfare, revealed in an interview with PC Gamer, per Vandal, that the studio built a prototype of a Call of Duty set in the Middle Ages and starring a sword-wielding knight.",
+          "The article does not say when it was made or why it was abandoned. Kurosaki argues the series need not be tied to modern conflicts: what matters to him is that it tells a war story."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Rockstar admite que algunos jugadores podrían «rechazar» el sistema de moralidad de GTA 6; Rob Nelson dice que está pensado para quien decida usarlo.",
+        "en": "Rockstar admits some players might \"reject\" GTA 6's morality system; Rob Nelson says it is designed for those who choose to engage with it."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/"
+      }
+    },
+    {
+      "text": {
+        "es": "Un desarrollador de GTA 6 ha homenajeado a su madre fallecida en un monumento del juego dedicado a seres queridos de miembros del equipo.",
+        "en": "A GTA 6 developer has honoured their late mother on an in-game memorial dedicated to loved ones of team members."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026332005/un-desarrollador-de-gta-6-homenajea-a-su-madre-fallecida-dentro-del-juego-estoy-muy-agradecido/"
+      }
+    },
+    {
+      "text": {
+        "es": "Nueve días tras el lanzamiento, un jugador ya ha completado al 100 % el logro «Mythic» de GTA 6 en Xbox.",
+        "en": "Nine days after launch, one player has already fully completed GTA 6's Mythic achievement on Xbox."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/gta-6-mythic-achievement-unlocked/"
+      }
+    },
+    {
+      "text": {
+        "es": "Una patente de Sony describe un collar que sopla aire sobre el cuello para aumentar la inmersión; una patente no implica producto.",
+        "en": "A Sony patent describes a collar that blows air on the neck for added immersion; a patent does not mean a product."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026332010/la-ultima-y-loca-patente-de-sony-un-collar-que-echa-aire-en-el-cuello-para-dar-mas-inmersion/"
+      }
+    },
+    {
+      "text": {
+        "es": "Un antiguo desarrollador de id Software dice que el Doom 4 cancelado era «un juego divertido», pero que tenía un gran problema: «no era Doom».",
+        "en": "A former id Software developer says the cancelled Doom 4 was \"actually a fun game\" but had one big problem: \"it's not Doom\"."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/"
+      }
+    },
+    {
+      "text": {
+        "es": "Ginuwine publica un juego de beat-em-up hecho con IA sobre colarse en Sony para recuperar sus másters; Kotaku lo ve lejos de Streets of Rage.",
+        "en": "Ginuwine releases an AI-made beat-'em-up about breaking into Sony to steal back his masters; Kotaku says it is no Streets of Rage."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584"
+      }
+    },
+    {
+      "text": {
+        "es": "La banda sonora de Tomodachi Life: Living the Dream ya está en Nintendo Music.",
+        "en": "Tomodachi Life: Living the Dream's soundtrack has been added to Nintendo Music."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/11/tomodachi-life-living-the-dream-soundtrack-added-to-nintendo-music-heres-every-song-included"
+      }
+    },
+    {
+      "text": {
+        "es": "Splatoon 3 recibe la actualización 12.0.1; Nintendo Life publica las notas del parche.",
+        "en": "Splatoon 3 gets update 12.0.1; Nintendo Life has posted the patch notes."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/11/splatoon-3-version-12-0-1-update-out-now-here-are-the-patch-notes"
+      }
+    },
+    {
+      "text": {
+        "es": "Doki Doki Literature Club llega a Fortnite, según el canal oficial de PlayStation.",
+        "en": "Doki Doki Literature Club arrives in Fortnite, per PlayStation's official channel."
+      },
+      "source": {
+        "name": "YouTube · PlayStation",
+        "url": "https://www.youtube.com/watch?v=uY-6-pMJwLw"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Subnautica 2 «Tar Trek»",
+      "platforms": "PC, Xbox Series",
+      "note": {
+        "es": "Actualización el 1 de diciembre",
+        "en": "Update on December 1"
+      },
+      "url": "https://vandal.elespanol.com/noticia/2026331029/subnautica-2-recibira-su-mayor-actualizacion-hasta-la-fecha-la-semana-que-viene-con-nuevas-zonas-y-criaturas/"
+    },
+    {
+      "title": "Dragon Quest Monsters: El reino marchito",
+      "platforms": "PS5, Xbox, Switch 2, Switch, PC",
+      "note": {
+        "es": "3 de diciembre",
+        "en": "December 3"
+      },
+      "url": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/"
+    },
+    {
+      "title": "Rayman Legends Retold",
+      "platforms": "PS5, Xbox Series, Switch 2, PC",
+      "note": {
+        "es": "3 de diciembre",
+        "en": "December 3"
+      },
+      "url": "https://vandal.elespanol.com/noticia/2026332011/ubisoft-quiere-sentar-las-bases-del-futuro-de-rayman-con-su-nuevo-remake-y-poner-orden-en-el-universo-de-la-saga/"
+    },
+    {
+      "title": "Hollow Knight: Silksong – Sea of Sorrow",
+      "platforms": "PC, consolas",
+      "note": {
+        "es": "11 de diciembre, gratis",
+        "en": "December 11, free"
+      },
+      "url": "https://www.gematsu.com/2026/11/hollow-knight-silksong-free-expansion-sea-of-sorrow-launches-december-11"
+    },
+    {
+      "title": "Path of Exile 2 (1.0)",
+      "platforms": "PC, PS5, Xbox Series",
+      "note": {
+        "es": "11 de diciembre, free-to-play",
+        "en": "December 11, free-to-play"
+      },
+      "url": "https://vandal.elespanol.com/noticia/2026332012/los-desarrolladores-de-path-of-exile-2-quieren-llevarlo-a-switch-2-pero-depende-de-nintendo/"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "El YouTuber Cyberboi dice que perderá su casa por la demanda de Build a Rocket Boy, y la comunidad sigue de cerca el caso MindsEye.",
+        "en": "YouTuber Cyberboi says he will lose his home over Build a Rocket Boy's lawsuit, and the community is following the MindsEye case closely."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/build-a-rocket-boy-youtuber/"
+      }
+    },
+    {
+      "text": {
+        "es": "Los fans debaten si el sistema de moralidad de GTA 6 cambia lo que puede ser la saga.",
+        "en": "Fans debate whether GTA 6's morality system changes what the series can be."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/"
+      }
+    },
+    {
+      "text": {
+        "es": "El juego de Ginuwine hecho con IA reabre el debate sobre la IA generativa en los videojuegos.",
+        "en": "Ginuwine's AI-made game reopens the debate over generative AI in games."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584"
+      }
+    }
+  ],
+  "steam": [
+    { "name": "Cyberpunk 2077", "url": "https://store.steampowered.com/app/1091500/" },
+    { "name": "Red Dead Redemption 2", "url": "https://store.steampowered.com/app/1174180/" },
+    { "name": "Cyberpunk 2077: Ultimate Edition", "url": "https://store.steampowered.com/app/32470/" },
+    { "name": "EA SPORTS FC™ 27", "url": "https://store.steampowered.com/app/4080220/" },
+    { "name": "Steam Machine", "url": "https://store.steampowered.com/app/4165910/" },
+    { "name": "Cyberpunk 2077: Phantom Liberty", "url": "https://store.steampowered.com/app/2138330/" },
+    { "name": "Warhammer 40,000: Dawn of War IV Commander Edition", "url": "https://store.steampowered.com/app/1624417/" },
+    { "name": "Steam Deck", "url": "https://store.steampowered.com/app/1675200/" }
+  ]
+}
