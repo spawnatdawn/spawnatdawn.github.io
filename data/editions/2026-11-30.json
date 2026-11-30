@@ -1,0 +1,659 @@
+{
+  "date": "2026-11-30",
+  "headline": {
+    "es": "Todd Howard asegura que Elder Scrolls 6 está en plena producción y Rayman Legends Retold afina su estreno",
+    "en": "Todd Howard says Elder Scrolls 6 is in full production as Rayman Legends Retold nears launch"
+  },
+  "intro": {
+    "es": "Un lunes de pocas novedades: Bethesda deja ver el ritmo de Sentinel, Ubisoft detalla la nueva historia de Rayman y SNK suma a Reina a Fatal Fury.",
+    "en": "A quiet Monday: Bethesda reveals Sentinel's pace, Ubisoft details Rayman's new story and SNK adds Reina to Fatal Fury."
+  },
+  "stories": [
+    {
+      "id": "elder-scrolls-6-sentinel-todd-howard-produccion-hammerfell",
+      "category": "juegos",
+      "title": {
+        "es": "Todd Howard: la mayor parte de Bethesda Game Studios trabaja ya en The Elder Scrolls 6: Sentinel",
+        "en": "Todd Howard: most of Bethesda Game Studios is now working on The Elder Scrolls 6: Sentinel"
+      },
+      "dek": {
+        "es": "En una entrevista con The Washington Post, Howard asegura que el desarrollo avanza «a buen ritmo», pero no da ventana de lanzamiento.",
+        "en": "In an interview with The Washington Post, Howard says development is moving at a \"really good clip\" but gives no release window."
+      },
+      "why": {
+        "es": "Es la señal más clara en meses de que el juego está en producción, aunque sigue sin fecha ni plataformas.",
+        "en": "It is the clearest sign in months that the game is in production, though it still has no date or platforms."
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Fallout_Series_activation_with_Walton_Goggins%2C_Todd_Howard%2C_Aaron_Moten%2C_and_Jonathan_Nolan_at_SXSW_2024_%282%29.jpg/1280px-Fallout_Series_activation_with_Walton_Goggins%2C_Todd_Howard%2C_Aaron_Moten%2C_and_Jonathan_Nolan_at_SXSW_2024_%282%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Fallout_Series_activation_with_Walton_Goggins%2C_Todd_Howard%2C_Aaron_Moten%2C_and_Jonathan_Nolan_at_SXSW_2024_%282%29.jpg/960px-Fallout_Series_activation_with_Walton_Goggins%2C_Todd_Howard%2C_Aaron_Moten%2C_and_Jonathan_Nolan_at_SXSW_2024_%282%29.jpg",
+        "credit": "Vbrunophotog / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Fallout_Series_activation_with_Walton_Goggins,_Todd_Howard,_Aaron_Moten,_and_Jonathan_Nolan_at_SXSW_2024_(2).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/elder-scrolls-6-sentinel-full-production/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-vi/noticias/mayor-parte-estudio-esta-trabajando-todd-howard-habla-desarrollo-the-elder-scrolls-6"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Todd Howard, director de Bethesda Game Studios, ha explicado en una entrevista con The Washington Post que la mayor parte del estudio trabaja en The Elder Scrolls 6: Sentinel y que el proyecto avanza «a muy buen ritmo». Según Insider Gaming, Howard dijo que el equipo trabaja en el juego a diario y que está contento con su aspecto.",
+          "El título, anunciado en 2018, se ambienta en Hammerfell tras los hechos de Skyrim, algo que según Howard el estudio sabía desde hacía mucho tiempo. Bethesda confirmó el subtítulo «Sentinel» este mes durante la celebración de su 40.º aniversario.",
+          "Howard no quiso dar una ventana de lanzamiento. Las fuentes recuerdan que el único material oficial sigue siendo el breve tráiler de 2018, y 3DJuegos apunta que el juego está, como mínimo, a un par de años de distancia."
+        ],
+        "en": [
+          "Todd Howard, head of Bethesda Game Studios, told The Washington Post that most of the studio is working on The Elder Scrolls 6: Sentinel and that the project is moving at a \"really good clip\". According to Insider Gaming, Howard said the team works on the game every day and is happy with how it looks.",
+          "The game, announced in 2018, is set in Hammerfell after the events of Skyrim, something Howard said the studio had known for a long time. Bethesda confirmed the \"Sentinel\" subtitle this month during its 40th anniversary celebration.",
+          "Howard declined to give a release window. The sources note that the only official footage remains the short 2018 teaser, and 3DJuegos says the game is at least a couple of years away."
+        ]
+      }
+    },
+    {
+      "id": "rayman-legends-retold-3-diciembre-nueva-historia-disfraces",
+      "category": "juegos",
+      "title": {
+        "es": "Rayman Legends Retold llega el 3 de diciembre con nueva historia, nuevo villano y disfraces por plataforma",
+        "en": "Rayman Legends Retold arrives December 3 with a new story, a new villain and platform-specific costumes"
+      },
+      "dek": {
+        "es": "Ubisoft Milan reconoce que la trama del original era un punto débil; el remake añade un final distinto y un sexto reino.",
+        "en": "Ubisoft Milan admits the original plot was a weak point; the remake adds a new ending and a sixth kingdom."
+      },
+      "why": {
+        "es": "Convierte el remake en algo más que un lavado gráfico y llega a la vez a PS5, Xbox Series, Switch 2 y PC.",
+        "en": "It makes the remake more than a visual refresh and it launches at once on PS5, Xbox Series, Switch 2 and PC."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/5695af4956c0e3e17f714ebf531a99f412fda639/ss_5695af4956c0e3e17f714ebf531a99f412fda639.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg",
+        "credit": "Ubisoft / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4084710/"
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026333012/ubisoft-reconoce-uno-de-los-puntos-debiles-de-rayman-legends-y-quiere-solucionarlo-con-su-ambicioso-remake/"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/this-weeks-japanese-game-releases-dragon-quest-monsters-the-withered-world-monster-hunter-wilds-for-switch-2-more"
+        }
+      ],
+      "body": {
+        "es": [
+          "Marco Renso, director de realización en Ubisoft Milan, explica a Vandal que el plataformas de 2013 tenía una narrativa floja, así que el remake incorpora una historia nueva con un villano principal distinto, que ha tomado el control de varios guardianes del reino, jefes finales del juego. El original terminaba sin una conclusión real y aquí habrá un final nuevo.",
+          "También se amplía el papel de Barbara, los cuatro héroes coinciden en las escenas y se suman cuatro niveles musicales, tramos a lomos de dragón y un sexto reino más oscuro. Sale el 3 de diciembre en PS5, Xbox Series, Switch 2 y PC.",
+          "Según Nintendo Life, cada plataforma tiene disfraz propio: un traje de Rabbids en Switch 2 (gratis la primera vez que se visita la tienda de Victor Velour), uno de Astro Bot en PlayStation y uno de Vortex en Xbox. Los trajes de Mario y Luigi de la versión de Wii U no volverán, según el director creativo Loïc Gounon."
+        ],
+        "en": [
+          "Marco Renso, realization director at Ubisoft Milan, told Vandal that the 2013 platformer had a weak narrative, so the remake brings a new story with a different main villain who has taken control of several kingdom guardians, the game's final bosses. The original ended without a real conclusion; this version gets a new ending.",
+          "Barbara's role is expanded, all four heroes appear together in cutscenes, and the game adds four musical levels, dragon-riding sections and a darker sixth kingdom. It launches December 3 on PS5, Xbox Series, Switch 2 and PC.",
+          "According to Nintendo Life, each platform gets its own costume: a Rabbids outfit on Switch 2 (free the first time you visit Victor Velour's shop), an Astro Bot suit on PlayStation and a Vortex outfit on Xbox. The Mario and Luigi costumes from the Wii U version will not return, said creative director Loïc Gounon."
+        ]
+      }
+    },
+    {
+      "id": "fatal-fury-city-of-the-wolves-reina-tekken-17-diciembre-temporada-4",
+      "category": "juegos",
+      "title": {
+        "es": "Reina, de Tekken, llega a Fatal Fury: City of the Wolves el 17 de diciembre y SNK anuncia la Temporada 4",
+        "en": "Tekken's Reina joins Fatal Fury: City of the Wolves on December 17 as SNK announces Season 4"
+      },
+      "dek": {
+        "es": "La luchadora cierra la tercera temporada de contenido; «Rise of the Eclipse» arrancará en enero de 2027.",
+        "en": "The fighter rounds out the third season of content; \"Rise of the Eclipse\" starts in January 2027."
+      },
+      "why": {
+        "es": "SNK sigue apostando por los cruces con otras sagas de lucha para alargar la vida del juego.",
+        "en": "SNK keeps betting on crossovers with other fighting series to extend the game's life."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2492040/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2492040/capsule_616x353.jpg",
+        "credit": "SNK CORPORATION / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2492040/"
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-announces-tekken-collab"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/nintendo-switch-2/fatal-fury-city-of-the-wolves-detalla-la-llegada-de-reina-de-tekken-y-mas/"
+        }
+      ],
+      "body": {
+        "es": [
+          "SNK ha confirmado que Reina, personaje de la serie Tekken, se incorporará a Fatal Fury: City of the Wolves el 17 de diciembre de 2026 como parte del contenido descargable de la tercera temporada. La compañía publicó este 29 de noviembre un segundo tráiler dedicado a la luchadora.",
+          "En la misma actualización se anuncia la Temporada 4, titulada «Rise of the Eclipse», que comenzará en enero de 2027 y cuyo primer luchador insinuado es Alfred. Por ahora no hay lista completa de personajes ni precio.",
+          "Según Gematsu, el juego está disponible en PS5, PS4, Xbox Series, Switch 2 y PC (Steam y Epic Games Store). Antes ya había recibido invitados de Street Fighter como Ken y Chun-Li."
+        ],
+        "en": [
+          "SNK has confirmed that Reina, a character from the Tekken series, will join Fatal Fury: City of the Wolves on December 17, 2026 as part of its third season of downloadable content. The company released a second trailer for the fighter on November 29.",
+          "The same update announces Season 4, titled \"Rise of the Eclipse\", which will begin in January 2027 with Alfred teased as the first new fighter. There is no full character list or pricing yet.",
+          "According to Gematsu, the game is available on PS5, PS4, Xbox Series, Switch 2 and PC (Steam and Epic Games Store). It previously received Street Fighter guests such as Ken and Chun-Li."
+        ]
+      }
+    },
+    {
+      "id": "you-are-empty-absolute-edition-steam-disputa-derechos-volchenko-zoom",
+      "category": "indie",
+      "title": {
+        "es": "You Are Empty: Absolute Edition, en el centro de una disputa de derechos entre su editora y uno de sus creadores",
+        "en": "You Are Empty: Absolute Edition caught in a rights dispute between its publisher and one of its creators"
+      },
+      "dek": {
+        "es": "Denis Volchenko afirma que el contrato de edición caducó en 2016; ZOOM Platform lo niega y habla de reclamaciones fraudulentas.",
+        "en": "Denis Volchenko says the publishing contract expired in 2016; ZOOM Platform denies it and calls the claims fraudulent."
+      },
+      "why": {
+        "es": "Muestra cómo una reclamación DMCA puede retirar un juego de Steam semanas mientras nadie aclara quién tiene los derechos.",
+        "en": "It shows how a DMCA claim can pull a game from Steam for weeks while nobody settles who holds the rights."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4760480/5a97edbecf9012ef114d62a09a29a1534fbc7440/ss_5a97edbecf9012ef114d62a09a29a1534fbc7440.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4760480/47b68109d87a169725e5735d9beb472970003b8e/header.jpg",
+        "credit": "Strategy First / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4760480/"
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/steam-temporarily-delists-cult-shooter-after-original-designer-demands-it-be-made-free-of-charge-2001001716"
+        },
+        {
+          "name": "iXBT Games",
+          "url": "https://ixbt.games/en/news/2026/11/11/iz-steam-udalili-you-are-empty-za-narusenie-avtorskix-prav-izdatel-otreagiroval-na-skandal.html"
+        },
+        {
+          "name": "GamingOnLinux",
+          "url": "https://gamingonlinux.com/2026/10/alternate-history-1950s-soviet-kyiv-shooter-you-are-empty-absolute-edition-released/"
+        }
+      ],
+      "body": {
+        "es": [
+          "You Are Empty, el shooter de culto de 2006 ambientado en una URSS alternativa de los años cincuenta, recibió en octubre una edición remasterizada para Steam por su 20.º aniversario. Denis Volchenko, director de arte del original, presentó el 10 de noviembre una reclamación DMCA y la ficha del juego desapareció de la tienda durante buena parte del mes.",
+          "Volchenko sostiene que ZOOM Platform no tiene derechos válidos para venderlo porque el contrato original expiró en 2016, y pide que el juego sea gratuito. El consejero delegado de ZOOM, Jordan Freeman, califica las acusaciones de infundadas y fraudulentas, y la empresa presentó una contranotificación.",
+          "Kotaku informa de que la página ha vuelto a Steam; otros medios difieren sobre su estado exacto. La disputa sigue sin resolverse y, según Kotaku, las pruebas públicas no aclaran quién tiene razón."
+        ],
+        "en": [
+          "You Are Empty, the 2006 cult shooter set in an alternate 1950s USSR, received a remastered Steam edition in October for its 20th anniversary. Denis Volchenko, the original's art director, filed a DMCA claim on November 10 and the game's page disappeared from the store for much of the month.",
+          "Volchenko argues that ZOOM Platform has no valid rights to sell it because the original contract expired in 2016, and wants the game to be free. ZOOM CEO Jordan Freeman calls the accusations baseless and fraudulent, and the company filed a counter-notice.",
+          "Kotaku reports the page is back on Steam; other outlets differ on its exact status. The dispute remains unresolved and, per Kotaku, the public evidence does not make clear who is right."
+        ]
+      }
+    },
+    {
+      "id": "casey-hudson-bioware-cierre-temia-pero-creia-eterno",
+      "category": "industria",
+      "title": {
+        "es": "Casey Hudson, sobre el cierre de BioWare: el miedo existía, pero creía que el estudio duraría para siempre",
+        "en": "Casey Hudson on BioWare's closure: the fear was there, but he thought the studio would last forever"
+      },
+      "dek": {
+        "es": "El creador del Mass Effect original lamenta el cierre del estudio, anunciado por EA el 21 de octubre, y la cancelación de Mass Effect 5.",
+        "en": "The creator of the original Mass Effect laments the studio's closure, announced by EA on October 21, and the cancellation of Mass Effect 5."
+      },
+      "why": {
+        "es": "El cierre de uno de los estudios de rol más queridos sigue generando reacciones y peticiones de fans a EA.",
+        "en": "The closure of one of the most beloved RPG studios keeps drawing reactions and fan petitions to EA."
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Bioware_founders.jpg/1280px-Bioware_founders.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Bioware_founders.jpg/960px-Bioware_founders.jpg",
+        "credit": "Richard Cabrera / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Bioware_founders.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026333001/un-exjefe-de-bioware-confiesa-el-temor-interno-al-cierre-aunque-penso-que-el-estudio-seria-eterno/"
+        },
+        {
+          "name": "GamesRadar",
+          "url": "https://www.gamesradar.com/games/mass-effect/former-mass-effect-and-star-wars-kotor-boss-calls-bioware-closure-sad-says-the-studios-legacy-will-live-on-through-those-who-were-part-of-it/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Casey Hudson, creador del Mass Effect original y antiguo responsable de BioWare, ha hablado del cierre del estudio. Según Vandal, reconoce que dentro de la compañía existía cierto temor a que algún día cerrara, pero confiaba en que duraría para siempre; dice que la realidad se vive de forma muy distinta a ese temor.",
+          "Hudson explica que volvió a BioWare en parte por el cariño que tenía al estudio y a sus compañeros, e intentó dejarlo preparado para durar. GamesRadar titula su reacción como «triste» y recoge que, en su opinión, el legado del estudio seguirá vivo a través de quienes formaron parte de él.",
+          "La desaparición de BioWare, anunciada por EA el 21 de octubre según medios como Critical Hits, supuso también el fin del desarrollo del próximo Mass Effect. Vandal añade que los fans han lanzado una campaña y una petición para que EA venda los derechos o produzca un nuevo juego."
+        ],
+        "en": [
+          "Casey Hudson, creator of the original Mass Effect and a former BioWare leader, has spoken about the studio's closure. According to Vandal, he admits there was some fear inside the company that it might one day close, but he trusted it would last forever; he says the reality feels very different from that fear.",
+          "Hudson explains he returned to BioWare partly out of affection for the studio and his colleagues, and tried to set it up to last. GamesRadar headlines his reaction as \"sad\" and reports his view that the studio's legacy will live on through the people who were part of it.",
+          "BioWare's shutdown, announced by EA on October 21 according to outlets such as Critical Hits, also ended development of the next Mass Effect. Vandal adds that fans have started a campaign and petition asking EA to sell the rights or produce a new game."
+        ]
+      }
+    },
+    {
+      "id": "carly-rae-jepsen-run-away-with-me-gta-6-late-in-life-gamer",
+      "category": "juegos",
+      "title": {
+        "es": "Carly Rae Jepsen dice que GTA 6 la convertirá en «jugadora tardía» tras el repunte de «Run Away With Me»",
+        "en": "Carly Rae Jepsen says GTA 6 will make her a \"late in life gamer\" after the \"Run Away With Me\" revival"
+      },
+      "dek": {
+        "es": "La canción de 2015 suena en una carrera de motos acuáticas del juego y ha vuelto a las listas, según Kotaku.",
+        "en": "The 2015 song plays in a jet ski race in the game and has returned to the charts, per Kotaku."
+      },
+      "why": {
+        "es": "Es un ejemplo del efecto que tiene la banda sonora de un gran lanzamiento sobre el catálogo musical.",
+        "en": "It shows the effect a major game's soundtrack can have on a back catalogue."
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Carly_Rae_Jepsen_at_Riverfest_Elora_2018.jpg/1280px-Carly_Rae_Jepsen_at_Riverfest_Elora_2018.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Carly_Rae_Jepsen_at_Riverfest_Elora_2018.jpg/960px-Carly_Rae_Jepsen_at_Riverfest_Elora_2018.jpg",
+        "credit": "Tabercil / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Carly_Rae_Jepsen_at_Riverfest_Elora_2018.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/singer-carly-rae-jepsen-says-grand-theft-auto-6-will-make-her-a-late-in-life-gamer-2001001693"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/im-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reacts-after-gta-6-ignites-run-away-with-me-revival"
+        }
+      ],
+      "body": {
+        "es": [
+          "La cantante Carly Rae Jepsen ha contado a The Hollywood Reporter que GTA 6 la convertirá en una «jugadora tardía». Reconoce que tiene que probar el juego y que su asistente lleva tiempo esperando, además de admitir que no esperaba la atención recibida: «Era algo secreto, pero no esperaba esto».",
+          "«Run Away With Me», del álbum Emotion (2015), suena de forma destacada en una carrera de motos acuáticas del juego. Según Kotaku, la canción ha sumado millones de reproducciones, ha vuelto a las listas y se ha reeditado como sencillo, aunque no da cifras concretas.",
+          "Su mánager, Jonathan Simkin, recordó que el tema iba a ser el sencillo principal del disco antes de que se optara por «I Really Like You». Jepsen comparó el fenómeno con el de «Running Up That Hill», de Kate Bush, tras Stranger Things."
+        ],
+        "en": [
+          "Singer Carly Rae Jepsen told The Hollywood Reporter that GTA 6 will turn her into a \"late in life gamer\". She admits she has to play the game and that her assistant has been waiting, and says she did not expect the attention: \"It was sort of a top secret thing, but I didn't expect this.\"",
+          "\"Run Away With Me\", from the 2015 album Emotion, plays prominently in a jet ski race in the game. According to Kotaku, the song has gained millions of streams, returned to the charts and been re-released as a single, though no exact figures are given.",
+          "Her manager Jonathan Simkin noted the track was once meant to be the album's lead single before \"I Really Like You\" was chosen. Jepsen compared the phenomenon to Kate Bush's \"Running Up That Hill\" after Stranger Things."
+        ]
+      }
+    },
+    {
+      "id": "dead-or-alive-30-aniversario-nuevo-juego-sin-fecha-team-ninja",
+      "category": "juegos",
+      "title": {
+        "es": "Dead or Alive cumple 30 años con un nuevo juego en desarrollo y sin fecha de lanzamiento",
+        "en": "Dead or Alive turns 30 with a new game in development and no release date"
+      },
+      "dek": {
+        "es": "Koei Tecmo y Team Ninja confirmaron en febrero un nuevo título de la saga; el nombre sigue siendo provisional.",
+        "en": "Koei Tecmo and Team Ninja confirmed a new series entry in February; the name is still provisional."
+      },
+      "why": {
+        "es": "La saga lleva años sin entrega principal y el aniversario reaviva las expectativas, pero no hay calendario oficial.",
+        "en": "The series has gone years without a mainline entry and the anniversary revives expectations, but there is no official schedule."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4144680/51e4843bda6de758d22a5427dac45745d6c7e8cd/ss_51e4843bda6de758d22a5427dac45745d6c7e8cd.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4144680/e94fe79e24de4c1488f1967f13144c6df66b5b51/header.jpg",
+        "credit": "KOEI TECMO GAMES CO., LTD. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4144680/"
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026333005/dead-or-alive-cumple-30-anos-la-lucha-3d-mas-frenetica-y-provocativa-volvera-con-un-nuevo-juego/"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/02/dead-or-alive-new-project-announced-for-ps5"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fighting/team-ninja-is-working-on-a-new-dead-or-alive-fighting-game-after-half-a-decade-in-hibernation/"
+        }
+      ],
+      "body": {
+        "es": [
+          "La serie Dead or Alive, de Team Ninja, cumple 30 años: su recreativa original se estrenó el 26 de noviembre de 1996. Vandal recuerda que Koei Tecmo confirmó este año que trabaja en una nueva entrega de lucha.",
+          "El anuncio llegó en febrero, con un breve teaser con Kasumi, y la editora usa de momento el nombre provisional «New Project». Los fans lo llaman Dead or Alive 7, pero no es un título oficial.",
+          "Vandal cita un año de lanzamiento, 2027, que no hemos podido contrastar con otras fuentes consultadas, que solo hablan de una fecha por anunciar. Por eso conviene tomarlo con cautela. Esas mismas fuentes recuerdan que también se anunció Dead or Alive 6: Last Round."
+        ],
+        "en": [
+          "Team Ninja's Dead or Alive series turns 30: its original arcade game debuted on November 26, 1996. Vandal notes that Koei Tecmo confirmed this year that it is working on a new fighting game.",
+          "The announcement came in February with a short teaser featuring Kasumi, and the publisher is using the provisional name \"New Project\" for now. Fans call it Dead or Alive 7, but that is not an official title.",
+          "Vandal cites a 2027 release year that we could not match with other sources we checked, which only say a date is yet to be announced, so treat it with caution. Those same sources also recall the announcement of Dead or Alive 6: Last Round."
+        ]
+      }
+    },
+    {
+      "id": "precios-ram-previsiones-2027-2028-trendforce-bernstein-difieren",
+      "category": "hardware",
+      "title": {
+        "es": "Crisis de la RAM: las previsiones sobre cuándo bajarán los precios no coinciden",
+        "en": "RAM crisis: forecasts on when prices will fall do not agree"
+      },
+      "dek": {
+        "es": "3DJuegos cita un informe de TrendForce que apunta a estabilización en 2027; Bernstein sitúa la caída fuerte en 2028.",
+        "en": "3DJuegos cites a TrendForce report pointing to stabilisation in 2027; Bernstein places the sharp drop in 2028."
+      },
+      "why": {
+        "es": "Quien espere montar o actualizar un PC debería asumir que los precios de memoria seguirán altos al menos durante 2027.",
+        "en": "Anyone planning to build or upgrade a PC should assume memory prices will stay high through at least 2027."
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/SK_Hynix_DDR5_form_factors.jpg/1280px-SK_Hynix_DDR5_form_factors.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/SK_Hynix_DDR5_form_factors.jpg/960px-SK_Hynix_DDR5_form_factors.jpg",
+        "credit": "4300streetcar / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:SK_Hynix_DDR5_form_factors.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/tecnologia/noticias/crisis-memoria-ram-podria-acabar-antes-previsto-nuevo-informe-pone-fecha-a-bajada-precios"
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/DRAM-crisis-Analysts-expect-drastic-price-drop-in-2028.1337992.0.html"
+        },
+        {
+          "name": "TrendForce",
+          "url": "https://www.trendforce.com/presscenter/news/20260929-13255.html"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según 3DJuegos, un informe de TrendForce fechado el 27 de noviembre plantea que los precios de la DRAM podrían estabilizarse en la segunda mitad de 2027 y empezar a bajar a principios de 2028, con un escenario optimista de ligera caída en el cuarto trimestre de 2027. Entre los motivos citan las dificultades de energía para nuevos centros de datos en EE. UU. y las fábricas en construcción.",
+          "Las opiniones no coinciden: el medio recoge que SK Hynix cree que la escasez podría durar hasta 2030 y que Micron espera que 2027 y 2028 sean aún más duros. Por su parte, Notebookcheck cita a analistas de Bernstein que prevén que el precio por gigabit suba un 43,2 % en 2027 y baje un 52,9 % en 2028. Un comunicado de TrendForce de septiembre, en cambio, subía su previsión de precios para 2027.",
+          "3DJuegos recuerda que esas previsiones se refieren a los contratos entre fabricantes y clientes, de modo que los descensos llegarían más tarde al comercio minorista."
+        ],
+        "en": [
+          "According to 3DJuegos, a TrendForce report dated November 27 suggests DRAM prices could stabilise in the second half of 2027 and begin falling in early 2028, with an optimistic scenario of a slight dip in Q4 2027. Reasons cited include power-supply difficulties for new US data centers and fabs under construction.",
+          "Views differ: the outlet notes SK Hynix believes the shortage could last until 2030 and Micron expects 2027 and 2028 to be even harder. Notebookcheck, for its part, cites Bernstein analysts forecasting that price per gigabit rises 43.2% in 2027 and falls 52.9% in 2028. A September TrendForce release, by contrast, raised its 2027 price outlook.",
+          "3DJuegos points out these forecasts refer to contract prices between manufacturers and clients, so declines would reach retail later."
+        ]
+      }
+    },
+    {
+      "id": "nba-2k25-servidores-31-diciembre-xbox-retiradas-cierres-diciembre",
+      "category": "xbox",
+      "title": {
+        "es": "Ocho retiradas y cierres de servidores en Xbox en diciembre, entre ellos NBA 2K25",
+        "en": "Eight Xbox delistings and server closures in December, including NBA 2K25"
+      },
+      "dek": {
+        "es": "Pure Xbox recopila los cambios del último mes del año; NBA 2K25 apaga sus servidores el 31 de diciembre.",
+        "en": "Pure Xbox rounds up the year's final-month changes; NBA 2K25 shuts its servers on December 31."
+      },
+      "why": {
+        "es": "Los modos que dependen de servidores dejan de funcionar aunque se conserve el juego, algo a tener en cuenta antes de comprar.",
+        "en": "Server-dependent modes stop working even if you keep the game, which is worth knowing before buying."
+      },
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/11/eight-xbox-delistings-and-server-closures-are-planned-for-december-2026"
+        },
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/nba-2k25-is-being-delisted-later-this-month-servers-including-single-player-story-mode-shut-down-at-the-end-of-the-year/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Pure Xbox enumera ocho cambios previstos para diciembre: la fusión de servidores de Conan Exiles el día 3, el cierre del servidor de monetización de SYNDUALITY Echo of Ada el 18 y el apagado de los servidores de NBA 2K25 el 31. A ellos se suman cuatro retiradas de la tienda a finales de mes: Avatar: The Last Airbender – Quest for Balance, Hotel Transylvania 3: Monsters Overboard, Street Outlaws: The List y Street Outlaws 2: Winner Takes All, además de Trollhunters: Defenders of Arcadia, como tarde el 31.",
+          "En el caso de NBA 2K25, Video Games Chronicle explica que el juego se retiró de las tiendas digitales en octubre y que, con el cierre de servidores, dejan de funcionar también modos de un jugador como MyCareer y MyTeam, que dependen de la moneda virtual.",
+          "Los medios no coinciden del todo en la hora exacta del apagado (alguno habla de enero), así que conviene consultar el aviso oficial de 2K."
+        ],
+        "en": [
+          "Pure Xbox lists eight changes planned for December: the Conan Exiles server merge on the 3rd, the closure of SYNDUALITY Echo of Ada's monetisation server on the 18th and the shutdown of NBA 2K25's servers on the 31st. Added to those are store delistings at the end of the month: Avatar: The Last Airbender – Quest for Balance, Hotel Transylvania 3: Monsters Overboard, Street Outlaws: The List and Street Outlaws 2: Winner Takes All, plus Trollhunters: Defenders of Arcadia by December 31 at the latest.",
+          "On NBA 2K25, Video Games Chronicle explains the game was delisted from digital stores in October and that, with the server closure, single-player modes such as MyCareer and MyTeam stop working because they depend on virtual currency.",
+          "Outlets do not fully agree on the exact shutdown timing (one mentions January), so check 2K's official notice."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Red Dead Redemption 2 ha marcado un nuevo máximo de jugadores simultáneos en Steam, según PC Gamer e IGN, mientras los fans esperan una versión para PC de GTA 6.",
+        "en": "Red Dead Redemption 2 has hit a new all-time concurrent player peak on Steam, per PC Gamer and IGN, as fans await a GTA 6 PC version."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/"
+      }
+    },
+    {
+      "text": {
+        "es": "Jill Braff, presidenta de Bethesda, dice a The Washington Post que prioriza una producción medida y que «nadie obliga a nadie a construir lo que no quiere»; la tercera temporada de la serie Fallout terminó de rodarse en octubre, sin fecha.",
+        "en": "Bethesda president Jill Braff tells The Washington Post she prioritises measured output and that \"nobody's forcing anybody to build anything they don't want to build\"; Fallout season 3 wrapped filming in October, with no date."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/bethesda-not-forcing-volume/"
+      }
+    },
+    {
+      "text": {
+        "es": "Supermassive Games busca un director de diseño para un «psychological horror adventure» sin anunciar, hecho con un gran editor global sin nombrar, según una oferta de empleo recogida por Insider Gaming.",
+        "en": "Supermassive Games is hiring a design director for an unannounced psychological horror adventure made with an unnamed major global publisher, per a job listing reported by Insider Gaming."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/supermassive-games-unannounced-horror-adventure/"
+      }
+    },
+    {
+      "text": {
+        "es": "Rumor: Nintendo ha registrado la marca «Nintendo Labo» en 21 territorios, nueve sin registros previos, lo que alimenta rumores sobre un regreso; no hay anuncio y el último Labo salió en 2019.",
+        "en": "Rumor: Nintendo has registered the \"Nintendo Labo\" trademark in 21 territories, nine with no prior filings, fuelling talk of a comeback; nothing is announced and the last Labo launched in 2019."
+      },
+      "source": {
+        "name": "Nintenderos",
+        "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-registra-la-marca-nintendo-labo-en-nuevos-territorios-y-despierta-rumores-sobre-su-posible-regreso/"
+      }
+    },
+    {
+      "text": {
+        "es": "Segun PC Gamer, Rockstar «reescribió por completo» la simulación de vehículos de GTA 6, y por eso pilotar aviones resulta más difícil que nunca.",
+        "en": "According to PC Gamer, Rockstar \"completely rewrote\" GTA 6's vehicle simulation, which is why flying planes is harder than ever."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/"
+      }
+    },
+    {
+      "text": {
+        "es": "Alien Isolation 2: según PC Gamer, no se podrá matar al alien: «No puedes escapar, no puedes matarlo».",
+        "en": "Alien Isolation 2: per PC Gamer, you will not be able to kill the alien: \"You can't escape, you can't kill it\"."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/"
+      }
+    },
+    {
+      "text": {
+        "es": "Subnautica 2 estrena el tráiler de «Tar Trek», su primera gran actualización de contenido, que llega el 1 de diciembre con un nuevo chasis tipo mecha, una nueva región y localizaciones al polaco y al turco.",
+        "en": "Subnautica 2 has a trailer for \"Tar Trek\", its first big content update, arriving December 1 with a mech chassis, a new region and Polish and Turkish localisations."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/"
+      }
+    },
+    {
+      "text": {
+        "es": "Las ventas de Ratatan, juego de acción rítmico con elementos roguelike, superan las 200.000 copias en todo el mundo.",
+        "en": "Sales of Ratatan, a rhythmic roguelike action game, have passed 200,000 copies worldwide."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/ratatan-sales-top-200000"
+      }
+    },
+    {
+      "text": {
+        "es": "Seasons of Books and Keys, adaptación de una novela de misterio de Honobu Yonezawa, saldrá el 28 de enero de 2027.",
+        "en": "Seasons of Books and Keys, an adaptation of a Honobu Yonezawa mystery novel, launches January 28, 2027."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/seasons-of-books-and-keys-launches-january-28-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "Un modder ha lanzado un mod de Path Tracing con RTX Remix para el primer Dark Souls (Prepare to Die Edition).",
+        "en": "A modder has released an RTX Remix path-tracing mod for the first Dark Souls (Prepare to Die Edition)."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026333002/el-primer-dark-souls-luce-irreconocible-gracias-a-este-espectacular-mod-de-path-tracing-con-rtx-remix/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Subnautica 2 «Tar Trek»",
+      "platforms": "PC, Xbox Series",
+      "note": {
+        "es": "Actualización el 1 de diciembre",
+        "en": "Update on December 1"
+      },
+      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/"
+    },
+    {
+      "title": "Rayman Legends Retold",
+      "platforms": "PS5, Xbox Series, Switch 2, PC",
+      "note": {
+        "es": "3 de diciembre",
+        "en": "December 3"
+      },
+      "url": "https://www.gematsu.com/2026/11/this-weeks-japanese-game-releases-dragon-quest-monsters-the-withered-world-monster-hunter-wilds-for-switch-2-more"
+    },
+    {
+      "title": "Dragon Quest Monsters: The Withered World",
+      "platforms": "PS5, Xbox, Switch 2, Switch, PC",
+      "note": {
+        "es": "3 de diciembre",
+        "en": "December 3"
+      },
+      "url": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/"
+    },
+    {
+      "title": "Monster Hunter Wilds (Switch 2)",
+      "platforms": "Switch 2",
+      "note": {
+        "es": "Esta semana, según Gematsu",
+        "en": "This week, per Gematsu"
+      },
+      "url": "https://www.gematsu.com/2026/11/this-weeks-japanese-game-releases-dragon-quest-monsters-the-withered-world-monster-hunter-wilds-for-switch-2-more"
+    },
+    {
+      "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
+      "platforms": "Switch 2",
+      "note": {
+        "es": "Esta semana, según Gematsu",
+        "en": "This week, per Gematsu"
+      },
+      "url": "https://www.gematsu.com/2026/11/this-weeks-japanese-game-releases-dragon-quest-monsters-the-withered-world-monster-hunter-wilds-for-switch-2-more"
+    },
+    {
+      "title": "Thief: The Dark Project Remastered",
+      "platforms": "PS5, Xbox Series, Switch 2, PC",
+      "note": {
+        "es": "3 de diciembre",
+        "en": "December 3"
+      },
+      "url": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "GTA 6 sigue marcando la conversación: «Run Away With Me» de Carly Rae Jepsen vuelve a las listas y la propia cantante bromea con ser una jugadora tardía.",
+        "en": "GTA 6 keeps driving the conversation: Carly Rae Jepsen's \"Run Away With Me\" is back on the charts and the singer jokes about becoming a late-in-life gamer."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/singer-carly-rae-jepsen-says-grand-theft-auto-6-will-make-her-a-late-in-life-gamer-2001001693"
+      }
+    },
+    {
+      "text": {
+        "es": "Los fans de Red Dead Redemption 2 llenan Steam mientras esperan la versión de PC de GTA 6.",
+        "en": "Red Dead Redemption 2 fans are flooding Steam while waiting for GTA 6 on PC."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port"
+      }
+    },
+    {
+      "text": {
+        "es": "La disputa de You Are Empty entre su creador y su editora se debate en Steam y en redes.",
+        "en": "The You Are Empty dispute between its creator and publisher is being argued on Steam and social media."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/steam-temporarily-delists-cult-shooter-after-original-designer-demands-it-be-made-free-of-charge-2001001716"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "name": "Cyberpunk 2077: Ultimate Edition",
+      "url": "https://store.steampowered.com/app/32470/"
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "Cyberpunk 2077: Phantom Liberty",
+      "url": "https://store.steampowered.com/app/2138330/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "name": "Warhammer 40,000: Dawn of War IV Commander Edition",
+      "url": "https://store.steampowered.com/app/1624417/"
+    }
+  ]
+}
