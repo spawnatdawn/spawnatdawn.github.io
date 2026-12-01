@@ -1,0 +1,830 @@
+{
+  "date": "2026-12-01",
+  "headline": {
+    "es": "Valve cancela el Next Fest de febrero y GTA 6 conquista la Billboard 200",
+    "en": "Valve cancels February's Next Fest and GTA 6 conquers the Billboard 200"
+  },
+  "intro": {
+    "es": "Steam frena su escaparate de demos por el aluvión de juegos, la banda sonora de GTA 6 hace historia y Yager, el estudio de Spec Ops: The Line, pide la insolvencia.",
+    "en": "Steam pauses its demo showcase over the flood of games, GTA 6's soundtrack makes history and Spec Ops: The Line studio Yager files for insolvency."
+  },
+  "stories": [
+    {
+      "id": "valve-cancela-steam-next-fest-febrero-2027-aumento-juegos",
+      "category": "pc",
+      "title": {
+        "es": "Valve cancela el Steam Next Fest de febrero de 2027 por el aluvión de juegos",
+        "en": "Valve cancels the February 2027 Steam Next Fest amid a flood of new games"
+      },
+      "dek": {
+        "es": "La compañía habla de un «aumento sustancial» de juegos y contenido que retrasa las revisiones; apunta ya a la edición de junio.",
+        "en": "Valve cites a \"substantial increase\" in games and content that is slowing reviews, and now aims for the June edition."
+      },
+      "why": {
+        "es": "Es la primera vez que Valve frena su escaparate de demos por la saturación de la tienda, un problema que preocupa a los estudios pequeños.",
+        "en": "It is a rare case of Valve pausing its demo showcase because of store congestion, a worry for small studios."
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Valve_Lobby_2016.jpg/1280px-Valve_Lobby_2016.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Valve_Lobby_2016.jpg/960px-Valve_Lobby_2016.jpg",
+        "credit": "Tim Eulitz / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Valve_Lobby_2016.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/steam-cancels-next-fest-february-2027/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/pc/noticias/avalancha-juegos-basura-steam-tiene-sus-primeras-consecuencias-no-nada-buenas-para-desarrolladores"
+        }
+      ],
+      "body": {
+        "es": [
+          "Valve ha anunciado la cancelación del Steam Next Fest previsto para febrero de 2027. Según Kotaku, la empresa atribuye la decisión a un «aumento sustancial» reciente de juegos y contenido relacionado, como demos y DLC, que ha provocado retrasos en las revisiones, y a una gran llegada de nuevos socios a través de Steam Direct.",
+          "La compañía explica que el crecimiento obliga a cambiar cómo funciona el evento y cómo se muestran los juegos. No hay planes de reprogramar febrero: el objetivo es tener las mejoras listas para la edición de junio de 2027.",
+          "Valve no menciona la inteligencia artificial, pero Kotaku relaciona el repunte con el desarrollo asistido por IA y cita datos de GameDiscoverCo según los cuales en noviembre de 2026 se añadieron a Steam 2,7 veces más juegos que en noviembre de 2025."
+        ],
+        "en": [
+          "Valve has cancelled the Steam Next Fest planned for February 2027. According to Kotaku, the company blames a recent \"substantial increase\" in games and related content such as demos and DLC, which has delayed reviews, plus a large influx of new partners through Steam Direct.",
+          "Valve says the growth requires changes to how the event works and how games are showcased. There are no plans to reschedule February; the goal is to have improvements in place for the June 2027 edition.",
+          "Valve does not mention artificial intelligence, but Kotaku links the surge to AI-assisted development and cites GameDiscoverCo data showing 2.7 times more games were added to Steam in November 2026 than in November 2025."
+        ]
+      }
+    },
+    {
+      "id": "gta-6-album-numero-1-billboard-200-primera-banda-sonora-videojuego",
+      "category": "juegos",
+      "title": {
+        "es": "La banda sonora de GTA 6 llega al número 1 de la Billboard 200, algo inédito para un videojuego",
+        "en": "GTA 6's soundtrack hits No. 1 on the Billboard 200, a first for a video game"
+      },
+      "dek": {
+        "es": "«GTA 6: The Album» debuta con unas 165.000 unidades equivalentes en EE. UU. y supera a cualquier banda sonora de juego anterior.",
+        "en": "\"GTA 6: The Album\" debuts with about 165,000 album-equivalent units in the US, beating any earlier game soundtrack."
+      },
+      "why": {
+        "es": "Ninguna banda sonora de videojuego había pasado del top 20 de la lista; esta la encabeza.",
+        "en": "No game soundtrack had ever got past the top 20; this one tops the chart."
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Grand_Theft_Auto_logo_series_%28with_gradient%29.png/1280px-Grand_Theft_Auto_logo_series_%28with_gradient%29.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Grand_Theft_Auto_logo_series_%28with_gradient%29.png/960px-Grand_Theft_Auto_logo_series_%28with_gradient%29.png",
+        "credit": "Rockstar Games / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_logo_series_(with_gradient).png",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Public_domain"
+      },
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/grand-theft-auto-vi-gta6-billboard-top-200-album-soundtrack-2001001730"
+        }
+      ],
+      "body": {
+        "es": [
+          "«GTA 6: The Album» ha debutado en el número 1 de la Billboard 200 (lista fechada el 5 de diciembre), con unas 165.000 unidades equivalentes de álbum en Estados Unidos en la semana que terminó el 26 de noviembre, según Video Games Chronicle.",
+          "Es la primera banda sonora de un videojuego que lidera la lista y la primera que entra en el top 20. Hasta ahora lo más alto eran Clair Obscure: Expedition 33 (puesto 29), BTS World (26) y Halo 4 (50). También es la primera banda sonora de cualquier tipo que llega al número 1 en más de un año.",
+          "El disco, de 34 temas, salió el 20 de noviembre y su edición deluxe, de 57, el día 23. La partitura oficial, compuesta por Justice, llegará el 11 de diciembre con 30 pistas."
+        ],
+        "en": [
+          "\"GTA 6: The Album\" has debuted at No. 1 on the Billboard 200 (chart dated December 5), with about 165,000 album-equivalent units in the US in the week ending November 26, according to Video Games Chronicle.",
+          "It is the first video game soundtrack to top the chart and the first to reach the top 20. The previous best were Clair Obscur: Expedition 33 (No. 29), BTS World (26) and Halo 4 (50). It is also the first soundtrack of any kind to hit No. 1 in over a year.",
+          "The 34-track album came out on November 20 and its 57-track deluxe edition on November 23. The official score, composed by Justice, arrives on December 11 with 30 tracks."
+        ]
+      }
+    },
+    {
+      "id": "gta-6-parche-120-errores-xbox-60fps-primera-persona",
+      "category": "juegos",
+      "title": {
+        "es": "GTA 6 recibe un parche con unas 120 correcciones que también cierra trucos populares",
+        "en": "GTA 6 gets a patch with around 120 fixes that also closes popular exploits"
+      },
+      "dek": {
+        "es": "El segundo gran parche arregla bloqueos de misiones, cierres y audio, y elimina el truco de los 60 fps en Xbox y la primera persona.",
+        "en": "The second major patch fixes mission blockers, crashes and audio, and removes the Xbox 60fps trick and the first-person glitch."
+      },
+      "why": {
+        "es": "Muestra que Rockstar corrige deprisa tras el lanzamiento, aunque parte de la comunidad lamenta perder los atajos que había descubierto.",
+        "en": "Rockstar is patching fast after launch, though some players mourn the shortcuts they had found."
+      },
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026334015/rockstar-actualiza-gta-6-que-cambia-exactamente-en-el-nuevo-parche-01003000/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/jugadores-xbox-pierden-sus-grandes-ventajas-gta-6-su-nueva-actualizacion-todos-cambios-parche-930-087-001"
+        }
+      ],
+      "body": {
+        "es": [
+          "Rockstar ha publicado una actualización de GTA 6 para PS5 y Xbox Series X|S que, según Video Games Chronicle, corrige alrededor de 120 errores. Entre ellos figuran misiones de historia u opcionales que se quedaban bloqueadas, cierres y pantallas negras, audio ausente o desincronizado, el clima atascado y problemas con el GPS.",
+          "Esos cambios incluyen la corrección de una tasa de imágenes incorrecta en Xbox Series X|S al reanudar con Quick Resume, vinculada a un truco de frecuencia de refresco que GameSpot decía que podía haber quedado inutilizado. Vandal añade que el parche elimina el fallo que permitía jugar en primera persona, algo que parte de los jugadores lamenta.",
+          "Las fuentes citan numeraciones distintas del parche (1.003 en PS5; 930.087.001 según VGC y 3DJuegos), así que conviene fijarse en las notas de cada plataforma."
+        ],
+        "en": [
+          "Rockstar has released a GTA 6 update for PS5 and Xbox Series X|S that, according to Video Games Chronicle, fixes around 120 bugs. They include story and optional missions that got stuck, crashes and black screens, missing or out-of-sync audio, stuck weather and GPS problems.",
+          "The changes include a fix for incorrect frame rate on Xbox Series X|S after resuming with Quick Resume, tied to a refresh-rate exploit that GameSpot said may no longer work. Vandal adds that the patch removes the glitch that let players use a first-person camera, which some players regret.",
+          "The sources cite different patch numbers (1.003 on PS5; 930.087.001 per VGC and 3DJuegos), so check each platform's patch notes."
+        ]
+      }
+    },
+    {
+      "id": "warhammer-40000-dawn-of-war-4-analisis-mejor-rts-desde-starcraft-2",
+      "category": "pc",
+      "title": {
+        "es": "Dawn of War 4 llega con críticas muy positivas: «el mejor RTS desde StarCraft 2»",
+        "en": "Dawn of War 4 arrives to glowing reviews: \"the best RTS since StarCraft 2\""
+      },
+      "dek": {
+        "es": "PC Gamer y 3DJuegos aplauden el regreso de la saga con cuatro facciones, campaña de unas 40 horas y editor de pintura.",
+        "en": "PC Gamer and 3DJuegos applaud the series' return with four factions, a roughly 40-hour campaign and a paint editor."
+      },
+      "why": {
+        "es": "Devuelve la estrategia en tiempo real a la primera línea y ya figura entre lo más vendido de Steam.",
+        "en": "It puts real-time strategy back in the spotlight and already sits among Steam's top sellers."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg",
+        "credit": "Deep Silver / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2272360/"
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/warhammer-40000-dawn-of-war-iv/analisis/he-dedicado-29-anos-a-probar-mejores-rts-mercado-este-juego-estrategia-tremendo-analisis-warhammer-40-000-dawn-of-war-4"
+        }
+      ],
+      "body": {
+        "es": [
+          "Warhammer 40,000: Dawn of War IV, de King Art, sale con análisis muy favorables. PC Gamer lo titula «el mejor RTS desde StarCraft 2» y 3DJuegos lo recomienda y lo describe como una espectacular vuelta a los orígenes de la saga, con elementos de rol de la secuela.",
+          "Según 3DJuegos, las cuatro facciones (Orkos, Necrones, Adeptus Mechanicus y Marines Espaciales) se juegan de forma muy distinta; la campaña dura unas 40 horas y el editor de pintura de ejércitos es muy completo. El multijugador incluye el cooperativo Last Stand y unos 30 mapas de escaramuza.",
+          "Entre los defectos, el análisis señala mapas poco originales, una IA mejorable y una interfaz que exige demasiados clics. En Steam, la Commander Edition y la edición estándar figuran entre los más vendidos."
+        ],
+        "en": [
+          "Warhammer 40,000: Dawn of War IV, by King Art, arrives with very favourable reviews. PC Gamer headlines it \"the best RTS since StarCraft 2\" and 3DJuegos recommends it, calling it a spectacular return to the series' roots with RPG elements from the sequel.",
+          "According to 3DJuegos, the four factions (Orks, Necrons, Adeptus Mechanicus and Space Marines) play very differently; the campaign lasts about 40 hours and the army paint editor is very complete. Multiplayer includes the Last Stand co-op mode and about 30 skirmish maps.",
+          "Among the flaws, the review lists unoriginal maps, AI that needs polish and an interface that demands too many clicks. On Steam, the Commander Edition and the standard edition are among the top sellers."
+        ]
+      }
+    },
+    {
+      "id": "yager-spec-ops-the-line-insolvencia-tencent-dune-awakening",
+      "category": "industria",
+      "title": {
+        "es": "Yager, el estudio de Spec Ops: The Line, solicita la insolvencia en Alemania",
+        "en": "Yager, the studio behind Spec Ops: The Line, files for insolvency in Germany"
+      },
+      "dek": {
+        "es": "El estudio berlinés, fundado en 1999 y de mayoría Tencent desde 2021, ha presentado un aviso preliminar ante el tribunal de Berlín.",
+        "en": "The Berlin studio, founded in 1999 and majority-owned by Tencent since 2021, filed a preliminary notice with the Berlin court."
+      },
+      "why": {
+        "es": "Yager colaboraba en Dune: Awakening y en Exoborne, por lo que su situación puede afectar a ambos proyectos.",
+        "en": "Yager worked on Dune: Awakening and Exoborne, so its situation could touch both projects."
+      },
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/spec-ops-the-line-dev-files-for-bankruptcy-after-27-years/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/co-developer-of-dune-awakening-files-for-bankruptcy/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026334031/yager-development-el-estudio-que-creo-el-aclamado-spec-ops-the-line-se-ha-declarado-en-bancarrota/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Yager Development ha presentado un aviso preliminar de insolvencia ante el tribunal de Berlín, según Game Developer, que verificó el registro tras el hallazgo de GamesIndustry.biz. El estudio se fundó en 1999 y Tencent es su accionista mayoritario desde 2021.",
+          "Su último gran éxito comercial fue Spec Ops: The Line (2012). Después lideró durante años Dead Island 2 hasta que Deep Silver lo apartó del proyecto, y coparticipó en Hyenas, cancelado en 2023. Desde 2022 trabajaba en Dune: Awakening y estaba desarrollando Exoborne, aún sin salir, junto a Sharkmob.",
+          "Game Developer no indica cuántos empleados tiene ni si habrá despidos, y no consta aún el efecto sobre los proyectos en curso."
+        ],
+        "en": [
+          "Yager Development has filed a preliminary notice of insolvency with the Berlin court, according to Game Developer, which verified the filing after GamesIndustry.biz found it. The studio was founded in 1999 and Tencent has been its majority owner since 2021.",
+          "Its last major commercial hit was Spec Ops: The Line (2012). It later led Dead Island 2 for years until Deep Silver removed it from the project, and co-developed Hyenas, cancelled in 2023. Since 2022 it had worked on Dune: Awakening and was developing the still-unreleased Exoborne alongside Sharkmob.",
+          "Game Developer does not say how many employees it has or whether layoffs will follow, and the impact on ongoing projects is not yet known."
+        ]
+      }
+    },
+    {
+      "id": "fortnite-infinite-temporada-1-5-diciembre-final-capitulo-7",
+      "category": "juegos",
+      "title": {
+        "es": "Epic anuncia Fortnite Infinite: el final del Capítulo 7 será el 5 de diciembre",
+        "en": "Epic announces Fortnite Infinite: Chapter 7 ends on December 5"
+      },
+      "dek": {
+        "es": "Epic enseña un primer mapa de la Temporada 1 y promete «algo grande» tras el evento de cierre.",
+        "en": "Epic shows a first Season 1 map and promises \"something big\" after the closing event."
+      },
+      "why": {
+        "es": "Es la reinvención más ambiciosa de Fortnite en años, aunque Epic aún da pocos detalles.",
+        "en": "It is Fortnite's most ambitious reinvention in years, although Epic still shares few details."
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Fortnite_Battle_Royale_at_GDC_2018.jpg/1280px-Fortnite_Battle_Royale_at_GDC_2018.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Fortnite_Battle_Royale_at_GDC_2018.jpg/960px-Fortnite_Battle_Royale_at_GDC_2018.jpg",
+        "credit": "Official GDC / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Fortnite_Battle_Royale_at_GDC_2018.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/fortnite-infinite-season-1-to-come-after-chapter-7/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026334024/fortnite-infinite-temporada-1-es-la-reinvencion-de-fortnite-y-epic-revela-sus-primeros-detalles/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Epic Games ha presentado Fortnite Infinite, su próxima gran actualización, y la web del proyecto muestra un primer vistazo al mapa de la Temporada 1, con varios biomas. Nintendo Life señala que la propia Epic invita a «convertirse en un infinito» el 5 de diciembre de 2026, fecha del evento de final de capítulo.",
+          "El Capítulo 7 se despedirá con un evento único que incluirá un concierto en el juego. Insider Gaming confirma que Fortnite Infinite: Temporada 1 llegará cuando termine el capítulo. Vandal lo describe como una reinvención del battle royale.",
+          "Epic no ha detallado todavía qué cambiará exactamente en la jugabilidad, y Nintendo Life subraya que aún no está claro cuán grande será el cambio."
+        ],
+        "en": [
+          "Epic Games has unveiled Fortnite Infinite, its next big update, and the project's website shows a first look at the Season 1 map with a mix of biomes. Nintendo Life notes Epic itself invites players to \"become an infinite\" on December 5, 2026, the date of the chapter-finale event.",
+          "Chapter 7 will say goodbye with a one-time event including an in-game concert. Insider Gaming confirms Fortnite Infinite: Season 1 arrives once the chapter ends. Vandal describes it as a reinvention of the battle royale.",
+          "Epic has not yet detailed what exactly changes in gameplay, and Nintendo Life stresses it is not yet clear how big the shift will be."
+        ]
+      }
+    },
+    {
+      "id": "jagex-runescape-brecha-datos-login-cambiar-contrasena",
+      "category": "industria",
+      "title": {
+        "es": "Jagex confirma un acceso no autorizado a los datos de login de RuneScape",
+        "en": "Jagex confirms unauthorised access to RuneScape login data"
+      },
+      "dek": {
+        "es": "Los servidores de RuneScape y Old School RuneScape estuvieron caídos desde el 28 de noviembre; la compañía pide cambiar la contraseña.",
+        "en": "RuneScape and Old School RuneScape servers went down on November 28; the company urges players to change their password."
+      },
+      "why": {
+        "es": "Quien reutilice contraseñas debería cambiarlas también en otros servicios.",
+        "en": "Anyone reusing passwords should change them elsewhere too."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343400/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343400/capsule_616x353.jpg",
+        "credit": "Jagex Ltd / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1343400/"
+      },
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/runescape-dev-urges-players-to-change-passwords-after-holiday-data-breach/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026334013/los-creadores-de-runescape-confirman-un-acceso-no-autorizado-a-los-datos-de-login-de-las-cuentas-de-los-jugadores/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/runescape/noticias/uno-mmorpg-famosos-confirma-que-ha-sido-victima-hackeo-juegas-a-runescape-deberias-seguir-consejos-sus-desarrolladores"
+        }
+      ],
+      "body": {
+        "es": [
+          "Jagex ha confirmado que sufrió un acceso no autorizado a los datos de inicio de sesión de RuneScape y Old School RuneScape. Según GameSpot, el 28 de noviembre desconectó los servidores de inicio de sesión de ambos juegos al detectar la intrusión.",
+          "Vandal indica que quedaron expuestos correos electrónicos, contraseñas e información de autenticación, y que las primeras investigaciones apuntan a que los atacantes no accedieron a datos de pago. Los servidores ya han vuelto a la normalidad.",
+          "Jagex recomienda cambiar la contraseña cuanto antes, también en otras cuentas que compartan correo y clave. Reinició todos los autenticadores, así que al entrar llegará un nuevo código por correo y habrá que reactivar el autenticador desde la web."
+        ],
+        "en": [
+          "Jagex has confirmed unauthorised access to the login data of RuneScape and Old School RuneScape. According to GameSpot, it took both games' login servers offline on November 28 after detecting the intrusion.",
+          "Vandal reports that emails, passwords and authentication information were exposed, and early investigations suggest attackers did not reach payment data. Servers are now back to normal.",
+          "Jagex recommends changing your password right away, including on other accounts sharing the same email and password. It reset all authenticators, so a new verification code will be emailed on login and players must re-enable the authenticator on the site."
+        ]
+      }
+    },
+    {
+      "id": "gears-of-war-e-day-temporada-2-legacy-1-diciembre",
+      "category": "xbox",
+      "title": {
+        "es": "Gears of War: E-Day estrena hoy su Temporada 2: Legacy con Cole, Baird y Myrrah",
+        "en": "Gears of War: E-Day launches Season 2: Legacy today with Cole, Baird and Myrrah"
+      },
+      "dek": {
+        "es": "La temporada recupera a Cole Train y Damon Baird, suma mapas y la clase Bulwark y celebra los 20 años de la saga.",
+        "en": "The season brings back Cole Train and Damon Baird, adds maps and the Bulwark class and marks the series' 20th anniversary."
+      },
+      "why": {
+        "es": "Es el primer gran contenido que celebra el aniversario de Gears con el juego ya en el mercado.",
+        "en": "It is the first big content drop marking Gears' anniversary since the game launched."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/capsule_616x353.jpg",
+        "credit": "Xbox Game Studios / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3010850/"
+      },
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/"
+        },
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/11/gears-of-war-e-day-is-bringing-back-delta-squad-and-wingman-for-season-2-here-are-the-details"
+        }
+      ],
+      "body": {
+        "es": [
+          "Xbox Wire detalla la Temporada 2: Legacy de Gears of War: E-Day, que empieza el 1 de diciembre en Xbox Series X|S, Xbox en PC y Steam. Celebra los veinte años de la saga con Cole Train y Damon Baird en nuevos aspectos, y la reina Myrrah y el general RAAM por parte de la Locust.",
+          "En Horde Siege llegan la clase Bulwark, el mapa Octus District y el objetivo Terminate. En Versus vuelven Raven Down y War Machine, ahora en Kalona; Wingman pasa a ser permanente y Warpath entra en Quickplay social.",
+          "Habrá además cosméticos, medallas de ejecución, un paquete Legacy y eventos: Gearsmas más adelante en diciembre y un evento de arco Cupid's Torque en febrero."
+        ],
+        "en": [
+          "Xbox Wire details Season 2: Legacy for Gears of War: E-Day, which starts December 1 on Xbox Series X|S, Xbox on PC and Steam. It celebrates the series' twenty years with Cole Train and Damon Baird in new looks, plus Queen Myrrah and General RAAM for the Locust.",
+          "Horde Siege gets the Bulwark class, the Octus District map and the Terminate objective. Versus sees Raven Down and War Machine return, now on Kalona; Wingman becomes permanent and Warpath joins Social Quickplay.",
+          "There are also cosmetics, execution medals, a Legacy customization pack and events: Gearsmas later in December and a Cupid's Torque Bow Tag event in February."
+        ]
+      }
+    },
+    {
+      "id": "phantom-blade-zero-nuevo-contenido-jugable-cuatro-millones",
+      "category": "juegos",
+      "title": {
+        "es": "Phantom Blade Zero ya prepara «nuevo contenido jugable» tras su gran primer mes",
+        "en": "Phantom Blade Zero already has \"new gameplay content\" in development after a strong first month"
+      },
+      "dek": {
+        "es": "S-GAME presume de más de cuatro millones de ventas en 72 horas y un 95 % de reseñas positivas en Steam.",
+        "en": "S-GAME touts over four million sales in 72 hours and 95% positive Steam reviews."
+      },
+      "why": {
+        "es": "Confirma que el estudio piensa seguir ampliando el juego más allá del lanzamiento.",
+        "en": "It confirms the studio plans to keep expanding the game beyond launch."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg",
+        "credit": "S-GAME Publishing / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4115450/"
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/s-game-ceo-says-new-phantom-blade-zero-content-is-in-development/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/phantom-blade-zero-already-has-new-gameplay-content-in-development-the-stories-of-phantom-blade-will-continue-to-unfold-2001001970"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/phantom-blade-zero/noticias/fan-phantom-blade-zero-se-alegrara-creadores-confirman-que-rpg-accion-todavia-no-ha-dicho-su-ultima-palabra"
+        }
+      ],
+      "body": {
+        "es": [
+          "S-GAME ha confirmado, en un mensaje por el primer mes del juego, que «ya hay nuevo contenido jugable en desarrollo» y que las historias de Phantom Blade continuarán, según Gematsu. El director creativo y CEO, Soulframe Liang, firma el comunicado.",
+          "El juego salió el 29 de octubre en PS5 y PC (Steam y Epic), y una edición física para PS5 llegará en 2027. Según el estudio, superó los cuatro millones de ventas en 72 horas, tuvo un pico de 830.000 jugadores simultáneos en Steam y casi la mitad de los jugadores lo ha terminado.",
+          "Las reseñas positivas en Steam han subido del 79 % del lanzamiento al 95 %, con más de 250.000 valoraciones. No se han dado fechas ni detalles del nuevo contenido."
+        ],
+        "en": [
+          "S-GAME confirmed in a message marking the game's first month that \"new gameplay content is already in development\" and that the stories of Phantom Blade will continue, per Gematsu. Creative director and CEO Soulframe Liang signed the statement.",
+          "The game launched on October 29 on PS5 and PC (Steam and Epic), with a physical PS5 edition due in 2027. According to the studio, it passed four million sales in 72 hours, peaked at 830,000 concurrent players on Steam and nearly half of players have finished it.",
+          "Positive Steam reviews rose from 79% at launch to 95%, with over 250,000 ratings. No dates or details for the new content were given."
+        ]
+      }
+    },
+    {
+      "id": "quantic-dream-despidos-star-wars-eclipse-informe",
+      "category": "industria",
+      "title": {
+        "es": "Quantic Dream despide a parte del equipo de Star Wars Eclipse, según informes",
+        "en": "Quantic Dream reportedly lays off part of the Star Wars Eclipse team"
+      },
+      "dek": {
+        "es": "Un artista de VFX confirma su salida el 1 de diciembre como parte de una reestructuración; el estudio no ha comentado públicamente los detalles en las fuentes consultadas.",
+        "en": "A VFX artist confirms leaving on December 1 as part of a restructuring; the sources consulted carry no public comment from the studio on details."
+      },
+      "why": {
+        "es": "Añade incertidumbre a un juego anunciado en 2021 que apenas se ha mostrado.",
+        "en": "It adds uncertainty to a game announced in 2021 that has barely been shown."
+      },
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/developers-of-star-wars-eclipse-reportedly-being-laid-off/"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/heavy-rain-dev-hit-with-layoffs-during-troubled-production-on-star-wars-game/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Bespin Bulletin, recogido por GameSpot e Insider Gaming, Quantic Dream ha despedido a varios desarrolladores de Star Wars Eclipse. El artista principal de VFX Florent Ducasse dijo en LinkedIn que su salida es efectiva el 1 de diciembre y forma parte de una reestructuración tras un plan de despidos de final de año.",
+          "Insider Gaming recuerda que en mayo el estudio anunció el cierre de Spellcaster Chronicles, que según el medio debía ayudar a financiar Eclipse. También informó de que el personal hizo huelga para intentar salvar el juego y que Quantic Dream dijo después que el desarrollo seguía según lo previsto.",
+          "Se trata de información de terceros: el estudio no ha detallado cifras ni alcance de los despidos en las fuentes consultadas."
+        ],
+        "en": [
+          "According to Bespin Bulletin, picked up by GameSpot and Insider Gaming, Quantic Dream has laid off several Star Wars Eclipse developers. Lead VFX artist Florent Ducasse said on LinkedIn that his departure takes effect December 1 and is part of a restructuring following a year-end redundancy plan.",
+          "Insider Gaming recalls that in May the studio announced the shutdown of Spellcaster Chronicles, which the outlet says was meant to help fund Eclipse. It also reported that staff went on strike to try to save the game and that Quantic Dream later said development was continuing as planned.",
+          "This is third-party reporting: the studio has not detailed numbers or scope of the layoffs in the sources consulted."
+        ]
+      }
+    },
+    {
+      "id": "where-winds-meet-jiangnan-25-diciembre-ps5-hangzhou",
+      "category": "playstation",
+      "title": {
+        "es": "Where Winds Meet estrenará su expansión Jiangnan el 25 de diciembre",
+        "en": "Where Winds Meet's Jiangnan expansion arrives December 25"
+      },
+      "dek": {
+        "es": "La mayor ampliación del juego abre con Hangzhou, una ciudad sobre el agua con más de 15.000 NPC reactivos.",
+        "en": "The game's largest expansion opens with Hangzhou, a water-based city with over 15,000 reactive NPCs."
+      },
+      "why": {
+        "es": "Es la apuesta navideña del RPG de acción de NetEase y se mostrará en el Beyond Showcase del 4 de diciembre.",
+        "en": "It is the action RPG's holiday push and will feature in the December 4 Beyond Showcase."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/0247f0fd5d9007ac397fbed65c62f6ed14e0341f/header_alt_assets_11.jpg",
+        "credit": "NetEase Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3564740/"
+      },
+      "sources": [
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/"
+        },
+        {
+          "name": "PlayStation (YouTube)",
+          "url": "https://www.youtube.com/watch?v=kI9IT2QJX7A"
+        }
+      ],
+      "body": {
+        "es": [
+          "PlayStation Blog presenta Jiangnan, la mayor expansión de Where Winds Meet desde su lanzamiento, que llegará el 25 de diciembre con su primera puerta de entrada, Hangzhou. Describe una metrópolis viva al estilo de una «Venecia oriental», con canales, pueblos acuáticos, más de 15.000 NPC reactivos y más de 500 barcos.",
+          "La historia depende de las decisiones del jugador, que pueden alterar tramas, relaciones y finales. Las dos campañas anunciadas son Blood and Silk, un relato de terror folclórico, y Into the Green, con una emboscada en un bosque de bambú y una nueva arte mística aérea. El diseñador de producción Tim Yip, ganador de un Óscar, colaboró en el diseño visual.",
+          "La publicación solo menciona PS5. El Beyond Showcase 2027 se emitirá el 4 de diciembre a las 12:30 UTC."
+        ],
+        "en": [
+          "PlayStation Blog presents Jiangnan, Where Winds Meet's largest expansion since launch, arriving December 25 with its first gateway, Hangzhou. It describes a living \"Eastern Venice\"-style metropolis with canals, water towns, more than 15,000 reactive NPCs and over 500 boats.",
+          "The story responds to player choices, which can change plotlines, relationships and endings. The two announced campaigns are Blood and Silk, a folk-horror tale, and Into the Green, with a bamboo-forest ambush and a new aerial Mystic Art. Oscar-winning production designer Tim Yip collaborated on the visual design.",
+          "The post mentions only PS5. The Beyond Showcase 2027 airs December 4 at 12:30 UTC."
+        ]
+      }
+    },
+    {
+      "id": "bioware-fans-save-mass-effect-archivo-blog-ea-cierre",
+      "category": "industria",
+      "title": {
+        "es": "Los fans archivan el blog de BioWare tras el cierre del estudio por EA",
+        "en": "Fans archive the BioWare blog after EA's studio closure"
+      },
+      "dek": {
+        "es": "La web de BioWare redirige ahora a un aviso de EA; #SaveMassEffect ha restaurado casi dos décadas de entradas.",
+        "en": "BioWare's site now redirects to an EA notice; #SaveMassEffect has restored almost two decades of posts."
+      },
+      "why": {
+        "es": "La preservación de material de estudios cerrados depende cada vez más de la comunidad.",
+        "en": "Preserving material from closed studios increasingly depends on the community."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/bioware-website-mass-effect-save-archive-ea-concept-art-blogs-2001001910"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026334018/ea-enfurece-a-fans-de-mass-effect-y-dragon-age-con-nuevo-merchandising-de-la-clausurada-bioware/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Tras el cierre de BioWare por parte de EA, el blog del estudio ha desaparecido y su web redirige a una página de EA con el aviso de cierre, según Kotaku. El blog guardaba actualizaciones de los responsables del equipo desde 2008, con entrevistas, arte y contenido entre bastidores.",
+          "La campaña #SaveMassEffect ha archivado el blog completo en su propia web. Una integrante del movimiento We Are Mass Effect asegura que lo han «restaurado con éxito»; según Kotaku, algunos enlaces están rotos, pero casi todo el texto y las imágenes importantes están intactos.",
+          "Vandal recoge además el enfado de los fans con nuevo merchandising de Mass Effect y Dragon Age lanzado por EA tras el cierre."
+        ],
+        "en": [
+          "After EA closed BioWare, the studio's blog was shut down and its website redirects to an EA page with the closure notice, according to Kotaku. The blog held updates from team leads dating back to 2008, with interviews, art and behind-the-scenes content.",
+          "The #SaveMassEffect campaign has archived the full blog on its own website. A member of the We Are Mass Effect movement says they have \"successfully restored it\"; per Kotaku, some links are dead but most of the important text and images are intact.",
+          "Vandal also reports fan anger over new Mass Effect and Dragon Age merchandise released by EA after the closure."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "ZeniMax, la matriz de Bethesda, pasa a llamarse oficialmente Bethesda Softworks, según un perfil del Washington Post recogido por GameSpot.",
+        "en": "ZeniMax, Bethesda's parent company, is officially being renamed Bethesda Softworks, per a Washington Post profile covered by GameSpot."
+      },
+      "source": {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/zenimax-is-now-bethesda-softworks/"
+      }
+    },
+    {
+      "text": {
+        "es": "Bethesda mantendrá su nuevo logo de estilo retro, estrenado en julio por su 40.º aniversario, en todos sus juegos futuros.",
+        "en": "Bethesda will keep its retro-style logo, unveiled in July for its 40th anniversary, in all its future games."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/bethesdas-new-retro-style-logo-will-appear-in-its-future-game-releases"
+      }
+    },
+    {
+      "text": {
+        "es": "Blizzard nombra a Holly Longdale al frente de «Franchise Development & Strategic Ventures», con Ion Hazzikostas en su puesto anterior, a menos de un mes del lanzamiento de WoW Forever, según IGN.",
+        "en": "Blizzard names Holly Longdale to lead \"Franchise Development & Strategic Ventures\", with Ion Hazzikostas taking her previous role, under a month after WoW Forever launched, per IGN."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/blizzard-announces-holly-longdale-to-lead-new-development-team-teasing-world-of-warcraft-expanding-universe"
+      }
+    },
+    {
+      "text": {
+        "es": "Rockstar afirma que GTA 6 se diseñó pensando en futuras actualizaciones, según IGN.",
+        "en": "Rockstar says GTA 6 was designed with future updates in mind, per IGN."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind"
+      }
+    },
+    {
+      "text": {
+        "es": "Empleados de Rockstar que votaron en contra del reconocimiento sindical explican sus motivos, con críticas a las declaraciones del sindicato IWGB, según Game Developer.",
+        "en": "Rockstar employees who voted against union recognition explain their reasons, criticising statements by the IWGB union, per Game Developer."
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides"
+      }
+    },
+    {
+      "text": {
+        "es": "Game Informer midió que GTA 6 gasta la batería del DualSense el doble de rápido que otros juegos de PS5, según Vandal.",
+        "en": "Game Informer found GTA 6 drains the DualSense battery about twice as fast as other PS5 games, per Vandal."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026334017/descubren-que-gta-6-consume-la-bateria-del-dualsense-el-doble-de-rapido-que-otros-juegos/"
+      }
+    },
+    {
+      "text": {
+        "es": "Rumor: nuevas imágenes y vídeos filtrados muestran un supuesto Xbox Elite Controller Series 3 con baterías intercambiables y pantalla LED; Microsoft no lo ha anunciado.",
+        "en": "Rumor: new leaked images and videos show an alleged Xbox Elite Controller Series 3 with swappable batteries and an LED display; Microsoft has not announced it."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026334020/no-esta-anunciado-pero-el-xbox-elite-controller-series-3-se-filtra-en-nuevas-imagenes-y-videos/"
+      }
+    },
+    {
+      "text": {
+        "es": "El desarrollador de No Man's Sky Martin Griffiths dice que QSSR en PS5 supone una mejora de imagen de «la noche y el día».",
+        "en": "No Man's Sky engine programmer Martin Griffiths says PS5's QSSR upgrade is \"night and day\" for image quality."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/11/its-night-and-day-ps5s-qssr-upgrade-already-getting-serious-praise-from-no-mans-sky-dev"
+      }
+    },
+    {
+      "text": {
+        "es": "Embark confirma que el PvE volverá a Arc Raiders, aunque avisa de que «probablemente no lo harán todo bien a la primera».",
+        "en": "Embark says PvE is coming back to Arc Raiders, though it warns \"we probably won't get everything right the first time\"."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/pve-is-finally-coming-back-to-arc-raiders-but-embark-still-tries-to-manage-expectations-we-probably-wont-get-everything-right-the-first-time/"
+      }
+    },
+    {
+      "text": {
+        "es": "Hollow Knight: Silksong ya está a la venta en formato físico para PS5, Switch 2 y Switch; la versión de Xbox llegará más adelante.",
+        "en": "Hollow Knight: Silksong is now on sale in physical form for PS5, Switch 2 and Switch; the Xbox version comes later."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026334010/ya-disponible-hollow-knight-silksong-en-formato-fisico-para-ps5-nintendo-switch-2-y-switch/"
+      }
+    },
+    {
+      "text": {
+        "es": "Supermassive Games prepara un juego de terror psicológico con sigilo y puzles aún sin anunciar, según una oferta de empleo recogida por Vandal.",
+        "en": "Supermassive Games is working on an unannounced psychological horror game with stealth and puzzles, according to a job listing reported by Vandal."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026334004/supermassive-games-ya-trabaja-en-una-nueva-aventura-de-terror-psicologico-con-sigilo-y-puzles/"
+      }
+    },
+    {
+      "text": {
+        "es": "Red Dead Redemption 2 marca su récord de jugadores simultáneos en Steam gracias al tirón de GTA 6 y a una oferta de Black Friday, según Vandal.",
+        "en": "Red Dead Redemption 2 hits its all-time concurrent player record on Steam thanks to GTA 6 hype and a Black Friday sale, per Vandal."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026334007/siete-anos-despues-red-dead-redemption-2-bate-su-record-de-jugadores-en-steam-gracias-a-gta-6/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Rayman Legends Retold",
+      "platforms": "PS5, Xbox Series, Switch 2, PC",
+      "note": {
+        "es": "3 de diciembre",
+        "en": "December 3"
+      },
+      "url": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/"
+    },
+    {
+      "title": "Dragon Quest Monsters: The Withered World",
+      "platforms": "PS5, Xbox, Switch 2, Switch, PC",
+      "note": {
+        "es": "3 de diciembre",
+        "en": "December 3"
+      },
+      "url": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/"
+    },
+    {
+      "title": "Thief: The Dark Project Remastered",
+      "platforms": "PS5, Xbox Series, Switch 2, PC",
+      "note": {
+        "es": "3 de diciembre",
+        "en": "December 3"
+      },
+      "url": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/"
+    },
+    {
+      "title": "Gears of War: E-Day – Temporada 2: Legacy",
+      "platforms": "Xbox Series, PC",
+      "note": {
+        "es": "1 de diciembre",
+        "en": "December 1"
+      },
+      "url": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/"
+    },
+    {
+      "title": "Attack on Titan 3 (demo)",
+      "platforms": "PS5",
+      "note": {
+        "es": "Demo el 1 de diciembre, según Gematsu",
+        "en": "Demo on December 1, per Gematsu"
+      },
+      "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1"
+    },
+    {
+      "title": "Something is Wrong with the Library",
+      "platforms": "PC",
+      "note": {
+        "es": "8 de diciembre, según Gematsu",
+        "en": "December 8, per Gematsu"
+      },
+      "url": "https://www.gematsu.com/2026/11/something-is-wrong-with-the-library-launches-december-8"
+    },
+    {
+      "title": "Where Winds Meet: Jiangnan",
+      "platforms": "PS5",
+      "note": {
+        "es": "Expansión el 25 de diciembre",
+        "en": "Expansion on December 25"
+      },
+      "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "La cancelación del Next Fest de febrero reabre el debate sobre la avalancha de juegos en Steam y el papel de la IA.",
+        "en": "The February Next Fest cancellation reopens the debate over the flood of games on Steam and the role of AI."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/"
+      }
+    },
+    {
+      "text": {
+        "es": "Los fans de GTA 6 lamentan que Rockstar haya parcheado el fallo de la primera persona.",
+        "en": "GTA 6 fans lament that Rockstar patched out the first-person glitch."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904"
+      }
+    },
+    {
+      "text": {
+        "es": "Los fans de Mass Effect y Dragon Age se organizan para conservar la historia de BioWare y critican el nuevo merchandising de EA.",
+        "en": "Mass Effect and Dragon Age fans organise to preserve BioWare's history and criticise EA's new merchandise."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/bioware-website-mass-effect-save-archive-ea-concept-art-blogs-2001001910"
+      }
+    },
+    {
+      "text": {
+        "es": "La reacción de los jugadores al giro de Sheik en el remake de Ocarina of Time se ha convertido en tendencia.",
+        "en": "Players' reactions to the Sheik twist in the Ocarina of Time remake are trending."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/legend-zelda-ocarina-time-zelda-sheik-reveal-reaction-2001001896"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "Warhammer 40,000: Dawn of War IV Commander Edition",
+      "url": "https://store.steampowered.com/app/1624417/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Cyberpunk 2077: Ultimate Edition",
+      "url": "https://store.steampowered.com/app/32470/"
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "name": "Cyberpunk 2077: Phantom Liberty",
+      "url": "https://store.steampowered.com/app/2138330/"
+    }
+  ]
+}
