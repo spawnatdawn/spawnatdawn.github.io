@@ -1,0 +1,733 @@
+{
+  "date": "2026-12-02",
+  "headline": {
+    "es": "Kirby apuesta por la Game-Key Card y Xbox negocia la venta de Arkane",
+    "en": "Kirby goes Game-Key Card and Xbox nears a sale of Arkane"
+  },
+  "intro": {
+    "es": "Nintendo fecha Kirby and the World Beyond para el 4 de marzo con copia física sin datos, y un informe sitúa a Arkane Lyon cerca de un comprador que salvaría Marvel's Blade.",
+    "en": "Nintendo dates Kirby and the World Beyond for March 4 with a data-less physical copy, while a report puts Arkane Lyon near a buyer that would save Marvel's Blade."
+  },
+  "stories": [
+    {
+      "id": "kirby-and-the-world-beyond-4-marzo-2027-game-key-card",
+      "category": "nintendo",
+      "title": {
+        "es": "Kirby and the World Beyond llegará el 4 de marzo de 2027, con copia física en Game-Key Card",
+        "en": "Kirby and the World Beyond launches March 4, 2027, with a Game-Key Card physical copy"
+      },
+      "dek": {
+        "es": "Nintendo fija fecha para el juego de Switch 2, estrena Joy-Con temáticos y su versión en caja solo traerá una llave de descarga.",
+        "en": "Nintendo dates the Switch 2 game and reveals themed Joy-Con, but the boxed edition is only a download key."
+      },
+      "why": {
+        "es": "Es la primera vez que un juego publicado por Nintendo usa Game-Key Card, tras decir en 2025 que no tenía planes de hacerlo con títulos propios.",
+        "en": "It is the first Nintendo-published game to use a Game-Key Card after the company said in 2025 it had no such plans for its own titles."
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/1280px-Nintendo_Switch_2_in_Docking_Console.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg",
+        "credit": "Crisco 1492 / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-will-be-a-game-key-card-on-switch-2"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-release-date-revealed-in-stunning-new-trailer"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/nintendo-confirma-que-kirby-and-the-world-beyond-para-switch-2-llegara-como-game-key-card-en-fisico"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-usara-game-key-cards-en-sus-juegos-propios-caso-por-caso-y-kirby-and-the-world-beyond-no-ha-sido-decision-de-hal-laboratory-segun-natethehate/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Nintendo ha anunciado en un nuevo tráiler que Kirby and the World Beyond saldrá en Switch 2 el 4 de marzo de 2027. Junto a la fecha ha mostrado unos Joy-Con 2 con diseño de Kirby y ha abierto las reservas.",
+          "La noticia que ha generado más conversación es el formato físico: según Nintendo Life, que cita la web japonesa del juego y fichas de la tienda de Nintendo en EE. UU. y Canadá, la edición en caja será una Game-Key Card sin los datos del juego, y hará falta descargarlo (al menos 10 GB libres). La versión física costaría 79,99 dólares frente a 69,99 de la digital.",
+          "Eurogamer.es recoge que Nintendo lo ha confirmado. Nintenderos añade, citando al filtrador NateTheHate, que Nintendo decidirá el uso de estas tarjetas «caso por caso» y que la elección no fue de HAL Laboratory, el estudio desarrollador."
+        ],
+        "en": [
+          "Nintendo has announced in a new trailer that Kirby and the World Beyond will launch on Switch 2 on March 4, 2027. Alongside the date it showed Kirby-themed Joy-Con 2 controllers and opened pre-orders.",
+          "The format is what has people talking: according to Nintendo Life, citing the game's Japanese website and Nintendo Store listings in the US and Canada, the boxed edition will be a Game-Key Card without the game data, so a download (at least 10 GB of free space) is required. The physical version reportedly costs $79.99 versus $69.99 digital.",
+          "Eurogamer.es reports that Nintendo has confirmed it. Nintenderos adds, citing leaker NateTheHate, that Nintendo will decide on these cards \"case by case\" and that the choice was not HAL Laboratory's, the developer's."
+        ]
+      }
+    },
+    {
+      "id": "xbox-cerca-vender-arkane-lyon-blade-2028",
+      "category": "xbox",
+      "title": {
+        "es": "Xbox estaría cerca de vender Arkane Lyon y Marvel's Blade apuntaría a 2028",
+        "en": "Xbox reportedly close to selling Arkane Lyon, with Marvel's Blade eyeing 2028"
+      },
+      "dek": {
+        "es": "The Verge asegura que Microsoft negocia con un comprador sin identificar; el estudio de Dishonored tendría de plazo hasta fin de mes.",
+        "en": "The Verge says Microsoft is nearing a deal with an unnamed buyer; the Dishonored studio reportedly has until month's end."
+      },
+      "why": {
+        "es": "De confirmarse, el estudio evitaría el cierre y el juego de Marvel seguiría adelante, aunque con retraso.",
+        "en": "If confirmed, the studio would avoid closure and the Marvel game would continue, though delayed."
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Arkane_Studios_Logo_2020.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/95/Arkane_Studios_Logo_2020.png",
+        "credit": "ZeniMax Media Inc; Arkane Studios SASU / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Arkane_Studios_Logo_2020.png",
+        "license": "Public domain"
+      },
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/xbox-close-to-selling-off-arkane-lyon-and-blade-is-isnt-dead-report/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/arkane-lyons-blade-game-could-release-in-2028-assuming-french-studio-is-saved"
+        },
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/marvels-blade/noticias/hay-esperanza-para-padres-dishonored-arkane-esta-cerca-conocer-su-destino-podria-evitar-peor-finales"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según un informe de The Verge, recogido por varios medios, Microsoft está cerca de cerrar la venta de Arkane Lyon, el estudio francés de Dishonored, a una compañía que aún no se ha hecho pública. Es información de fuentes, no un anuncio oficial.",
+          "Push Square apunta que el trato permitiría terminar Marvel's Blade, que ahora se situaría en 2028, y recuerda que todo depende de que la operación se cierre y todavía podría caerse. Añade que el estudio tendría hasta final de mes para asegurar su futuro y que se había hablado de Ubisoft como posible interesada, algo que The Verge sugiere que pudo romperse.",
+          "El contexto es una reestructuración de Xbox: el juego va con retraso y sobrecoste y un sindicato del estudio culpa a un congelamiento de contrataciones de la matriz."
+        ],
+        "en": [
+          "According to a report from The Verge picked up by several outlets, Microsoft is close to selling Arkane Lyon, the French studio behind Dishonored, to a company not yet made public. This is sourced reporting, not an official announcement.",
+          "Push Square says the deal would let Marvel's Blade be finished, now pointing to 2028, and notes everything depends on the sale closing and it could still fall through. It adds the studio reportedly has until the end of the month to secure its future, and that Ubisoft had been floated as a suitor, talks The Verge suggests may have collapsed.",
+          "The backdrop is an Xbox restructuring: the game is behind schedule and over budget, and a union at the studio blames a hiring freeze imposed by its parent company."
+        ]
+      }
+    },
+    {
+      "id": "gta-6-40-por-ciento-horas-ps5-xbox-semana-lanzamiento",
+      "category": "juegos",
+      "title": {
+        "es": "GTA 6 se llevó más del 40 % del tiempo de juego en PS5 y Xbox en su semana de estreno",
+        "en": "GTA 6 took over 40% of playtime on PS5 and Xbox in its launch week"
+      },
+      "dek": {
+        "es": "Mat Piscatella, de Circana, cifra el dominio del juego de Rockstar; un analista dice además que restó ingresos a Steam en noviembre.",
+        "en": "Circana's Mat Piscatella quantifies Rockstar's dominance; an analyst also says it dented Steam's November revenue."
+      },
+      "why": {
+        "es": "Muestra hasta qué punto un solo lanzamiento puede condicionar la atención y el gasto del mercado entero.",
+        "en": "It shows how far a single release can shape attention and spending across the whole market."
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rockstar_Games%2C_Game_Developers_Choice_Awards_2019.jpg/1280px-Rockstar_Games%2C_Game_Developers_Choice_Awards_2019.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rockstar_Games%2C_Game_Developers_Choice_Awards_2019.jpg/960px-Rockstar_Games%2C_Game_Developers_Choice_Awards_2019.jpg",
+        "credit": "Official GDC / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Rockstar_Games,_Game_Developers_Choice_Awards_2019.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/rockstar-ha-vendido-32-5-millones-copias-gta-6-hay-otra-cifra-que-impresiona-supera-muchos-records-vistos-ahora"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026335035/nadie-jugo-a-otra-cosa-gta-6-acaparo-el-40-de-todas-las-horas-en-ps5-y-xbox-en-su-semana-de-estreno/"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/fascinating-ps5-data-reveals-consoles-most-played-games"
+        }
+      ],
+      "body": {
+        "es": [
+          "Mat Piscatella, analista de Circana, ha publicado en Bluesky que más del 40 % de todo el tiempo de juego en PS5 (Estados Unidos) y Xbox Series (mundial) durante la semana del 16 al 21 de noviembre se dedicó a Grand Theft Auto VI, según recoge 3DJuegos.",
+          "El mismo medio titula que Rockstar ha vendido más de 32,5 millones de copias; el cuerpo de la noticia no detalla de dónde sale esa cifra, así que conviene tomarla con cautela hasta que haya confirmación de la compañía.",
+          "Por otro lado, GameSpot cita a un responsable de Alinea Analytics según el cual el lanzamiento en consola, exclusivo de PS5 y Xbox Series, restó parte de los ingresos de Steam en noviembre."
+        ],
+        "en": [
+          "Circana analyst Mat Piscatella said on Bluesky that more than 40% of all playtime on PS5 (US) and Xbox Series (worldwide) during the week of November 16-21 went to Grand Theft Auto VI, as reported by 3DJuegos.",
+          "The same outlet's headline says Rockstar has sold more than 32.5 million copies; the article body does not say where that figure comes from, so treat it with caution until the company confirms it.",
+          "Separately, GameSpot quotes an Alinea Analytics executive saying the console-only launch on PS5 and Xbox Series took a chunk out of Steam's November revenue."
+        ]
+      }
+    },
+    {
+      "id": "professor-layton-princess-kaguya-luna-japon-level-5",
+      "category": "nintendo",
+      "title": {
+        "es": "Level-5 anuncia Professor Layton and the Princess Kaguya of the Moon, ambientado en Japón",
+        "en": "Level-5 announces Professor Layton and the Princess Kaguya of the Moon, set in Japan"
+      },
+      "dek": {
+        "es": "Será la segunda entrega de una nueva trilogía y se anuncia días antes de New World of Steam, el 10 de diciembre.",
+        "en": "It is the second game of a new trilogy, announced days before New World of Steam on December 10."
+      },
+      "why": {
+        "es": "Confirma que Level-5 apuesta por revitalizar la saga con varias entregas seguidas.",
+        "en": "It confirms Level-5 is betting on relaunching the series with several back-to-back entries."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/level-5-reveals-yet-another-professor-layton-game-the-second-in-a-new-trilogy"
+        },
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026335019/no-ha-salido-todavia-el-profesor-layton-y-el-nuevo-mundo-a-vapor-pero-level5-ya-ha-anunciado-una-secuela/"
+        }
+      ],
+      "body": {
+        "es": [
+          "En una conferencia de prensa, Level-5 ha presentado Professor Layton and the Princess Kaguya of the Moon (título traducido por Nintendo Everything), la novena entrega de la serie y la primera ambientada en Japón.",
+          "El director ejecutivo, Akihiro Hino, define New World of Steam, que sale el 10 de diciembre en Switch y Switch 2 (y PS5, según Push Square), como el inicio de una nueva trilogía; la historia de Kaguya será la segunda y él mismo escribió su concepto.",
+          "Por ahora no hay fecha ni plataformas confirmadas para el nuevo título."
+        ],
+        "en": [
+          "At a press conference, Level-5 unveiled Professor Layton and the Princess Kaguya of the Moon (title translated by Nintendo Everything), the ninth game in the series and the first set in Japan.",
+          "CEO Akihiro Hino describes New World of Steam, launching December 10 on Switch and Switch 2 (and PS5, per Push Square), as the start of a new trilogy; the Kaguya story is the second entry and he wrote its concept himself.",
+          "There is no release date or confirmed platform list for the new game yet."
+        ]
+      }
+    },
+    {
+      "id": "blizzard-equipo-juegos-clasicos-holly-longdale",
+      "category": "industria",
+      "title": {
+        "es": "Blizzard crea un equipo dedicado a sus juegos clásicos, liderado por Holly Longdale",
+        "en": "Blizzard forms a team dedicated to its legacy games, led by Holly Longdale"
+      },
+      "dek": {
+        "es": "Warcraft, StarCraft, Diablo y Heroes of the Storm entran en un nuevo grupo; Ion Hazzikostas pasa a ser productor ejecutivo de WoW.",
+        "en": "Warcraft, StarCraft, Diablo and Heroes of the Storm fall under a new group; Ion Hazzikostas becomes WoW's executive producer."
+      },
+      "why": {
+        "es": "Blizzard busca sacar partido a sus universos más allá de WoW, Diablo y Overwatch.",
+        "en": "Blizzard wants to get more from its universes beyond WoW, Diablo and Overwatch."
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/BlizzardIrvine_%28crop%29.jpg/1280px-BlizzardIrvine_%28crop%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/BlizzardIrvine_%28crop%29.jpg/960px-BlizzardIrvine_%28crop%29.jpg",
+        "credit": "KennethHan / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:BlizzardIrvine_(crop).jpg",
+        "license": "Public domain"
+      },
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/former-wow-lead-who-pulled-the-mmo-out-of-its-dark-age-now-in-charge-of-a-dedicated-team-for-blizzards-legacy-games/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Holly Longdale, hasta ahora productora ejecutiva de World of Warcraft, ha anunciado en el blog de Blizzard que reúne un equipo dedicado a gestionar los juegos «legacy» de la compañía, dentro de su nuevo grupo de Desarrollo de Franquicias y Alianzas Estratégicas.",
+          "Según Game Developer, el equipo mantendrá los títulos antiguos —las sagas Warcraft, StarCraft y Diablo y Heroes of the Storm, entre otros— y podrá iterar sobre ellos, además de ampliar esos universos para más jugadores y colaborar con equipos internos y socios externos.",
+          "En el mismo mensaje, Longdale cede el testigo de WoW a Ion Hazzikostas, nuevo productor ejecutivo del MMO."
+        ],
+        "en": [
+          "Holly Longdale, until now World of Warcraft's executive producer, announced on Blizzard's blog that she is assembling a team dedicated to managing the company's \"legacy\" games, within her new Franchise Development & Strategic Ventures group.",
+          "According to Game Developer, the team will maintain the older titles, including the Warcraft, StarCraft and Diablo series and Heroes of the Storm, and may iterate on them, as well as expand those universes for more players and work with internal teams and outside partners.",
+          "In the same post, Longdale hands WoW over to Ion Hazzikostas, the MMO's new executive producer."
+        ]
+      }
+    },
+    {
+      "id": "time-gta-6-juego-del-ano-game-awards-playstation-nominados",
+      "category": "industria",
+      "title": {
+        "es": "Time elige GTA 6 juego del año y arranca la temporada de premios",
+        "en": "Time names GTA 6 game of the year as awards season begins"
+      },
+      "dek": {
+        "es": "La revista deja fuera a Zelda: Ocarina of Time y Phantom Blade Zero; PlayStation abre las votaciones de sus premios hasta el 9 de diciembre.",
+        "en": "The magazine leaves out Zelda: Ocarina of Time and Phantom Blade Zero; PlayStation opens voting on its awards until December 9."
+      },
+      "why": {
+        "es": "Con The Game Awards a una semana, las listas de la prensa empiezan a marcar el relato del año.",
+        "en": "With The Game Awards a week away, press lists begin to set the narrative of the year."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026335034/gta-6-es-el-goty-para-la-revista-time-que-selecciona-los-mejores-juegos-del-ano-con-sonadas-ausencias/"
+        },
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/"
+        }
+      ],
+      "body": {
+        "es": [
+          "La revista Time ha elegido Grand Theft Auto VI como mejor juego de 2026. Su top 10 sigue con 007 First Light, Cairn, The Blood of Dawnwalker, Control Resonant, Castlevania: Belmont's Curse, Marvel Tokon: Fighting Souls, Resident Evil: Requiem, Marvel's Wolverine y LEGO Batman: Legacy of the Dark Knight.",
+          "Vandal destaca ausencias como Zelda: Ocarina of Time (remake) y Phantom Blade Zero, ambos candidatos al GOTY de The Game Awards, además de Crimson Desert, Forza Horizon 6 o Mina the Hollower.",
+          "Por su parte, el Blog de PlayStation ha abierto la votación de sus premios 2026 en 19 categorías; cierra el miércoles 9 de diciembre a las 23:59 (hora del Pacífico)."
+        ],
+        "en": [
+          "Time magazine has picked Grand Theft Auto VI as the best game of 2026. Its top 10 continues with 007 First Light, Cairn, The Blood of Dawnwalker, Control Resonant, Castlevania: Belmont's Curse, Marvel Tokon: Fighting Souls, Resident Evil: Requiem, Marvel's Wolverine and LEGO Batman: Legacy of the Dark Knight.",
+          "Vandal highlights absences such as the Zelda: Ocarina of Time remake and Phantom Blade Zero, both Game of the Year contenders at The Game Awards, as well as Crimson Desert, Forza Horizon 6 and Mina the Hollower.",
+          "Meanwhile, the PlayStation Blog has opened voting for its 2026 awards across 19 categories; polls close Wednesday, December 9 at 11:59 pm PT."
+        ]
+      }
+    },
+    {
+      "id": "game-pass-diciembre-2026-outer-worlds-2-schedule-i",
+      "category": "xbox",
+      "title": {
+        "es": "Game Pass cierra 2026 con The Outer Worlds 2, Schedule I y Doki Doki Literature Club Plus!",
+        "en": "Game Pass closes 2026 with The Outer Worlds 2, Schedule I and Doki Doki Literature Club Plus!"
+      },
+      "dek": {
+        "es": "Xbox anuncia 12 juegos nuevos para el 2 al 17 de diciembre, su última tanda del año.",
+        "en": "Xbox announces 12 new games for December 2-17, its final wave of the year."
+      },
+      "why": {
+        "es": "Es la última tanda de anuncios de 2026; Xbox volverá con novedades en enero.",
+        "en": "It is the last announcement wave of 2026; Xbox says it will be back in January."
+      },
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026335038/xbox-game-pass-anuncia-14-juegos-para-diciembre-con-schedule-i-y-varias-novedades-de-estreno/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/pc/noticias/bethesda-adelanta-navidad-para-jugadores-xbox-game-pass-regalos-relacionados-seis-sus-videojuegos"
+        }
+      ],
+      "body": {
+        "es": [
+          "Xbox Wire detalla la primera oleada de diciembre: The Outer Worlds 2, Crashout Crew e inKonbini el 2; FreeStyle Football 2 el 3; A Game About Digging A Hole Together el 4; The Grinch 2: Saving Christmas y The Precinct el 8; There Are No Ghosts at the Grand (Game Preview, solo PC) el 9; Schedule I el 10; Doki Doki Literature Club Plus! y Luna Abyss el 15; y Echo Generation 2 el 17.",
+          "Ya disponibles desde el 1 de diciembre están The Outlast Trials y Hela: of Mice & Magic. Según Xbox, se trata de su último anuncio del año y volverán en enero.",
+          "Además, 3DJuegos cuenta que Bethesda, por su 40.º aniversario, regalará a los suscriptores contenido relacionado con seis de sus juegos."
+        ],
+        "en": [
+          "Xbox Wire details December's first wave: The Outer Worlds 2, Crashout Crew and inKonbini on the 2nd; FreeStyle Football 2 on the 3rd; A Game About Digging A Hole Together on the 4th; The Grinch 2: Saving Christmas and The Precinct on the 8th; There Are No Ghosts at the Grand (Game Preview, PC only) on the 9th; Schedule I on the 10th; Doki Doki Literature Club Plus! and Luna Abyss on the 15th; and Echo Generation 2 on the 17th.",
+          "The Outlast Trials and Hela: of Mice & Magic are available from December 1. Xbox says this is its last announcement of the year and it will be back in January.",
+          "Additionally, 3DJuegos reports that Bethesda, for its 40th anniversary, will give subscribers content tied to six of its games."
+        ]
+      }
+    },
+    {
+      "id": "rockstar-expansion-lateral-gta-6-schreier-bloomberg",
+      "category": "juegos",
+      "title": {
+        "es": "Rockstar planea ampliar GTA 6 más rápido y no descarta una «expansión lateral»",
+        "en": "Rockstar plans to expand GTA 6 faster and doesn't rule out a \"sideways expansion\""
+      },
+      "dek": {
+        "es": "Jason Schreier, de Bloomberg, cuenta que el estudio no tardará otros ocho años en su próximo juego.",
+        "en": "Bloomberg's Jason Schreier says the studio won't spend another eight years on its next game."
+      },
+      "why": {
+        "es": "Sugiere un ritmo de contenidos más cercano al de la era de GTA 3 y Vice City, aunque son declaraciones indirectas.",
+        "en": "It hints at a content cadence closer to the GTA 3 and Vice City era, though the claims are secondhand."
+      },
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026335011/gta-6-esta-preparado-para-el-futuro-rockstar-podra-expandir-el-mapa-si-lo-necesita/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Pure Xbox, Jason Schreier (Bloomberg) explicó en el pódcast Pablo Torre Finds Out que Rockstar le ha dicho que no pasará otros ocho años con su siguiente juego, porque con GTA 6 ha construido mucha base tecnológica, de equipo y de producción.",
+          "Una «expansión lateral» podría ser un DLC clásico, como los de Red Dead Redemption y GTA IV, o nuevos juegos que reutilicen las mecánicas de GTA 6. Como precedente se cita que Vice City se hizo en menos de un año con la tecnología de GTA 3.",
+          "Son afirmaciones sin confirmar por la compañía, y todavía no hay fecha para el modo online de GTA 6."
+        ],
+        "en": [
+          "According to Pure Xbox, Bloomberg's Jason Schreier said on the Pablo Torre Finds Out podcast that Rockstar told him it won't spend another eight years on its next game, since GTA 6 gave it a lot of foundational technology, team and pipeline.",
+          "A \"sideways expansion\" could mean a classic DLC, like those for Red Dead Redemption and GTA IV, or new games reusing GTA 6's core mechanics. Vice City, built in under a year on GTA 3's technology, is cited as precedent.",
+          "These claims are unconfirmed by the company, and there is still no release date for GTA 6's online component."
+        ]
+      }
+    },
+    {
+      "id": "marathon-symbiosis-8-diciembre-actualizacion-2-0-marzo",
+      "category": "juegos",
+      "title": {
+        "es": "Marathon prepara Symbiosis para el 8 de diciembre y una actualización «2.0» en marzo",
+        "en": "Marathon readies Symbiosis for December 8 and a \"2.0\" update in March"
+      },
+      "dek": {
+        "es": "Bungie acerca el shooter a Destiny, con PvE, árbol de habilidades y una semana gratis.",
+        "en": "Bungie moves the shooter closer to Destiny with PvE, skill trees and a free week."
+      },
+      "why": {
+        "es": "Bungie intenta relanzar un juego con arranque difícil apoyándose en la fórmula de Destiny.",
+        "en": "Bungie is trying to relaunch a game with a rocky start by leaning on the Destiny formula."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg",
+        "credit": "Bungie / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3065800/"
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/marathon-keeps-getting-more-like-destiny-as-it-builds-toward-a-big-2-0-anniversary-in-march-we-keep-discovering-what-the-game-can-be-2001002065"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/marathon-2026/noticias/bungie-no-tira-toalla-marathon-su-plan-hacer-que-shooter-se-parezca-cada-vez-a-destiny"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Kotaku, la actualización Symbiosis llega el 8 de diciembre con la zona Perimeter invadida por hongos alienígenas, Expeditions (PvE con progreso dentro de la partida), un modo Deathmatch 3 contra 3, el espacio social Limbo y una nueva shell, Bishop. El juego será gratuito durante una semana.",
+          "Bungie la presenta como un paso hacia el aniversario de marzo, una actualización sin nombre oficial que llaman 2.0 y que traería un nuevo mapa, nuevos enemigos (los Pfhor) y una historia más tradicional por misiones.",
+          "Kotaku señala que el juego se parece cada vez más a Destiny 2: las mejoras de shell pasan a un árbol de habilidades y se elimina el modelo de reinicios estacionales. El director Del Chafe III dice que «seguimos descubriendo lo que puede ser el juego»."
+        ],
+        "en": [
+          "According to Kotaku, the Symbiosis update arrives December 8 with the Perimeter map overrun by alien fungi, Expeditions (PvE with in-match progression), a 3v3 Deathmatch mode, the Limbo social space and a new shell, Bishop. The game will be free to play for a week.",
+          "Bungie frames it as a step toward the March anniversary, an update with no official name that it calls 2.0 and that is teased to bring a new map, new enemies (the Pfhor) and a more traditional mission-based story.",
+          "Kotaku notes the game increasingly resembles Destiny 2: shell upgrades move to a skill tree and the seasonal reset model is dropped. Director Del Chafe III says \"we keep discovering what the game can be.\""
+        ]
+      }
+    },
+    {
+      "id": "arc-raiders-ceasefire-pve-permanente-8-diciembre",
+      "category": "juegos",
+      "title": {
+        "es": "ARC Raiders hará permanente el modo PvE «Ceasefire» el 8 de diciembre",
+        "en": "ARC Raiders makes its \"Ceasefire\" PvE mode permanent on December 8"
+      },
+      "dek": {
+        "es": "Embark cita que el 86 % de los jugadores encuestados quería el PvE como opción fija.",
+        "en": "Embark says 86% of surveyed players wanted PvE as a permanent option."
+      },
+      "why": {
+        "es": "Muestra a un shooter de extracción abriéndose a quienes prefieren evitar el combate entre jugadores.",
+        "en": "It shows an extraction shooter opening up to players who prefer to avoid PvP."
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/capsule_616x353.jpg",
+        "credit": "Embark Studios / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1808500/"
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/arc-raiders-makes-pve-a-permanent-alternative-after-most-players-ask-for-it-to-return"
+        }
+      ],
+      "body": {
+        "es": [
+          "ARC Raiders incorporará de forma permanente una alternativa PvE llamada Ceasefire, una condición de mapa en la que los jugadores se enfrentan a los ARC y consiguen botín sin riesgo de ataques de otros jugadores. Estará activa desde el 8 de diciembre en al menos un mapa en todo momento.",
+          "Embark lo justifica por el éxito de una prueba PvE reciente: el 86 % de los jugadores encuestados quería que fuese una opción permanente junto al PvPvE habitual. El estudio lo describe como una forma «de menor tensión» de jugar.",
+          "Embark añade que vigilará cómo funciona en ambos modos y podrá ajustarlo según la actividad y los comentarios."
+        ],
+        "en": [
+          "ARC Raiders will permanently add a PvE alternative called Ceasefire, a map condition in which players fight ARCs and collect loot without the risk of other players attacking them. It goes live December 8, active on at least one map at all times.",
+          "Embark justifies it by the success of a recent PvE trial: 86% of surveyed players wanted it as a permanent option alongside standard PvPvE. The studio describes it as a \"lower-tension way\" to play.",
+          "Embark adds it will monitor how it performs in both modes and may adjust it based on activity and feedback."
+        ]
+      }
+    },
+    {
+      "id": "nvidia-rtx-60-rubin-rumor-calendario-lanzamiento",
+      "category": "hardware",
+      "title": {
+        "es": "Rumor: Nvidia ya tendría calendario para las RTX 60, aunque sin fecha clara",
+        "en": "Rumor: Nvidia reportedly has a schedule for the RTX 60, but no clear date"
+      },
+      "dek": {
+        "es": "El filtrador Kopite7kimi dice que ya se puede ser «optimista» con GeForce de arquitectura Rubin.",
+        "en": "Leaker Kopite7kimi says there is now reason to be \"optimistic\" about Rubin-based GeForce."
+      },
+      "why": {
+        "es": "Con las RTX 50 aún caras y escasas, el mercado mira ya a la siguiente generación.",
+        "en": "With RTX 50 cards still pricey and scarce, the market is already eyeing the next generation."
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Nvidia_HQ.jpg/1280px-Nvidia_HQ.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Nvidia_HQ.jpg/960px-Nvidia_HQ.jpg",
+        "credit": "Kevin McCarthy / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Nvidia_HQ.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026335036/nvidia-ya-tendria-un-calendario-para-lanzar-las-rtx-60-su-proxima-generacion-de-tarjetas-graficas/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/next-gen-geforce-cards-flicker-into-view-leaker-suggests-plans-are-afoot-for-rtx-rubin/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Rumor: según Vandal, que cita a VideoCardz, el filtrador Kopite7kimi escribió el 1 de diciembre en X que «ahora podemos ser optimistas» sobre el lanzamiento de GeForce con arquitectura Rubin, la sucesora de Blackwell (RTX 50).",
+          "Nvidia no ha anunciado ni confirmado nada: no hay especificaciones, rendimiento ni precios, y la filtración solo indica que existe un plan, no su contenido.",
+          "El plazo sigue sin estar claro: en enero el mismo filtrador apuntó a la segunda mitad de 2027 y en septiembre habló de un retraso a 2028, sin precisar si esa estimación se mantiene."
+        ],
+        "en": [
+          "Rumor: according to Vandal, citing VideoCardz, leaker Kopite7kimi wrote on X on December 1 that \"now we can be optimistic\" about the release of Rubin-architecture GeForce, the successor to Blackwell (RTX 50).",
+          "Nvidia has announced and confirmed nothing: no specs, performance or prices, and the leak only says a plan exists, not what it contains.",
+          "The timing remains unclear: in January the same leaker pointed to the second half of 2027, and in September he spoke of a slip to 2028, without saying whether that estimate still stands."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "La editora de MindsEye demandaría a un YouTuber por casi 200 millones de dólares por supuesto sabotaje, según PC Gamer; es información sin confirmar por una fuente oficial.",
+        "en": "MindsEye's studio is reportedly suing a YouTuber for nearly $200 million over alleged sabotage, per PC Gamer; not confirmed by an official source."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/mindseye-studio-reportedly-sues-youtuber-for-nearly-usd200-million-over-sabotage-allegations/"
+      }
+    },
+    {
+      "text": {
+        "es": "Lufia I & II: The Sinistrals Saga llegará a Switch y Switch 2 el 22 de abril de 2027, de la mano de Clear River Games y Taito.",
+        "en": "Lufia I & II: The Sinistrals Saga arrives on Switch and Switch 2 on April 22, 2027, from Clear River Games and Taito."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/classic-snes-rpgs-lufia-i-and-ii-will-rise-on-switch-1-and-2-april-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "Skyblivion anuncia que su lanzamiento está «bloqueado» para 2027, según PC Gamer, que lo ve como un retraso encubierto.",
+        "en": "Skyblivion says its release is \"locked in\" for 2027, per PC Gamer, which sees it as a delay by another name."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-elder-scrolls/skyblivion-gets-a-delay-by-another-name-as-it-announces-its-officially-locked-in-a-release-date-for-2027/"
+      }
+    },
+    {
+      "text": {
+        "es": "Hideo Kojima dice que OD dará tanto miedo que llegó a pensar en incluir pañales con la edición especial.",
+        "en": "Hideo Kojima says OD is so scary he considered shipping diapers with a special edition."
+      },
+      "source": {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/i-was-thinking-of-including-diapers-hideo-kojima-warns-od-might-make-you-wet-yourself-in-fear"
+      }
+    },
+    {
+      "text": {
+        "es": "Helldivers 2 estrena el 8 de diciembre el Warbond Esencial «Helldrivers» y RuneScape: Dragonwilds recibe su actualización 1.1 el mismo día.",
+        "en": "Helldivers 2 gets its \"Helldrivers\" Essential Warbond on December 8, the same day RuneScape: Dragonwilds receives update 1.1."
+      },
+      "source": {
+        "name": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/"
+      }
+    },
+    {
+      "text": {
+        "es": "PlayStation estrena un anuncio de PS5 con Doja Cat, nueva embajadora de la consola tras Lisa.",
+        "en": "PlayStation releases a PS5 ad with Doja Cat, the console's new ambassador after Lisa."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/rapper-doja-cat-follows-lisa-as-next-ps5-ambassador"
+      }
+    },
+    {
+      "text": {
+        "es": "Devolver Digital celebrará un nuevo Devolver Direct esta misma semana, con anuncios de juegos.",
+        "en": "Devolver Digital will hold a new Devolver Direct this week, with game announcements."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/devolver-direct-returns-for-some-unhinged-game-announcements-later-this-week"
+      }
+    },
+    {
+      "text": {
+        "es": "Attack on Titan 3 ya tiene demo en PS5 y Switch, con creador de personajes y un objeto gratuito dentro del juego.",
+        "en": "Attack on Titan 3 now has a demo, including character creation and a free in-game item."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/attack-on-titan-3-demo-is-now-available-complete-with-free-in-game-item"
+      }
+    },
+    {
+      "text": {
+        "es": "Un popular complemento de voces con IA para WoW: Forever cambiará de forma importante para evitar problemas legales, según GameSpot.",
+        "en": "A popular AI voiceover add-on for WoW: Forever is making a big change to avoid legal trouble, per GameSpot."
+      },
+      "source": {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/popular-ai-powered-wow-forever-add-on-is-making-a-big-change-to-avoid-legal-trouble/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Minecraft Dungeons II: The Humblers Awaken",
+      "platforms": "Xbox, Switch 2, PS5, PC",
+      "note": {
+        "es": "1 de diciembre",
+        "en": "December 1"
+      },
+      "url": "https://news.xbox.com/en-us/2026/12/01/minecraft-dungeons-ii-the-humblers-awaken-is-out-today/"
+    },
+    {
+      "title": "The Outer Worlds 2",
+      "platforms": "Game Pass: Xbox Series, PC",
+      "note": {
+        "es": "2 de diciembre (Game Pass)",
+        "en": "December 2 (Game Pass)"
+      },
+      "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+    },
+    {
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "platforms": "PC",
+      "note": {
+        "es": "3 de diciembre",
+        "en": "December 3"
+      },
+      "url": "https://store.steampowered.com/app/2272360/"
+    },
+    {
+      "title": "Rayman Legends Retold",
+      "platforms": "PS5, Xbox Series, Switch 2, PC",
+      "note": {
+        "es": "3 de diciembre",
+        "en": "December 3"
+      },
+      "url": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/"
+    },
+    {
+      "title": "Schedule I",
+      "platforms": "Game Pass: Xbox Series, PC",
+      "note": {
+        "es": "10 de diciembre (Game Pass)",
+        "en": "December 10 (Game Pass)"
+      },
+      "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+    },
+    {
+      "title": "Professor Layton and the New World of Steam",
+      "platforms": "Switch, Switch 2",
+      "note": {
+        "es": "10 de diciembre",
+        "en": "December 10"
+      },
+      "url": "https://www.nintendolife.com/news/2026/12/level-5-reveals-yet-another-professor-layton-game-the-second-in-a-new-trilogy"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Los fans reaccionan al uso de Game-Key Card en Kirby and the World Beyond: Kotaku habla de una nueva decepción para los defensores del formato físico.",
+        "en": "Fans react to Kirby and the World Beyond using a Game-Key Card: Kotaku calls it another letdown for physical-media fans."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/kirby-and-the-world-beyond-game-key-card-nintendo-games-preservation-2001002077"
+      }
+    },
+    {
+      "text": {
+        "es": "Los jugadores de GTA 6 han encontrado otra forma de activar la primera persona tras el parche de Rockstar.",
+        "en": "GTA 6 players have found another way to trigger first-person view after Rockstar's patch."
+      },
+      "source": {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/gta-6s-first-person-glitch-has-returned-and-its-easier-to-activate/"
+      }
+    },
+    {
+      "text": {
+        "es": "Los fans de Stardew Valley especulan con que ConcernedApe insinúa una expansión de la ruta Joja en la 1.7.",
+        "en": "Stardew Valley fans speculate that ConcernedApe is hinting at a Joja route expansion in update 1.7."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/stardew-valley-fans-think-concernedape-is-hinting-at-a-possible-joja-route-expansion-in-the-1-7-update-2001002090"
+      }
+    },
+    {
+      "text": {
+        "es": "El tráiler de Star Wars: Starfighter genera teorías de fans y dudas sobre el juego.",
+        "en": "The Star Wars: Starfighter trailer sparks fan theories and questions."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/star-wars-starfighter-trailer-sparks-tons-of-questions-and-fan-theories-2001002175"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Warhammer 40,000: Dawn of War IV Commander Edition",
+      "url": "https://store.steampowered.com/app/1624417/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "url": "https://store.steampowered.com/app/2272360/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180/"
+    },
+    {
+      "name": "Cyberpunk 2077: Ultimate Edition",
+      "url": "https://store.steampowered.com/app/32470/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    }
+  ]
+}
