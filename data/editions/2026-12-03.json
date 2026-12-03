@@ -1,0 +1,814 @@
+{
+  "date": "2026-12-03",
+  "headline": {
+    "es": "Twitch se queda sin CEO y State of Decay 3 sale de Xbox hacia el acceso anticipado",
+    "en": "Twitch loses its CEO and State of Decay 3 heads to Early Access outside Xbox"
+  },
+  "intro": {
+    "es": "Dan Clancy anuncia que deja Twitch, y State of Decay 3 fija el 2 de marzo para su acceso anticipado con Secret Mode como editora; además, Marvel's Iron Man enseña su primer teaser.",
+    "en": "Dan Clancy says he is leaving Twitch, and State of Decay 3 sets March 2 for Early Access with Secret Mode as publisher; Marvel's Iron Man also shows its first teaser."
+  },
+  "stories": [
+    {
+      "id": "state-of-decay-3-acceso-anticipado-2-marzo-2027-secret-mode",
+      "category": "xbox",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340720/10fed4b9bfb0c458d8b5b545c6598cea1bf13eff/ss_10fed4b9bfb0c458d8b5b545c6598cea1bf13eff.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340720/capsule_616x353.jpg",
+        "credit": "Secret Mode / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1340720/"
+      },
+      "title": {
+        "es": "State of Decay 3 llegará en acceso anticipado a PC el 2 de marzo de 2027, con nueva editora",
+        "en": "State of Decay 3 enters PC Early Access on March 2, 2027, with a new publisher"
+      },
+      "dek": {
+        "es": "Undead Labs, ya separado de Xbox, pasa a publicar con Secret Mode; PS5 y Xbox Series esperarán a la versión completa.",
+        "en": "Undead Labs, now split from Xbox, publishes through Secret Mode; PS5 and Xbox Series wait for the full release."
+      },
+      "why": {
+        "es": "Seis años después de su anuncio, el juego de zombis por fin tiene fecha, pero fuera del paraguas de Xbox Game Studios.",
+        "en": "Six years after its reveal the zombie survival game finally has a date, but outside Xbox Game Studios."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/state-of-decay-3-launches-in-early-access-for-pc-on-march-2-2027"
+        },
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/"
+        },
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/state-of-decay-3-entrara-en-acceso-anticipado-en-pc-en-marzo-de-2027"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/state-of-decay-3/noticias/fin-han-pasado-6-anos-su-anuncio-state-of-decay-3-encara-recta-final-apunta-a-early-access-que-tiene-fecha-lanzamiento"
+        }
+      ],
+      "body": {
+        "es": [
+          "State of Decay 3 saldrá en acceso anticipado el 2 de marzo de 2027 en PC, a través de Steam y de la Microsoft Store. Según Gematsu, las versiones de PS5 y Xbox Series X|S llegarán con el lanzamiento completo.",
+          "El desarrollador sigue siendo Undead Labs, que se separó de Xbox este año, y la publicación correrá a cargo de Secret Mode, editora de Star Wars: Galactic Racer, según Game Developer. Xbox Wire, por su parte, presenta la fecha dentro de su programa de vista previa de juegos en PC.",
+          "El anuncio llega seis años después de la presentación original del juego. Las fuentes consultadas no indican precio."
+        ],
+        "en": [
+          "State of Decay 3 will enter Early Access on March 2, 2027 on PC, through Steam and the Microsoft Store. According to Gematsu, PS5 and Xbox Series X|S versions will arrive with the full release.",
+          "Undead Labs remains the developer after splitting from Xbox this year, and Secret Mode, publisher of Star Wars: Galactic Racer, will publish it, per Game Developer. Xbox Wire frames the date as part of its PC game preview program.",
+          "The announcement comes six years after the game's original reveal. The sources consulted do not mention pricing."
+        ]
+      }
+    },
+    {
+      "id": "marvels-iron-man-primer-teaser-ea-motive-ps5-xbox-pc",
+      "category": "juegos",
+      "title": {
+        "es": "EA y Motive muestran el primer teaser de Marvel's Iron Man, con tráiler completo hoy",
+        "en": "EA and Motive show the first Marvel's Iron Man teaser, with the full trailer today"
+      },
+      "dek": {
+        "es": "El juego está confirmado para PS5, Xbox Series y PC, aún sin fecha de lanzamiento.",
+        "en": "The game is confirmed for PS5, Xbox Series and PC, with no release date yet."
+      },
+      "why": {
+        "es": "Es la primera vez que EA enseña el juego de forma oficial, después de que se filtrara un vídeo en desarrollo.",
+        "en": "It is EA's first official showing, after a work-in-progress video leaked."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/marvel-iron-man-trailer/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/marvels-iron-man-ps5-reveal-coming-tomorrow-new-trailer-teased"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026336032/marvels-iron-man-estrena-su-primer-teaser-y-pone-fecha-al-trailer-completo/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Electronic Arts y Motive Studio han publicado el primer teaser oficial de Marvel's Iron Man, un proyecto anunciado en 2022. Gematsu confirma que saldrá en PS5, Xbox Series y PC.",
+          "El tráiler completo se estrena hoy, 3 de diciembre, a las 8:00 de la costa oeste de EE. UU. (17:00 en la España peninsular), según GameSpot y Vandal.",
+          "Todavía no hay fecha ni ventana de lanzamiento. Push Square recuerda que hasta ahora solo se había visto un fragmento filtrado."
+        ],
+        "en": [
+          "Electronic Arts and Motive Studio have released the first official teaser for Marvel's Iron Man, a project announced in 2022. Gematsu confirms it is coming to PS5, Xbox Series and PC.",
+          "The full trailer premieres today, December 3, at 8 a.m. PT (5 p.m. in mainland Spain), per GameSpot and Vandal.",
+          "There is no release date or window yet. Push Square notes that until now only a leaked clip had been seen."
+        ]
+      }
+    },
+    {
+      "id": "dan-clancy-deja-ceo-twitch-sin-sucesor",
+      "category": "industria",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Twitch_logoname_2019.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Twitch_logoname_2019.jpg",
+        "credit": "Twitch / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Twitch_logoname_2019.jpg",
+        "license": "Public domain"
+      },
+      "title": {
+        "es": "Dan Clancy deja el cargo de CEO de Twitch y se dedicará a hacer streaming",
+        "en": "Dan Clancy steps down as Twitch CEO to focus on streaming"
+      },
+      "dek": {
+        "es": "Seguirá al frente hasta que se nombre un sucesor, que todavía no se ha anunciado.",
+        "en": "He stays on until a successor is named; none has been announced."
+      },
+      "why": {
+        "es": "Twitch cambia de mando tras un periodo con polémicas con los creadores y con su política sobre IA.",
+        "en": "Twitch changes leadership after a period of creator backlash and controversy over its AI policy."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/streamers/noticias/twitch-vive-fin-era-dan-clancy-ceo-plataforma-streaming-ha-anunciado-que-abandonara-puesto"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/twitch-ceo-dan-clancy-announces-shock-departure/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/dan-clancy-stepping-down-as-twitch-ceo-to-focus-on-his-own-streams-and-issues-he-cares-deeply-about"
+        }
+      ],
+      "body": {
+        "es": [
+          "Dan Clancy ha anunciado en el blog de Twitch que deja el puesto de CEO tras casi cuatro años al frente, según GameSpot y 3DJuegos. Explica que el cargo ha consumido buena parte de su tiempo y su energía y que quiere dedicarse a temas como el papel de la tecnología en la sociedad.",
+          "Twitch no ha anunciado sucesor. Clancy seguirá como CEO durante la transición y después dejará la empresa para dedicarse a crear contenido como streamer, según 3DJuegos.",
+          "GameSpot lo enmarca en una etapa turbulenta de la plataforma, con críticas de los creadores y polémicas por sus políticas sobre IA."
+        ],
+        "en": [
+          "Dan Clancy has announced in a Twitch blog post that he is stepping down as CEO after almost four years, per GameSpot and 3DJuegos. He says the role has consumed much of his time and energy and that he wants to focus on issues such as technology's role in society.",
+          "Twitch has not named a successor. Clancy will remain CEO during the transition and then leave the company to create content as a streamer, per 3DJuegos.",
+          "GameSpot frames it within a turbulent period for the platform, with creator backlash and controversy over AI policies."
+        ]
+      }
+    },
+    {
+      "id": "dan-houser-absurd-ventures-smilegate-segundo-juego-2027",
+      "category": "industria",
+      "title": {
+        "es": "Dan Houser firma con Smilegate un segundo juego de mundo abierto satírico",
+        "en": "Dan Houser signs a second satirical open-world game with Smilegate"
+      },
+      "dek": {
+        "es": "Absurd Ventures dice que el proyecto está en «pleno desarrollo» y que se mostrará en 2027.",
+        "en": "Absurd Ventures says the project is in full-scale development and will be shown in 2027."
+      },
+      "why": {
+        "es": "El cofundador de Rockstar vuelve a escena justo cuando GTA 6 acaba de salir, con un juego de comedia en mundo abierto.",
+        "en": "Rockstar's co-founder returns to the spotlight just as GTA 6 launches, with a comedy open-world game."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/smilegate-to-publish-absurd-ventures-untitled-aaa-open-world-satirical-action-adventure-game"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/gta-5-and-red-dead-redemption-2-writer-dan-houser-says-his-new-comedy-open-world-game-is-headed-for-a-2027-reveal-2001002650"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026336026/el-cofundador-de-rockstar-firma-un-segundo-juego-con-smilegate-accion-en-un-mundo-abierto-satirico/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Smilegate publicará un juego AAA de acción y aventuras de mundo abierto y tono satírico, aún sin título, de Absurd Ventures, el estudio de Dan Houser. Amplía el acuerdo previo de ambas compañías en torno a A Better Paradise, un proyecto de ciencia ficción.",
+          "Según Gematsu, el juego se desarrolla en el «Absurdaverse», un universo de comedia y sátira que incluye cortos y una serie animada, y está en pleno desarrollo en los estudios de Absurd Ventures, sobre todo en Absurd Marin. Houser es director creativo y guionista principal.",
+          "Los primeros detalles se darán a conocer en 2027, tal y como recogen PC Gamer y Kotaku."
+        ],
+        "en": [
+          "Smilegate will publish an untitled AAA open-world satirical action-adventure game from Dan Houser's Absurd Ventures. It expands the companies' earlier partnership on A Better Paradise, a sci-fi project.",
+          "According to Gematsu, the game is set in the \"Absurdaverse\", a comedy-satire universe that also includes animated shorts and a series, and is in full-scale development at Absurd Ventures' studios, mainly Absurd Marin. Houser is creative director and lead writer.",
+          "First details will be revealed in 2027, as reported by PC Gamer and Kotaku."
+        ]
+      }
+    },
+    {
+      "id": "gta-6-juego-fisico-mas-vendido-eeuu-2026-sin-disco",
+      "category": "juegos",
+      "title": {
+        "es": "GTA 6, sin disco en la caja, ya es el juego físico más vendido del año en EE. UU.",
+        "en": "GTA 6, with no disc in the box, is already the best-selling physical game of the year in the US"
+      },
+      "dek": {
+        "es": "Según Circana, su edición «código en caja» supera en unidades y dólares a cualquier otro lanzamiento físico desde Zelda: Tears of the Kingdom.",
+        "en": "According to Circana, its code-in-box edition tops every physical release in units and dollars since Zelda: Tears of the Kingdom."
+      },
+      "why": {
+        "es": "Los datos incluyen solo unos pocos días de ventas, así que la cifra final de la semana puede ser mayor.",
+        "en": "The data covers only a few days of sales, so the final week's figure may be higher."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/no-disc-no-buy-gta-6s-code-in-box-is-already-usas-biggest-physical-release-of-2026"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/lanzamiento-gta-6-ha-sido-grande-que-su-efecto-se-ha-notado-steam-eso-que-mundo-abierto-rockstar-no-esta-pc"
+        }
+      ],
+      "body": {
+        "es": [
+          "Mat Piscatella, analista de Circana, ha señalado que GTA 6 ya es el lanzamiento físico más vendido de 2026 en EE. UU., y el mayor en unidades y dólares desde The Legend of Zelda: Tears of the Kingdom, según Push Square.",
+          "La paradoja es que la edición en tienda no incluye disco: es una caja con un código de descarga y un póster. Push Square recuerda que los datos de Circana solo cubren un par de días de ventas.",
+          "GameSpot añade que el juego vendió más de 32 millones de copias el día de su estreno, una cifra que atribuye a datos publicados antes."
+        ],
+        "en": [
+          "Circana analyst Mat Piscatella says GTA 6 is already the best-selling physical release of 2026 in the US, and the biggest in units and dollars since The Legend of Zelda: Tears of the Kingdom, per Push Square.",
+          "The twist is that the retail edition has no disc: it is a box with a download code and a poster. Push Square notes the Circana data covers only a couple of days of sales.",
+          "GameSpot adds that the game sold over 32 million copies on launch day, a figure it attributes to previously published data."
+        ]
+      }
+    },
+    {
+      "id": "xbox-herramientas-desarrolladores-sin-aprobacion-concepto-playtest",
+      "category": "xbox",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Xbox_Series_X%E3%81%A8Series_S.jpg/1280px-Xbox_Series_X%E3%81%A8Series_S.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Xbox_Series_X%E3%81%A8Series_S.jpg/960px-Xbox_Series_X%E3%81%A8Series_S.jpg",
+        "credit": "Kyu3a / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X%E3%81%A8Series_S.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "title": {
+        "es": "Xbox simplifica el desarrollo: elimina la aprobación de concepto y permite usar consolas retail como kits",
+        "en": "Xbox simplifies development: concept approval dropped and retail consoles usable as devkits"
+      },
+      "dek": {
+        "es": "Un paquete de mejoras en rendimiento, publicación y alcance, con el escalado FSR 4.1.2 ya disponible.",
+        "en": "A package of performance, shipping and reach upgrades, with FSR 4.1.2 upscaling now available."
+      },
+      "why": {
+        "es": "Xbox intenta atraer a estudios pequeños reduciendo trabas de certificación y de hardware.",
+        "en": "Xbox is trying to attract smaller studios by cutting certification and hardware hurdles."
+      },
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/xbox-announces-developer-updates-for-performance-shipping-and-testing"
+        },
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/asha-sharma-reveals-12-new-improvements-coming-to-xbox-game-developers"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/xbox-makes-changes-to-simplify-game-development/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Xbox ha anunciado en Xbox Wire una serie de mejoras para desarrolladores agrupadas en rendimiento, publicación y alcance. En rendimiento, el escalado AMD FSR 4.1.2 y su variante Lite ya están disponibles, y el compilador de shaders del GDK promete compilar de 4 a 5 veces más rápido.",
+          "En publicación desaparece el paso de aprobación de concepto, que según Xbox ahorra hasta 14 días laborables, y los miembros de ID@Xbox pueden activar una consola retail como kit de desarrollo desde el 2 de diciembre.",
+          "En alcance, los desarrolladores podrán compartir builds privadas con hasta 10.000 jugadores sin certificación, y se acaba con los logros duplicados para una misma experiencia entre plataformas. Pure Xbox atribuye el anuncio a la CEO de Xbox, Asha Sharma."
+        ],
+        "en": [
+          "Xbox has announced a set of developer improvements on Xbox Wire, grouped into performance, shipping and reach. On performance, AMD FSR 4.1.2 upscaling and its Lite variant are available, and the GDK shader compiler is said to compile 4-5x faster.",
+          "On shipping, the up-front concept approval step is gone, saving up to 14 business days according to Xbox, and ID@Xbox members can activate a retail console as a devkit starting December 2.",
+          "On reach, developers will be able to share private builds with up to 10,000 players without certification, and duplicate achievements for the same experience across platforms will end. Pure Xbox credits the announcement to Xbox CEO Asha Sharma."
+        ]
+      }
+    },
+    {
+      "id": "id-software-exempleados-despidos-xbox-136-sorpresa",
+      "category": "industria",
+      "title": {
+        "es": "Exempleados de id Software: los despidos de Xbox fueron «un shock» en un estudio ya reducido",
+        "en": "Former id Software devs: Xbox's layoffs were a shock at an already lean studio"
+      },
+      "dek": {
+        "es": "Esperaban unos 10 recortes como máximo; fueron 136 personas este verano, según VGC.",
+        "en": "They expected 10 cuts at most; 136 people were laid off this summer, per VGC."
+      },
+      "why": {
+        "es": "Los testimonios aportan detalle sobre cómo se vivió por dentro la reestructuración de Xbox.",
+        "en": "The accounts add detail on how Xbox's restructuring was experienced from the inside."
+      },
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/former-id-software-devs-say-xboxs-layoffs-were-just-shocking-because-it-was-a-lean-studio-with-nowhere-to-cut/"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026336031/los-ultimos-despidos-de-id-software-sorprendieron-al-estudio-pensabamos-que-iban-a-ser-10-personas-maximo/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Andrew Willis y Dustin Land, antiguos productor y programador principal de id Software, han contado que los despidos de Xbox de este verano les pillaron por sorpresa. «Pensábamos que serían 10 personas, como máximo», dijo Land, según VGC.",
+          "Según el mismo medio, la plantilla era deliberadamente reducida: Land afirma que el productor ejecutivo Marty Stratton la mantuvo así para hacerla menos vulnerable, y que «no había dónde recortar». Vandal cifra los despidos en 136 personas.",
+          "Willis y Land han fundado Hidden Horses, un estudio propiedad de sus empleados. VGC añade que la CEO de Xbox, Asha Sharma, ha dicho que id ya trabaja en su próximo juego."
+        ],
+        "en": [
+          "Andrew Willis and Dustin Land, former id Software producer and principal programmer, say Xbox's layoffs this summer caught them by surprise. \"We thought it would've been 10 people, max,\" Land said, per VGC.",
+          "The same outlet reports the team was deliberately lean: Land says executive producer Marty Stratton kept it that way to make it less vulnerable, and that there was \"nowhere to cut\". Vandal puts the layoffs at 136 people.",
+          "Willis and Land have since co-founded Hidden Horses, an employee-owned studio. VGC adds that Xbox CEO Asha Sharma has said id is already working on its next game."
+        ]
+      }
+    },
+    {
+      "id": "metro-2039-gold-4-febrero-2027-gameplay-18-minutos",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/876b7a38dd916f1a62585d87fd9900c47980f8b6/ss_876b7a38dd916f1a62585d87fd9900c47980f8b6.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/6998fb70f896b0f155061de0b472a8262bd06ef9/header.jpg",
+        "credit": "Deep Silver / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2590240/"
+      },
+      "title": {
+        "es": "Metro 2039 llega a fase gold y confirma el 4 de febrero de 2027 con 18 minutos de juego",
+        "en": "Metro 2039 goes gold, confirms February 4, 2027 and shows 18 minutes of gameplay"
+      },
+      "dek": {
+        "es": "4A Games asegura que el juego está terminado en todas las plataformas.",
+        "en": "4A Games says the game is finished on all platforms."
+      },
+      "why": {
+        "es": "Quita incertidumbre a una fecha que los fans temían ver retrasada.",
+        "en": "It removes doubt around a date fans feared might slip."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026336010/metro-2039-ya-esta-terminado-4a-games-confirma-que-estara-listo-para-el-4-de-febrero-y-no-se-retrasara/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/metro-2039-gets-18-minutes-of-gritty-gameplay-after-post-apocalyptic-adventure-goes-gold"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/metro-2039/noticias/buenas-noticias-esperas-nuevo-metro-hay-99-9-posibilidades-que-no-se-retrase-asi-ha-confirmado-su-estudio"
+        }
+      ],
+      "body": {
+        "es": [
+          "4A Games ha anunciado que Metro 2039 ha entrado en fase gold en todas las plataformas, es decir, que está listo para su distribución. El lanzamiento sigue fijado para el 4 de febrero de 2027 en PC, PS5 y Xbox Series X|S, según Vandal.",
+          "Para celebrarlo, el estudio ha publicado unos 18 minutos de juego de una misión. Push Square señala que el vídeo está montado con fragmentos y sin escenas cinemáticas, y que según IGN la misión completa puede durar tres horas o más.",
+          "3DJuegos recoge además que el estudio da por muy improbable un nuevo retraso."
+        ],
+        "en": [
+          "4A Games has announced that Metro 2039 has gone gold on all platforms, meaning it is ready for distribution. Release remains set for February 4, 2027 on PC, PS5 and Xbox Series X|S, per Vandal.",
+          "To mark it, the studio released around 18 minutes of footage from a single mission. Push Square notes the video is edited from segments with cutscenes removed, and that per IGN the full mission can take three hours or more.",
+          "3DJuegos also reports the studio considers another delay highly unlikely."
+        ]
+      }
+    },
+    {
+      "id": "panzer-dragoon-zwei-remake-21-enero-2027-switch-2",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417530/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417530/3895a78657b1dc8bbc3162e7565065fdd31f178f/header.jpg",
+        "credit": "Forever Entertainment S. A. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3417530/"
+      },
+      "title": {
+        "es": "Panzer Dragoon Zwei: Remake sale el 21 de enero de 2027 y salta a Switch 2",
+        "en": "Panzer Dragoon Zwei: Remake launches January 21, 2027 and moves to Switch 2"
+      },
+      "dek": {
+        "es": "Forever Entertainment fija fecha para PS5, Xbox Series, Switch 2 y PC.",
+        "en": "Forever Entertainment dates it for PS5, Xbox Series, Switch 2 and PC."
+      },
+      "why": {
+        "es": "El remake de la entrega de Saturn llevaba años sin fecha desde su anuncio.",
+        "en": "The remake of the Saturn sequel had gone years without a date since its announcement."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/sega-saturn-fans-rejoice-panzer-dragoon-2-remake-finally-lands-on-ps5-in-january"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026336018/el-mitico-panzer-dragoon-zwei-de-sega-regresara-en-enero-con-un-remake-para-ps5-xbox-series-switch-2-y-pc/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Forever Entertainment ha confirmado que Panzer Dragoon Zwei: Remake llegará el 21 de enero de 2027 a PS5, Xbox Series, Switch 2 y PC, según Gematsu y Vandal.",
+          "Nintendo Life subraya que la editora ha cambiado de plan en Nintendo: el juego sale en Switch 2 y deja atrás la versión prevista para la eShop de la Switch original.",
+          "Push Square apunta que el remake, anunciado hace ocho años, no había dado noticias desde que se confirmó para PS5 y PS4 en 2025."
+        ],
+        "en": [
+          "Forever Entertainment has confirmed Panzer Dragoon Zwei: Remake will launch January 21, 2027 on PS5, Xbox Series, Switch 2 and PC, per Gematsu and Vandal.",
+          "Nintendo Life stresses the publisher changed its Nintendo plans: the game now targets Switch 2, dropping the version planned for the original Switch eShop.",
+          "Push Square notes the remake, announced eight years ago, had been quiet since it was confirmed for PS5 and PS4 in 2025."
+        ]
+      }
+    },
+    {
+      "id": "pokemon-pokopia-dazzling-decorations-9-diciembre-galcremie",
+      "category": "nintendo",
+      "title": {
+        "es": "Pokémon Pokopia estrena el 9 de diciembre su DLC «Dazzling Decorations» con Galcremie",
+        "en": "Pokémon Pokopia gets its Dazzling Decorations DLC on December 9, with Galcremie"
+      },
+      "dek": {
+        "es": "Ese mismo día llega una actualización gratuita con búsqueda de objetos y cámara con dron.",
+        "en": "A free update the same day adds item search and a drone camera."
+      },
+      "why": {
+        "es": "La actualización gratuita resuelve la queja de perder objetos colocados, algo que Nintendo Life consideraba uno de los grandes fallos del juego.",
+        "en": "The free update tackles misplaced items, which Nintendo Life counted among the game's biggest annoyances."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopias-next-free-update-will-finally-fix-one-of-its-most-annoying-issues"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-dazzling-decoration-dlc-introduces-galcremie"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/pokemon-pokopia-dlc-expansion-pass-part-2-dazzling-decorations-details-new-features-version-3-0-0-update"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026336025/pokemon-pokopia-desvela-un-nuevo-pokemon-y-actividades-para-su-proxima-expansion/"
+        }
+      ],
+      "body": {
+        "es": [
+          "La segunda parte del pase de expansión de Pokémon Pokopia, «Dazzling Decorations», sale el 9 de diciembre y suma funciones de decoración y un nuevo compañero, Galcremie, según Nintendo Life.",
+          "Ese mismo día habrá una actualización gratuita para todos los jugadores: una búsqueda de objetos en la Colección del Pokédex que indica dónde está guardado cada uno, una cámara con dron para fotos desde distintos ángulos y un límite de fotos que sube de 80 a 200.",
+          "Gematsu detalla las novedades del DLC y de la versión 3.0.0 del juego."
+        ],
+        "en": [
+          "The second part of Pokémon Pokopia's expansion pass, Dazzling Decorations, launches December 9, adding decoration features and a new companion, Galcremie, per Nintendo Life.",
+          "The same day brings a free update for all players: an item search in the Pokédex Collection that points to where each item is stored, a drone camera for photos from different angles, and a photo cap raised from 80 to 200.",
+          "Gematsu details the DLC's features and the game's version 3.0.0 update."
+        ]
+      }
+    },
+    {
+      "id": "gta-6-licencias-musica-11-16-millones-the-ankler",
+      "category": "juegos",
+      "title": {
+        "es": "La música de GTA 6 habría costado entre 11 y 16 millones de dólares en licencias",
+        "en": "GTA 6's music reportedly cost $11 to $16 million in licensing"
+      },
+      "dek": {
+        "es": "Un informe de The Ankler, basado en una tarifa de licencias, habla de más de 800 canciones.",
+        "en": "A report by The Ankler, based on a licensing rate card, covers over 800 songs."
+      },
+      "why": {
+        "es": "Es una estimación, no una cifra confirmada por Rockstar, y el propio autor admite que podría ser mayor.",
+        "en": "It is an estimate, not a figure confirmed by Rockstar, and the author concedes it could be higher."
+      },
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-music-reportedly-cost-between-11-and-16-million/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6s-ridiculous-soundtrack-cost-usd16-million-to-license"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según un reportaje exclusivo de The Ankler recogido por Insider Gaming, Rockstar habría gastado entre 11 y 16 millones de dólares en licenciar la música de GTA 6, que incluye más de 800 canciones.",
+          "El informe se basa en un documento de tarifas revisado por el periodista Robert Levine. Insider Gaming apunta que se habría pagado hasta 40.000 dólares por los derechos de una sola canción, y que Levine admite que la cifra superior podría quedarse corta.",
+          "Rockstar no ha confirmado estos importes, así que conviene tomarlos como una estimación."
+        ],
+        "en": [
+          "According to an exclusive The Ankler report relayed by Insider Gaming, Rockstar reportedly spent between $11 million and $16 million licensing GTA 6's music, which spans more than 800 songs.",
+          "The report is based on a rate-card document reviewed by journalist Robert Levine. Insider Gaming says up to $40,000 was reportedly paid for the rights to a single song, and that Levine allows the top figure may be higher.",
+          "Rockstar has not confirmed these amounts, so they should be read as an estimate."
+        ]
+      }
+    },
+    {
+      "id": "gamestop-subasta-game-informer-vault-14889-objetos",
+      "category": "industria",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/GameStop_store_Ypsilanti.JPG/1280px-GameStop_store_Ypsilanti.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/GameStop_store_Ypsilanti.JPG/960px-GameStop_store_Ypsilanti.JPG",
+        "credit": "Dwight Burdette / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:GameStop_store_Ypsilanti.JPG",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "title": {
+        "es": "GameStop subasta el «Game Informer Vault» con casi 15.000 objetos y los exredactores protestan",
+        "en": "GameStop auctions the Game Informer Vault with nearly 15,000 items as ex-staff object"
+      },
+      "dek": {
+        "es": "La colección de recuerdos de la revista está en eBay; PC Gamer recoge la petición de donarla.",
+        "en": "The magazine's memorabilia collection is on eBay; PC Gamer relays calls to donate it."
+      },
+      "why": {
+        "es": "La subasta reabre el debate sobre el cierre de Game Informer en 2024 y el destino de su archivo.",
+        "en": "The sale reopens debate over Game Informer's 2024 closure and the fate of its archive."
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/gamestop-is-auctioning-off-a-game-informer-vault-with-14-889-items-of-videogame-memorabilia-hardware-and-games-collected-by-the-long-running-magazine-and-former-staff-arent-happy-donate-it-or-give-it-back-to-us-so-we-can/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/gamestop-auctions-off-priceless-game-informer-vault-2001002777"
+        }
+      ],
+      "body": {
+        "es": [
+          "GameStop ha puesto en subasta en eBay el «Game Informer Vault», un archivo de 14.889 piezas de recuerdos, hardware y juegos reunidos por la revista, según PC Gamer. Kotaku cita estatuas de Lara Croft a tamaño real, una armadura asistida de Fallout 4 y juegos completos desde la era Atari 2600 y NES.",
+          "Kotaku recuerda que la colección salió de las oficinas durante una reforma y no volvió, y que GameStop cerró la revista en 2024 y despidió a toda la plantilla. Los derechos de Game Informer los adquirió Gunzilla Games en 2025.",
+          "El titular de PC Gamer recoge la reacción de antiguos redactores, que piden donar la colección o devolvérsela. Kotaku informaba de más de 80 pujas y hasta 20.900 dólares en el momento de escribir su artículo."
+        ],
+        "en": [
+          "GameStop has put the Game Informer Vault up for auction on eBay, an archive of 14,889 pieces of memorabilia, hardware and games gathered by the magazine, per PC Gamer. Kotaku cites life-size Lara Croft statues, Fallout 4 Power Armor and complete-in-box games going back to the Atari 2600 and NES.",
+          "Kotaku notes the collection was moved out of the offices during a renovation and never returned, and that GameStop shut the magazine in 2024 and fired its staff. Gunzilla Games acquired Game Informer's rights in 2025.",
+          "PC Gamer's headline quotes former staff asking for the collection to be donated or given back to them. Kotaku reported over 80 bids and up to $20,900 at the time of writing."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Fallout 76 añade mascotas en una actualización gratuita y se podrá jugar gratis durante una semana, según Vandal.",
+        "en": "Fallout 76 adds pets in a free update, with a free-play week, per Vandal."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026336013/fallout-76-recibe-una-actualizacion-gratuita-que-permite-viajar-con-mascotas-y-se-podra-jugar-gratis-una-semana/"
+      }
+    },
+    {
+      "text": {
+        "es": "Epic ha conseguido que el sistema anticopia de Fortnite funcione en Linux, aunque aún no se puede entrar en torneos desde ese sistema, según PC Gamer.",
+        "en": "Epic has got Fortnite's anti-cheat working on Linux, though tournaments are not yet playable there, per PC Gamer."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/"
+      }
+    },
+    {
+      "text": {
+        "es": "Itch.io anuncia un evento propio de juegos indie en febrero tras la cancelación del Steam Next Fest por parte de Valve.",
+        "en": "Itch.io announces its own indie showcase for February after Valve cancelled Steam Next Fest."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026336034/valve-cancelo-el-proximo-steam-next-fest-y-ahora-itchio-responde-con-su-propio-evento-para-febrero/"
+      }
+    },
+    {
+      "text": {
+        "es": "Los juegos de Steam que declaran usar IA han crecido un 455 % en dos años, según un análisis recogido por Vandal; Kotaku habla de un aumento cercano al 500 %.",
+        "en": "Steam games disclosing AI use have grown 455% in two years, per an analysis covered by Vandal; Kotaku cites a rise near 500%."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026336012/el-problema-con-la-ia-de-steam-el-numero-de-juegos-de-steam-que-han-usado-ia-ha-subido-en-un-455-en-dos-anos/"
+      }
+    },
+    {
+      "text": {
+        "es": "Rockstar confirma que valoró un tercer protagonista para GTA 6, según IGN.",
+        "en": "Rockstar confirms it considered a third protagonist for GTA 6, per IGN."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/rockstar-games-considered-a-third-protagonist-for-gta-6-and-fans-have-apparently-discovered-references-to-it"
+      }
+    },
+    {
+      "text": {
+        "es": "Zaleste se retrasa a 2027 en Japón, según Gematsu.",
+        "en": "Zaleste is delayed to 2027 in Japan, per Gematsu."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/zaleste-delayed-to-2027-in-japan"
+      }
+    },
+    {
+      "text": {
+        "es": "Funghi Days saldrá el 22 de abril de 2027 en Switch 2.",
+        "en": "Funghi Days launches April 22, 2027 on Switch 2."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/funghi-days-launches-april-22-2027-for-switch-2"
+      }
+    },
+    {
+      "text": {
+        "es": "Kuro Games anuncia Burn Nor Blaze, un juego de acción multijugador.",
+        "en": "Kuro Games announces Burn Nor Blaze, a multiplayer action game."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/kuro-games-announces-multiplayer-action-game-burn-nor-blaze"
+      }
+    },
+    {
+      "text": {
+        "es": "Subnautica 2 recibe su primera gran actualización, con una nueva región y un vehículo, según Vandal.",
+        "en": "Subnautica 2 gets its first major update with a new region and a vehicle, per Vandal."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026336009/subnautica-2-recibe-su-primera-gran-actualizacion-con-una-nueva-region-un-vehiculo-y-mucho-mas-contenido/"
+      }
+    },
+    {
+      "text": {
+        "es": "Los empleados de Rockstar que votaron contra el sindicato citan el momento elegido y los bonus esperados por GTA 6, según PC Gamer.",
+        "en": "Rockstar employees who voted against the union cite timing and expected GTA 6 bonuses, per PC Gamer."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Rayman Legends Retold",
+      "platforms": "Switch 2, PS5, Xbox Series",
+      "note": {
+        "es": "3 de diciembre (Xbox, según Pure Xbox)",
+        "en": "December 3 (Xbox, per Pure Xbox)"
+      },
+      "url": "https://www.purexbox.com/news/2026/12/the-first-reviews-have-dropped-for-rayman-legends-retold-launches-on-xbox-this-thursday"
+    },
+    {
+      "title": "Waltz and Jam",
+      "platforms": "PS5",
+      "note": {
+        "es": "3 de diciembre",
+        "en": "December 3"
+      },
+      "url": "https://blog.playstation.com/2026/12/02/how-one-ghost-sketch-became-waltz-and-jam-coming-to-ps5-on-december-3/"
+    },
+    {
+      "title": "Pokémon Pokopia: Dazzling Decorations",
+      "platforms": "Switch 2",
+      "note": {
+        "es": "9 de diciembre (DLC)",
+        "en": "December 9 (DLC)"
+      },
+      "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopias-next-free-update-will-finally-fix-one-of-its-most-annoying-issues"
+    },
+    {
+      "title": "UFC 6: Pride FC Expansion",
+      "platforms": "PS5",
+      "note": {
+        "es": "11 de diciembre",
+        "en": "December 11"
+      },
+      "url": "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/"
+    },
+    {
+      "title": "Panzer Dragoon Zwei: Remake",
+      "platforms": "PS5, Xbox Series, Switch 2, PC",
+      "note": {
+        "es": "21 de enero de 2027",
+        "en": "January 21, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc"
+    },
+    {
+      "title": "Metro 2039",
+      "platforms": "PC, PS5, Xbox Series",
+      "note": {
+        "es": "4 de febrero de 2027",
+        "en": "February 4, 2027"
+      },
+      "url": "https://vandal.elespanol.com/noticia/2026336010/metro-2039-ya-esta-terminado-4a-games-confirma-que-estara-listo-para-el-4-de-febrero-y-no-se-retrasara/"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Antiguos redactores de Game Informer protestan por la subasta de su archivo por parte de GameStop y piden donarlo.",
+        "en": "Former Game Informer staff protest GameStop's auction of the magazine's archive and ask for it to be donated."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/gamestop-is-auctioning-off-a-game-informer-vault-with-14-889-items-of-videogame-memorabilia-hardware-and-games-collected-by-the-long-running-magazine-and-former-staff-arent-happy-donate-it-or-give-it-back-to-us-so-we-can/"
+      }
+    },
+    {
+      "text": {
+        "es": "Los aficionados a los juegos físicos critican el uso de Game-Key Card en Kirby and the World Beyond; Nintendo ha publicado una explicación.",
+        "en": "Physical-media fans criticise the Game-Key Card for Kirby and the World Beyond; Nintendo has issued a statement."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/nintendo-provides-statement-on-why-kirby-and-the-world-beyond-is-a-game-key-card"
+      }
+    },
+    {
+      "text": {
+        "es": "PETA protesta contra un restaurante real de GTA 6 usando al grupo activista del propio juego, según GameSpot.",
+        "en": "PETA protests a real-life GTA 6 restaurant using the game's in-universe activist group, per GameSpot."
+      },
+      "source": {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/peta-protests-real-life-gta-6-burger-pop-up-using-gtas-in-game-activist-group/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "url": "https://store.steampowered.com/app/2272360/"
+    },
+    {
+      "name": "Warhammer 40,000: Dawn of War IV Commander Edition",
+      "url": "https://store.steampowered.com/app/1624417/"
+    },
+    {
+      "name": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Cyberpunk 2077: Ultimate Edition",
+      "url": "https://store.steampowered.com/app/32470/"
+    },
+    {
+      "name": "Barotrauma - Home & Harbor Expansion",
+      "url": "https://store.steampowered.com/app/3714450/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180/"
+    }
+  ]
+}
