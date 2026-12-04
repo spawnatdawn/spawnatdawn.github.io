@@ -1,0 +1,780 @@
+{
+  "date": "2026-12-04",
+  "headline": {
+    "es": "GTA 6 confirma por fin su salto a PC y Halo cambia de manos hacia Activision",
+    "en": "GTA 6 finally points to PC and Halo moves into Activision's hands"
+  },
+  "intro": {
+    "es": "Take-Two menciona un lanzamiento comercial de GTA 6 en PC, Activision presenta a Methodical Games para el próximo Halo y Marvel's Iron Man fija ventana en 2027.",
+    "en": "Take-Two mentions a commercial PC release for GTA 6, Activision introduces Methodical Games for the next Halo, and Marvel's Iron Man sets a 2027 window."
+  },
+  "stories": [
+    {
+      "id": "gta-6-pc-lanzamiento-comercial-take-two-dmca",
+      "category": "juegos",
+      "title": {
+        "es": "Take-Two menciona por primera vez un «lanzamiento comercial» de GTA 6 en PC",
+        "en": "Take-Two mentions a commercial PC release of GTA 6 for the first time"
+      },
+      "dek": {
+        "es": "La referencia aparece en avisos DMCA contra proyectos no oficiales de GTA 6 para PC alojados en GitHub.",
+        "en": "The reference appears in DMCA notices against unofficial GTA 6 PC projects hosted on GitHub."
+      },
+      "why": {
+        "es": "Rockstar nunca había hablado oficialmente de una versión de PC; sigue sin haber fecha ni ventana.",
+        "en": "Rockstar had never officially discussed a PC version; there is still no date or window."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026337016/gta-6-tendra-un-lanzamiento-comercial-en-pc-confirma-taketwo/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Take-Two ha dejado caer que GTA 6 tendrá versión de PC. Según Vandal, la compañía lo hace en solicitudes DMCA para retirar de GitHub proyectos no oficiales de GTA 6 para ordenador, en los que habla de versiones no autorizadas que circulan «antes del lanzamiento comercial» propio.",
+          "Las notificaciones también denuncian el uso de versiones de consola obtenidas sin permiso y trabajo descompilado y recompilado. Hasta ahora Rockstar no había mencionado oficialmente el PC; el juego salió en PS5 y Xbox Series el 19 de noviembre de 2026.",
+          "No hay fecha oficial. Vandal recuerda que GTA 5 tardó 19 meses en llegar a PC tras las consolas, y que los rumores apuntan a los primeros meses de 2027, algo que Take-Two no ha confirmado."
+        ],
+        "en": [
+          "Take-Two has hinted that GTA 6 will get a PC version. According to Vandal, it does so in DMCA requests to remove unofficial GTA 6 PC projects from GitHub, referring to unauthorised builds circulating ahead of its own \"commercial release\".",
+          "The notices also complain about console builds obtained without permission and decompiled, recompiled work. Rockstar had not officially mentioned PC until now; the game launched on PS5 and Xbox Series on November 19, 2026.",
+          "There is no official date. Vandal notes GTA 5 took 19 months to reach PC after consoles, and that rumours point to early 2027, which Take-Two has not confirmed."
+        ]
+      }
+    },
+    {
+      "id": "methodical-games-activision-proximo-halo",
+      "category": "xbox",
+      "title": {
+        "es": "Activision presenta a Methodical Games, el estudio que liderará el próximo Halo",
+        "en": "Activision introduces Methodical Games, the studio leading the next Halo"
+      },
+      "dek": {
+        "es": "Con sede en Carolina del Norte, reúne a veteranos de Halo, Titanfall, Gears of War y Call of Duty.",
+        "en": "Based in North Carolina, it gathers veterans of Halo, Titanfall, Gears of War and Call of Duty."
+      },
+      "why": {
+        "es": "Halo pasa a manos del equipo de Call of Duty, un cambio de rumbo notable para la saga de Xbox.",
+        "en": "Halo moves into the Call of Duty publisher's hands, a notable shift for Xbox's flagship series."
+      },
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision"
+        },
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026337038/activision-compra-un-estudio-para-crear-el-halo-con-veteranos-de-call-of-duty-titanfall-y-fortnite/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Activision ha anunciado la adquisición de Methodical Games, un estudio que dirigirá el desarrollo del próximo juego de Halo. Game Developer sitúa al equipo en Carolina del Norte y cita a su responsable, Frank Gigilotti; el presidente de Activision, Robert Kostich, lo llama «encaje natural» para la saga.",
+          "Las fuentes difieren en la descripción del equipo: Vandal habla de veteranos de Call of Duty, Titanfall y Fortnite, y Push Square, de profesionales con experiencia en Halo, Titanfall y Gears of War. Game Developer añade que la compra la hacen Activision y Xbox y que no se ha revelado el precio.",
+          "No se han dado plataformas ni fecha para el nuevo juego."
+        ],
+        "en": [
+          "Activision has announced the acquisition of Methodical Games, a studio that will lead development of the next Halo game. Game Developer places the team in North Carolina and quotes its head, Frank Gigilotti; Activision president Robert Kostich calls it a \"natural fit\" for the series.",
+          "Sources differ on the team's pedigree: Vandal cites veterans of Call of Duty, Titanfall and Fortnite, while Push Square mentions experience on Halo, Titanfall and Gears of War. Game Developer adds that Activision and Xbox made the purchase and that no price was disclosed.",
+          "No platforms or release date were given for the new game."
+        ]
+      }
+    },
+    {
+      "id": "marvels-iron-man-primer-trailer-ventana-2027",
+      "category": "juegos",
+      "title": {
+        "es": "Marvel's Iron Man estrena tráiler completo y se fija para 2027",
+        "en": "Marvel's Iron Man gets its full trailer and a 2027 window"
+      },
+      "dek": {
+        "es": "EA Motive cuenta una historia original ambientada al inicio de la carrera de Tony Stark; habrá un Direct el 20 de enero.",
+        "en": "EA Motive tells an original story set early in Tony Stark's career; a Direct is set for January 20."
+      },
+      "why": {
+        "es": "Ayer solo había teaser y sin fecha: hoy el juego ya tiene ventana de lanzamiento y cita con un evento propio.",
+        "en": "Yesterday there was only a teaser with no date: today the game has a window and its own showcase."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/debut-marvels-iron-man-trailer-sets-a-2027-release-window"
+        },
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026337033/oficial-primer-trailer-de-marvels-iron-man-con-gameplay-y-fecha-para-ps5-xbox-series-y-pc/"
+        }
+      ],
+      "body": {
+        "es": [
+          "EA ha publicado el primer tráiler completo de Marvel's Iron Man, desarrollado por Motive. Según Push Square, es una aventura de acción para un jugador con una historia nueva, ambientada al principio de la carrera de Tony Stark y con Chicago como escenario destacado.",
+          "El juego llegará en 2027. Vandal lo confirma para PS5, Xbox Series y PC. Push Square cuenta que se podrá construir y personalizar la armadura y que el combate se basa en un sistema de cuatro cuadrantes.",
+          "EA ha convocado además un Marvel's Iron Man Direct el 20 de enero de 2027, que se emitirá en YouTube y Disney+, según Push Square."
+        ],
+        "en": [
+          "EA has released the first full trailer for Marvel's Iron Man, developed by Motive. Per Push Square, it is a single-player action-adventure with a new story set early in Tony Stark's career, with Chicago as a prominent setting.",
+          "The game arrives in 2027. Vandal confirms PS5, Xbox Series and PC. Push Square says players will build and customise armour and that combat uses a four-quadrant system.",
+          "EA has also scheduled a Marvel's Iron Man Direct for January 20, 2027, streaming on YouTube and Disney+, according to Push Square."
+        ]
+      }
+    },
+    {
+      "id": "divinity-larian-eleccion-consecuencias-baldurs-gate-3-lineal",
+      "category": "juegos",
+      "title": {
+        "es": "Larian promete que Divinity hará que Baldur's Gate 3 parezca «lineal»",
+        "en": "Larian says Divinity will make Baldur's Gate 3 look \"linear\""
+      },
+      "dek": {
+        "es": "Swen Vincke y el equipo detallan decisiones, facciones y cooperativo del próximo RPG, aún sin fecha.",
+        "en": "Swen Vincke and the team detail choices, factions and co-op in the upcoming RPG, still undated."
+      },
+      "why": {
+        "es": "Larian sube la apuesta tras Baldur's Gate 3, pero aún faltan varios años para jugarlo.",
+        "en": "Larian raises the bar after Baldur's Gate 3, but the game is still years away."
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/divinity-larian-studios/noticias/hace-que-baldur-s-gate-3-parezca-juego-lineal-divinity-proximo-rpg-fantasia-larian-promete-libertad-que-nunca"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/divinity-leap-from-baldurs-gate-3/"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3"
+        }
+      ],
+      "body": {
+        "es": [
+          "Larian Studios ha compartido nuevos detalles de Divinity. Según 3DJuegos, su director, Swen Vincke, asegura que el número de decisiones y consecuencias hará que Baldur's Gate 3 «parezca un juego lineal», y que el prólogo tendrá varias direcciones posibles.",
+          "El guionista Adam Smith explica que las acciones del jugador alteran el equilibrio entre facciones en un contexto «muy gris» y que una decisión temprana puede cerrar misiones futuras. Se podrá jugar en cooperativo, y las decisiones de un compañero podrán afectar a tu partida.",
+          "No hay fecha de lanzamiento; 3DJuegos habla de varios años de espera. Insider Gaming recoge que el consejero delegado de Larian lo describe como un «salto» respecto a Baldur's Gate 3."
+        ],
+        "en": [
+          "Larian Studios has shared new details on Divinity. Per 3DJuegos, director Swen Vincke says the number of choices and consequences will make Baldur's Gate 3 \"look like a linear game\", and that the prologue will branch in several directions.",
+          "Writer Adam Smith explains that player actions shift the balance between factions in a \"very grey\" setting, and an early choice can close off later quests. Co-op is confirmed, and a partner's decisions can affect your game.",
+          "There is no release date; 3DJuegos speaks of several years of waiting. Insider Gaming reports Larian's CEO calling it a \"leap\" from Baldur's Gate 3."
+        ]
+      }
+    },
+    {
+      "id": "stephen-gillett-nuevo-ceo-twitch-enero",
+      "category": "industria",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Twitch_headquarters.jpg/1280px-Twitch_headquarters.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Twitch_headquarters.jpg/960px-Twitch_headquarters.jpg",
+        "credit": "9yz / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Twitch_headquarters.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "title": {
+        "es": "Twitch nombra a Stephen Gillett nuevo CEO, un día después de la salida de Dan Clancy",
+        "en": "Twitch names Stephen Gillett new CEO a day after Dan Clancy's exit"
+      },
+      "dek": {
+        "es": "Gillett, de Verily y presidente del consejo de Discord, empezará en enero y dice que su prioridad es escuchar.",
+        "en": "Gillett, from Verily and Discord's board chair, starts in January and says his first priority is to listen."
+      },
+      "why": {
+        "es": "Twitch resuelve la sucesión muy rápido, aunque su historial en chats ya genera polémica entre usuarios.",
+        "en": "Twitch settles the succession quickly, though his chat history is already stirring debate among users."
+      },
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/twitch-stephen-gillett-new-ceo/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/twitchs-new-ceo-is-a-tech-guy-youve-never-heard-of-2001003386"
+        },
+        {
+          "name": "Kotaku (polémica)",
+          "url": "https://kotaku.com/gamers-are-already-culture-warring-over-new-twitch-ceos-chat-history-2001003417"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Twitch ha anunciado a Stephen Gillett como nuevo CEO, según Insider Gaming, un día después de que Dan Clancy comunicara su dimisión. Gillett es un fichaje externo: pasó los últimos seis años en Verily, la organización de investigación de Google, y dejará la presidencia del consejo de Discord a comienzos del año próximo.",
+          "Empezará en enero. En su mensaje en el blog de Twitch dice que su primera prioridad es «escuchar», pasando tiempo en directos, chats y servidores.",
+          "Kotaku recuerda que fue maestro de hermandad en World of Warcraft y que ya hay debate entre usuarios por su actividad en chats de algunos streamers."
+        ],
+        "en": [
+          "Twitch has named Stephen Gillett as its new CEO, per Insider Gaming, a day after Dan Clancy announced his resignation. Gillett is an outside hire: he spent the last six years at Verily, Google's research organisation, and will step down as chair of Discord's board in the new year.",
+          "He starts in January. In his Twitch blog post he says his first priority is to \"listen\", spending time in streams, chats and servers.",
+          "Kotaku notes he was a World of Warcraft guild master, and that users are already debating his activity in some streamers' chats."
+        ]
+      }
+    },
+    {
+      "id": "ps5-reacondicionadas-reserva-ps-direct-eeuu-18-diciembre",
+      "category": "playstation",
+      "title": {
+        "es": "Sony abre reservas de PS5 reacondicionadas en EE. UU. por la escasez de stock",
+        "en": "Sony opens refurbished PS5 pre-orders in the US amid scarce stock"
+      },
+      "dek": {
+        "es": "Digital a 499 $ y con disco a 549 $, con envío el 18 de diciembre y 12 meses de garantía.",
+        "en": "Digital at $499 and disc at $549, shipping December 18 with a 12-month warranty."
+      },
+      "why": {
+        "es": "Pocas veces Sony vende consolas reacondicionadas como salida a la falta de unidades en plena campaña navideña.",
+        "en": "It is unusual for Sony to turn to refurbished units as a stopgap during the holiday rush."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ps5-stock-is-so-scarce-sonys-now-taking-pre-orders-for-refurbished-units"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/refurbished-ps5s-are-so-hard-to-get-sony-is-making-people-pre-order-them-2001003422"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/sony-opens-refurbished-ps5-slim-model-bundles-for-pre-order-as-console-demand-soars"
+        }
+      ],
+      "body": {
+        "es": [
+          "Sony ha abierto en PS Direct la reserva de consolas PS5 reacondicionadas, solo en Estados Unidos. Según Push Square, la edición Digital con mando DualSense rojo cuesta 499 dólares y el modelo con disco, con mando negro, 549.",
+          "Los envíos están previstos para el 18 de diciembre. Sony asegura haber reparado, limpiado y probado cada unidad y ofrece 12 meses de garantía. Al publicarse la noticia no había PS5 Pro reacondicionadas.",
+          "Kotaku e IGN lo relacionan con la dificultad para encontrar PS5 y con una demanda que sigue siendo alta."
+        ],
+        "en": [
+          "Sony has opened pre-orders for refurbished PS5 consoles on PS Direct, in the US only. Per Push Square, the Digital Edition with a red DualSense costs $499 and the disc model with a black controller $549.",
+          "Shipping is set for December 18. Sony says each unit was repaired, cleaned and tested, and offers a 12-month warranty. No refurbished PS5 Pro models were listed at publication.",
+          "Kotaku and IGN tie it to the difficulty of finding PS5s and to demand that remains high."
+        ]
+      }
+    },
+    {
+      "id": "arc-raiders-game-pass-sorpresa-3-diciembre",
+      "category": "xbox",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/capsule_616x353.jpg",
+        "credit": "Embark Studios / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1808500/"
+      },
+      "title": {
+        "es": "ARC Raiders llega por sorpresa a Xbox Game Pass",
+        "en": "ARC Raiders joins Xbox Game Pass by surprise"
+      },
+      "dek": {
+        "es": "Disponible desde hoy en Ultimate, Premium y PC, una semana antes del modo PvE permanente.",
+        "en": "Available now on Ultimate, Premium and PC, a week before the permanent PvE mode."
+      },
+      "why": {
+        "es": "Suma a un gran éxito de extracción al catálogo justo antes de su mayor novedad de modos.",
+        "en": "It adds a major extraction hit to the catalogue just ahead of its biggest mode update."
+      },
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/"
+        },
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/three-more-games-added-to-xbox-game-pass-highlighted-by-a-massive-arc-raiders-surprise"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026337031/arc-raiders-llega-por-sorpresa-a-xbox-game-pass-justo-a-tiempo-del-modo-pve-permanente/"
+        }
+      ],
+      "body": {
+        "es": [
+          "ARC Raiders, el shooter de extracción de Embark Studios, se ha añadido a Xbox Game Pass el 3 de diciembre sin previo aviso, según Xbox Wire. Está en los niveles Ultimate, Premium y PC, en Series X|S, PC y la nube.",
+          "Pure Xbox cuenta que el catálogo recibe también FreeStyle Football 2 y Dumpster Gang, este último solo en PC por ahora.",
+          "Vandal señala que la llegada coincide con la semana previa al lanzamiento del modo PvE permanente."
+        ],
+        "en": [
+          "ARC Raiders, Embark Studios' extraction shooter, was added to Xbox Game Pass on December 3 without warning, per Xbox Wire. It is on Ultimate, Premium and PC tiers, on Series X|S, PC and cloud.",
+          "Pure Xbox says the catalogue also gains FreeStyle Football 2 and Dumpster Gang, the latter PC-only for now.",
+          "Vandal notes the arrival lands the week before the permanent PvE mode launches."
+        ]
+      }
+    },
+    {
+      "id": "alien-trilogy-definitive-edition-nightdive-2027",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023310/daca5aed1b46b8a3911395ed48f6b535b1bc6306/ss_daca5aed1b46b8a3911395ed48f6b535b1bc6306.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023310/f7be2ef9af37b2f7480b053845d5a6a9f7c20d10/header.jpg",
+        "credit": "Atari / Steam",
+        "creditUrl": "https://store.steampowered.com/app/5023310/"
+      },
+      "title": {
+        "es": "Nightdive anuncia Alien Trilogy: Definitive Edition para 2027",
+        "en": "Nightdive announces Alien Trilogy: Definitive Edition for 2027"
+      },
+      "dek": {
+        "es": "El clásico FPS de 1996 volverá renovado, con opción de volver a los gráficos originales.",
+        "en": "The 1996 FPS classic returns remastered, with an option to switch back to the original graphics."
+      },
+      "why": {
+        "es": "Nightdive suma otro título de los 90 a su catálogo de remasterizaciones.",
+        "en": "Nightdive adds another '90s title to its remaster catalogue."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ps1-fps-alien-trilogy-revived-by-nightdive-for-ps5"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/nintendo-switch-2/alien-trilogy-definitive-edition-anunciado-para-nintendo-switch-y-nintendo-switch-2/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Nightdive Studios ha anunciado Alien Trilogy: Definitive Edition, remasterización del shooter en primera persona de 1996 basado en las películas, que apareció en PS1, Saturn y MS-DOS. Llegará en 2027; Nintendo Life y Nintenderos mencionan Switch y Switch 2, y Push Square informa de una versión para PS5. Ninguna fuente da fecha concreta.",
+          "Según Nintendo Life, incluye sprites y modelos nuevos, cinemáticas escaladas y una interfaz renovada, con opción de activar los gráficos originales en cualquier momento. También añade resoluciones de 640x480 a 2560x1600, fotogramas sin límite y un modo de dificultad mejorada.",
+          "Se mantienen las armas clásicas, como el fusil de pulsos, la ametralladora inteligente y el lanzallamas, y el sensor de movimiento en pantalla."
+        ],
+        "en": [
+          "Nightdive Studios has announced Alien Trilogy: Definitive Edition, a remaster of the 1996 first-person shooter based on the films, originally on PS1, Saturn and MS-DOS. It arrives in 2027; Nintendo Life and Nintenderos mention Switch and Switch 2, and Push Square reports a PS5 version. No source gives a specific date.",
+          "Per Nintendo Life, it adds new sprites and models, upscaled cutscenes and a refreshed interface, with a toggle to return to the original graphics at any time. It also offers resolutions from 640x480 to 2560x1600, uncapped frame rates and an enhanced difficulty mode.",
+          "Classic weapons such as the pulse rifle, smartgun and flamethrower return, along with the on-screen motion tracker."
+        ]
+      }
+    },
+    {
+      "id": "the-game-awards-witcher-4-rumor-fromsoftware-10-diciembre",
+      "category": "juegos",
+      "title": {
+        "es": "The Game Awards: CD Projekt Red prepara algo de The Witcher y circula un rumor sobre FromSoftware",
+        "en": "The Game Awards: CD Projekt Red readies a Witcher update and a FromSoftware rumour circulates"
+      },
+      "dek": {
+        "es": "Geoff Keighley invita a los fans de The Witcher a seguir la gala del 10 de diciembre.",
+        "en": "Geoff Keighley tells Witcher fans to tune in to the December 10 show."
+      },
+      "why": {
+        "es": "La gala de la semana que viene perfila dos posibles grandes anuncios, uno confirmado a medias y otro solo rumor.",
+        "en": "Next week's show is shaping up with two possible big reveals, one half-confirmed and one pure rumour."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/the-witcher-4-teased-for-the-game-awards-next-week"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-witcher-4-fans-might-want-to-tune-in-to-the-game-awards-next-week/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026337026/the-witcher-estara-en-the-game-awards-y-todo-apunta-a-que-veremos-mas-de-the-witcher-4/"
+        },
+        {
+          "name": "Push Square (rumor)",
+          "url": "https://www.pushsquare.com/news/2026/12/rumour-elden-ring-dev-fromsoftware-set-to-unveil-ambitious-new-project-at-the-game-awards"
+        }
+      ],
+      "body": {
+        "es": [
+          "Geoff Keighley ha escrito que los fans de The Witcher deberían seguir The Game Awards, que se celebran el jueves 10 de diciembre, según Push Square. GameSpot y Vandal cuentan que CD Projekt Red respondió insinuando que habrá novedades; no han confirmado qué se mostrará, aunque todo apunta a The Witcher 4.",
+          "Rumor: según Push Square, el filtrador Longqi Bangbangtang, con aciertos previos sobre FromSoftware, asegura que el estudio presentará un nuevo juego de acción con combate a pie y con mechs, llamado «Ghostlights», dirigido por Masaru Yamamura y posiblemente para PS5 en 2027. Ni FromSoftware ni Sony lo han confirmado.",
+          "Hasta que llegue la gala, ambas informaciones deben tomarse con cautela: la primera es una insinuación y la segunda, una filtración."
+        ],
+        "en": [
+          "Geoff Keighley wrote that Witcher fans should keep an eye on The Game Awards, held Thursday, December 10, per Push Square. GameSpot and Vandal report CD Projekt Red replied hinting at news; it has not confirmed what will be shown, though it all points to The Witcher 4.",
+          "Rumour: according to Push Square, leaker Longqi Bangbangtang, who has a track record on FromSoftware, claims the studio will reveal a new action game mixing on-foot and mech combat called \"Ghostlights\", directed by Masaru Yamamura and possibly for PS5 in 2027. Neither FromSoftware nor Sony has confirmed it.",
+          "Until the show, treat both with caution: the first is a hint and the second a leak."
+        ]
+      }
+    },
+    {
+      "id": "mindseye-elimina-mision-blacklisted-demanda-cyberboi",
+      "category": "industria",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3265250/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3265250/1317291eb50fb52ae5bf630ec4234a54797577c5/header.jpg",
+        "credit": "Build A Rocket Boy / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3265250/"
+      },
+      "title": {
+        "es": "MindsEye retira discretamente la misión «Blacklisted» mientras sigue la demanda contra un youtuber",
+        "en": "MindsEye quietly pulls its \"Blacklisted\" mission as its lawsuit against a YouTuber continues"
+      },
+      "dek": {
+        "es": "Build A Rocket Boy no lo anunció en notas de parche y no respondió a la consulta de Insider Gaming.",
+        "en": "Build A Rocket Boy did not mention it in patch notes and did not reply to Insider Gaming."
+      },
+      "why": {
+        "es": "La misión había sido criticada por convertir en objetivos a supuestos «saboteadores» del juego.",
+        "en": "The mission had been criticised for turning alleged \"saboteurs\" of the game into targets."
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/build-a-rocket-boy-mindseye-dlc-removed/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/mindseye-madness-continues-as-controversial-mission-is-silently-removed-from-the-game"
+        }
+      ],
+      "body": {
+        "es": [
+          "Build A Rocket Boy ha retirado de MindsEye, sin mencionarlo en las notas de parche, el contenido «Blacklisted», según Insider Gaming y PC Gamer. La retirada se detectó primero en ResetEra.",
+          "El contenido sustituyó a un crossover con Hitman que se canceló, y planteaba cazar a «saboteadores» del juego; uno de los objetivos, un DJ enmascarado, se interpretó como una alusión al youtuber Cyberboi.",
+          "El estudio demanda a Cyberboi por casi 200 millones de dólares, al acusarlo de sabotear el juego. Insider Gaming añade que el copresidente Mark Gerhard habría dejado la compañía en noviembre, según LinkedIn, y que el estudio no respondió a su petición de comentarios."
+        ],
+        "en": [
+          "Build A Rocket Boy has removed the \"Blacklisted\" content from MindsEye without mentioning it in patch notes, per Insider Gaming and PC Gamer. The removal was first spotted on ResetEra.",
+          "The content replaced a cancelled Hitman crossover and had players hunt \"saboteurs\" of the game; one target, a masked DJ, was read as a jab at YouTuber Cyberboi.",
+          "The studio is suing Cyberboi for nearly $200 million, accusing him of sabotaging the game. Insider Gaming adds that co-CEO Mark Gerhard reportedly left the company in November, per LinkedIn, and that the studio did not reply to its request for comment."
+        ]
+      }
+    },
+    {
+      "id": "famitsu-gta-6-segunda-semana-switch-2-vuelve-hardware",
+      "category": "industria",
+      "title": {
+        "es": "GTA 6 repite como número uno en Japón y Switch 2 recupera la cabeza del hardware",
+        "en": "GTA 6 stays number one in Japan and Switch 2 retakes the hardware lead"
+      },
+      "dek": {
+        "es": "Famitsu cifra la semana en 48.124 copias físicas, para un total de 248.883.",
+        "en": "Famitsu puts the week at 48,124 physical copies, for a total of 248,883."
+      },
+      "why": {
+        "es": "El lanzamiento de Rockstar mantiene el ritmo en Japón, pero Zelda: Ocarina of Time sigue a la zaga con 688.080.",
+        "en": "Rockstar's launch holds its pace in Japan, with Zelda: Ocarina of Time trailing at 688,080."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-switch-2-makes-a-comeback-but-zelda-cant-reclaim-the-top-spot"
+        },
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026337028/gta-6-tambien-reina-en-japon-y-vuelve-a-ser-el-juego-mas-vendido-de-la-semana/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según las listas de Famitsu del 23 al 29 de noviembre, recogidas por Nintendo Life, GTA 6 (PS5) sigue primero en Japón con 48.124 copias físicas en la semana y 248.883 en total.",
+          "Zelda: Ocarina of Time para Switch 2 es segundo con 29.647 unidades y 688.080 acumuladas.",
+          "En hardware, Switch 2 vuelve al primer puesto con 45.182 unidades y 6.698.857 en total, por delante de PS5 Digital Edition (27.412) y Switch Lite (7.710)."
+        ],
+        "en": [
+          "According to Famitsu's November 23-29 charts, reported by Nintendo Life, GTA 6 (PS5) remains first in Japan with 48,124 physical copies for the week and 248,883 in total.",
+          "Zelda: Ocarina of Time on Switch 2 is second with 29,647 units and 688,080 cumulative.",
+          "In hardware, Switch 2 returns to first with 45,182 units and 6,698,857 lifetime, ahead of the PS5 Digital Edition (27,412) and Switch Lite (7,710)."
+        ]
+      }
+    },
+    {
+      "id": "fourteen-years-of-flames-fps-segunda-guerra-sino-japonesa",
+      "category": "indie",
+      "title": {
+        "es": "Fourteen Years of Flames, un shooter narrativo sobre la resistencia china ante Japón",
+        "en": "Fourteen Years of Flames, a narrative FPS about China's resistance to Japan"
+      },
+      "dek": {
+        "es": "Flames Studio enseña 12 minutos de juego; saldrá en Steam, sin fecha.",
+        "en": "Flames Studio shows 12 minutes of gameplay; it is coming to Steam, no date yet."
+      },
+      "why": {
+        "es": "Un juego bélico poco habitual por su perspectiva: siete protagonistas y 16 batallas entre 1931 y 1945.",
+        "en": "An unusual war game for its perspective: seven protagonists and 16 battles between 1931 and 1945."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/fourteen-years-of-flames-reveal-trailer-screenshots"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/fourteen-years-of-flames-new-far-east-wwii-era-fps-revealed"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/fourteen-years-of-flames-captures-the-horrors-of-war-through-the-eyes-of-the-chinese"
+        }
+      ],
+      "body": {
+        "es": [
+          "Flames Studio, con sede en Shenzhen, y 2P Games han presentado Fourteen Years of Flames con un tráiler de juego de 12 minutos, según Gematsu. Es un shooter en primera persona lineal y narrativo para un jugador.",
+          "Cuenta la resistencia de China a la invasión japonesa entre 1931 y 1945, con siete protagonistas y 16 batallas, desde el noreste del país hasta el este de Sichuan.",
+          "Saldrá en PC a través de Steam; Gematsu dice que hay consolas previstas sin concretar cuáles, y no hay fecha de lanzamiento."
+        ],
+        "en": [
+          "Shenzhen-based Flames Studio and 2P Games have unveiled Fourteen Years of Flames with a 12-minute gameplay trailer, per Gematsu. It is a linear, narrative-driven single-player first-person shooter.",
+          "It follows China's resistance to the Japanese invasion between 1931 and 1945, with seven protagonists and 16 battles, from Northeast China to eastern Sichuan.",
+          "It is coming to PC via Steam; Gematsu says consoles are planned without naming them, and there is no release date."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "El Guild Wars original recibirá su primera expansión en casi 20 años, con nueva historia, región y un modo inspirado en los roguelike, según PC Gamer.",
+        "en": "The original Guild Wars is getting its first expansion in nearly 20 years, with a new story, region and a roguelike-inspired mode, per PC Gamer."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/mmo/the-original-guild-wars-is-getting-its-first-expansion-in-nearly-20-years-including-a-new-story-a-new-region-and-a-roguelike-inspired-game-mode/"
+      }
+    },
+    {
+      "text": {
+        "es": "Los probadores de control de calidad de Call of Duty ratifican su primer contrato sindical, con mejoras salariales y de condiciones, según Kotaku.",
+        "en": "Call of Duty QA testers ratify their union contract, with better pay and conditions, per Kotaku."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/call-of-duty-activision-qa-union-workers-rights-crunch-pay-victory-2001003275"
+      }
+    },
+    {
+      "text": {
+        "es": "Broken Sword: The Smoking Mirror Reforged saldrá en enero de 2027, tras fallar su objetivo de 2026, según Vandal.",
+        "en": "Broken Sword: The Smoking Mirror Reforged will launch in January 2027 after missing its 2026 target, per Vandal."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026337034/el-remake-del-segundo-broken-sword-ya-tiene-fecha-de-lanzamiento-llegara-en-enero-de-2027/"
+      }
+    },
+    {
+      "text": {
+        "es": "Palworld recibirá la actualización 1.1 «Side by Side» el 15 de diciembre, según Gematsu.",
+        "en": "Palworld gets its 1.1 update \"Side by Side\" on December 15, per Gematsu."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/palworld-version-1-1-update-side-by-side-launches-december-15"
+      }
+    },
+    {
+      "text": {
+        "es": "La RTX 5070 supera a la RTX 3060 como la gráfica más usada en la encuesta de Steam de noviembre, según Vandal.",
+        "en": "The RTX 5070 overtakes the RTX 3060 as the most-used GPU in Steam's November survey, per Vandal."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026337012/steam-tiene-una-nueva-reina-la-nvidia-geforce-rtx-5070-supera-a-la-rtx-3060-como-la-grafica-mas-utilizada/"
+      }
+    },
+    {
+      "text": {
+        "es": "JSAUX lanza una base para Steam Machine de 35,99 dólares que admite un SSD de hasta 2 TB, según Vandal.",
+        "en": "JSAUX launches a $35.99 Steam Machine dock that takes an SSD of up to 2 TB, per Vandal."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026337019/steam-machine-recibe-un-accesorio-que-permite-ampliar-su-almacenamiento-hasta-2-tb-sin-desmontar-el-equipo/"
+      }
+    },
+    {
+      "text": {
+        "es": "Sony amplía PlayStation Link, su tecnología inalámbrica de baja latencia, a más accesorios, según PlayStation Blog.",
+        "en": "Sony expands PlayStation Link, its low-latency wireless tech, to more accessories, per PlayStation Blog."
+      },
+      "source": {
+        "name": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories/"
+      }
+    },
+    {
+      "text": {
+        "es": "Skydance planearía recortes de hasta el 50 % de la plantilla en EE. UU. y Canadá tras la fusión de Warner Bros. y Paramount, según IGN.",
+        "en": "Skydance reportedly signals up to 50% staff cuts in the US and Canada after the Warner Bros.–Paramount merger, per IGN."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/skydance-reportedly-signals-that-50-of-staff-in-us-and-canada-could-face-layoffs-following-warner-bros-and-paramount-merger"
+      }
+    },
+    {
+      "text": {
+        "es": "Resident Evil Requiem: el productor dice que el DLC de historia avanza «sin problemas», según VGC.",
+        "en": "Resident Evil Requiem producer says story DLC is progressing smoothly, per VGC."
+      },
+      "source": {
+        "name": "VGC",
+        "url": "https://www.videogameschronicle.com/news/resident-evil-requiem-producer-says-story-dlc-is-going-smoothly-as-it-picks-up-a-playstation-partner-award/"
+      }
+    },
+    {
+      "text": {
+        "es": "Mouse: P.I. For Hire recibirá un DLC a principios de 2027, según GameSpot.",
+        "en": "Mouse: P.I. For Hire gets DLC in early 2027, per GameSpot."
+      },
+      "source": {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/mouse-p-i-for-hire-invincible-trio-dlc/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Rayman Legends Retold",
+      "platforms": "Switch 2, PS5, Xbox Series, PC",
+      "note": {
+        "es": "Ya disponible (3 de diciembre)",
+        "en": "Out now (December 3)"
+      },
+      "url": "https://news.xbox.com/en-us/2026/12/03/rayman-legends-retold-art-direction/"
+    },
+    {
+      "title": "Palworld 1.1 «Side by Side»",
+      "platforms": "PC, consolas",
+      "note": {
+        "es": "15 de diciembre (actualización)",
+        "en": "December 15 (update)"
+      },
+      "url": "https://www.gematsu.com/2026/12/palworld-version-1-1-update-side-by-side-launches-december-15"
+    },
+    {
+      "title": "Maximum Thunderness",
+      "platforms": "PC",
+      "note": {
+        "es": "12 de enero de 2027",
+        "en": "January 12, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/maximum-thunderness-launches-january-12-2027"
+    },
+    {
+      "title": "Broken Sword: The Smoking Mirror Reforged",
+      "platforms": "PS5 y otras",
+      "note": {
+        "es": "Enero de 2027",
+        "en": "January 2027"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/broken-sword-the-smoking-mirrors-stunning-ps5-remaster-discovers-january-release-date"
+    },
+    {
+      "title": "Cassette Beasts 2002",
+      "platforms": "PC",
+      "note": {
+        "es": "4 de marzo de 2027",
+        "en": "March 4, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/cassette-beasts-2002-launches-march-4-2027"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Usuarios debaten el historial de chat de Stephen Gillett, nuevo CEO de Twitch, en streams de TheBurntPeanut y Asmongold.",
+        "en": "Users debate new Twitch CEO Stephen Gillett's chat history in TheBurntPeanut and Asmongold streams."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/gamers-are-already-culture-warring-over-new-twitch-ceos-chat-history-2001003417"
+      }
+    },
+    {
+      "text": {
+        "es": "Se comparan las primeras imágenes de Marvel's Iron Man con Anthem, de BioWare, según Kotaku.",
+        "en": "Marvel's Iron Man's first footage is being compared to BioWare's Anthem, per Kotaku."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/motive-iron-man-reveal-trailer-anthem-flying-bioware-2001003366"
+      }
+    },
+    {
+      "text": {
+        "es": "Críticas por el uso de Game-Key Card en Kirby and the World Beyond; Nintendo ha dado una explicación que, según 3DJuegos, no ha convencido.",
+        "en": "Criticism of the Game-Key Card for Kirby and the World Beyond continues; 3DJuegos says Nintendo's explanation hasn't satisfied fans."
+      },
+      "source": {
+        "name": "3DJuegos",
+        "url": "https://www.3djuegos.com/juegos/kirby-and-the-world-beyond/noticias/nintendo-reacciona-a-ultima-polemica-kirby-and-the-world-beyond-formato-game-key-card-nadie-esta-contento-su-respuesta"
+      }
+    },
+    {
+      "text": {
+        "es": "Exredactores de Game Informer piden donar el archivo que GameStop subasta en eBay, ahora con tope de 100 millones de dólares, según Kotaku.",
+        "en": "Former Game Informer staff ask for the archive GameStop is auctioning to be donated; eBay has capped bids at $100 million, per Kotaku."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/ebay-caps-game-informer-vault-auction-at-100-million-as-former-staff-speak-up-donate-it-or-give-it-back-to-us-so-we-can-2001003272"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "url": "https://store.steampowered.com/app/2272360/"
+    },
+    {
+      "name": "HUNGER",
+      "url": "https://store.steampowered.com/app/1752080/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "Rayman Legends Retold",
+      "url": "https://store.steampowered.com/app/4084710/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Cyberpunk 2077: Ultimate Edition",
+      "url": "https://store.steampowered.com/app/32470/"
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180/"
+    }
+  ]
+}
