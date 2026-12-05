@@ -1,0 +1,772 @@
+{
+  "date": "2026-12-05",
+  "headline": {
+    "es": "Wolverine apuesta por la muerte permanente y GameStop pierde su subasta del vault de Game Informer",
+    "en": "Wolverine goes permadeath and GameStop loses its Game Informer vault auction"
+  },
+  "intro": {
+    "es": "Insomniac añade permadeath y cuatro pruebas a Wolverine, eBay retira la subasta de 100 millones del vault de Game Informer y Level-5 provoca críticas por vetar las soluciones del nuevo Layton.",
+    "en": "Insomniac adds permadeath and four trials to Wolverine, eBay pulls the $100 million Game Informer vault auction and Level-5 draws fire for banning solutions to the new Layton."
+  },
+  "stories": [
+    {
+      "id": "wolverine-actualizacion-diciembre-permadeath-death-of-wolverine",
+      "category": "playstation",
+      "image": {
+        "url": "https://i.ytimg.com/vi/KvvBXiOnzts/maxresdefault.jpg",
+        "thumb": "https://i.ytimg.com/vi/KvvBXiOnzts/maxresdefault.jpg",
+        "credit": "PlayStation / YouTube",
+        "creditUrl": "https://www.youtube.com/watch?v=KvvBXiOnzts"
+      },
+      "title": {
+        "es": "Marvel's Wolverine suma permadeath, nuevo traje y cuatro Nightmare Trials gratis",
+        "en": "Marvel's Wolverine adds permadeath, a new suit and four Nightmare Trials for free"
+      },
+      "dek": {
+        "es": "El parche 1.003.000 llega hoy a PS5 con modo «The Death of Wolverine», técnicas nuevas y opciones de accesibilidad.",
+        "en": "Patch 1.003.000 lands on PS5 today with a \"The Death of Wolverine\" mode, new techniques and quality-of-life options."
+      },
+      "why": {
+        "es": "Insomniac alarga la vida del juego con contenido gratuito para quienes ya lo han terminado.",
+        "en": "Insomniac extends the game's life with free content for players who have already finished it."
+      },
+      "sources": [
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free"
+        }
+      ],
+      "body": {
+        "es": [
+          "Insomniac ha publicado la actualización de diciembre de Marvel's Wolverine para PS5. Según el PlayStation Blog, añade el traje Bone Claw Animated, inspirado en la segunda temporada de X-Men '97, y cuatro Nightmare Trials nuevas: un Gauntlet infinito, un combate seguido contra tres jefes, otro junto a Jean Grey, Mystique y Sabretooth, y una prueba de destrucción contra reloj.",
+          "La novedad más comentada es «The Death of Wolverine», un nuevo nivel de desafío con muerte permanente: si caes, se reinicia tu progreso en la historia. También llegan técnicas como Get Behind y Whirling Ender, ajustes de combate (esquivar ya no corta el combo) y opciones como una cámara de combate más sobria o desactivar las marcas de recorrido.",
+          "Push Square indica que el parche pesa 1,72 GB y está disponible para descargar ya."
+        ],
+        "en": [
+          "Insomniac has released the December update for Marvel's Wolverine on PS5. Per the PlayStation Blog, it adds the Bone Claw Animated suit, inspired by X-Men '97 season two, and four new Nightmare Trials: an endless Gauntlet, a back-to-back fight against three bosses, one alongside Jean Grey, Mystique and Sabretooth, and a timed destruction challenge.",
+          "The most talked-about addition is \"The Death of Wolverine\", a new challenge level with permadeath: if you die, your story progress resets. New techniques such as Get Behind and Whirling Ender also arrive, along with combat tweaks (dodging no longer breaks a combo) and options like a toned-down combat camera or hiding traversal markers.",
+          "Push Square says the patch weighs 1.72 GB and is available to download now."
+        ]
+      }
+    },
+    {
+      "id": "level-5-layton-nuevo-mundo-vapor-prohibe-puzzles-soluciones",
+      "category": "nintendo",
+      "title": {
+        "es": "Level-5 prohíbe compartir puzles y soluciones del nuevo Profesor Layton, y el jefe del estudio promete relajarlo",
+        "en": "Level-5 bans sharing new Professor Layton puzzles and solutions, then its boss promises to relax the rules"
+      },
+      "dek": {
+        "es": "Las normas de la editora afectan a webs, blogs y redes; el juego sale el 10 de diciembre en Switch y Switch 2.",
+        "en": "The publisher's rules cover websites, blogs and social media; the game launches December 10 on Switch and Switch 2."
+      },
+      "why": {
+        "es": "Choca con el uso habitual de streamers y guías, y la presión de la comunidad ya ha forzado una rectificación parcial.",
+        "en": "It clashes with how streamers and guide writers normally work, and community pressure has already forced a partial climbdown."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/nintendo-switch-2/level-5-prohibe-compartir-puzles-pistas-y-soluciones-de-el-profesor-layton-y-el-nuevo-mundo-a-vapor-en-internet/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/come-off-it-level-5-you-cant-police-what-we-post-about-the-new-professor-layton-2001004221"
+        }
+      ],
+      "body": {
+        "es": [
+          "Con el lanzamiento de Professor Layton and the New World of Steam previsto para el 10 de diciembre, Level-5 ha publicado unas directrices que prohíben difundir puzles, pistas o soluciones del juego en cualquier plataforma: webs de guías, blogs y redes sociales. Los consejos y guías de juego sí se permiten mientras no se centren en esos puzles.",
+          "Según Nintendo Life, la compañía lo justifica por proteger a quienes quieren resolver los acertijos y descubrir la historia por su cuenta. Un comentarista citó además un límite para vídeos e imágenes hasta el final del capítulo 1, dato que el medio no ha podido confirmar.",
+          "La reacción ha sido crítica en medios como Kotaku. IGN recoge que el responsable de Level-5 ha respondido y promete relajar las restricciones con el tiempo, sin detallar en qué plazo."
+        ],
+        "en": [
+          "With Professor Layton and the New World of Steam due December 10, Level-5 has published guidelines banning the sharing of puzzles, hints or solutions on any platform: guide sites, blogs and social media. Gameplay tips and walkthroughs are allowed as long as they do not focus on those puzzles.",
+          "Per Nintendo Life, the company says it wants to protect players who want to solve the riddles and uncover the story themselves. A commenter also cited a limit for videos and images up to the end of Chapter 1, which the outlet could not confirm.",
+          "The reaction has been critical, for example at Kotaku. IGN reports that Level-5's boss has responded, promising to relax the restrictions over time without saying how long that will take."
+        ]
+      }
+    },
+    {
+      "id": "gamestop-game-informer-vault-ebay-retira-subasta",
+      "category": "industria",
+      "title": {
+        "es": "eBay retirará la subasta de 100 millones de dólares del Game Informer Vault de GameStop",
+        "en": "eBay will pull GameStop's $100 million Game Informer Vault auction"
+      },
+      "dek": {
+        "es": "La plataforma alega una infracción de sus normas; Game Informer pide recuperar la colección.",
+        "en": "eBay cites a policy violation; Game Informer wants the collection back."
+      },
+      "why": {
+        "es": "La polémica deja en el aire el destino de unas 14.000 piezas de tres décadas de historia de la revista.",
+        "en": "The row leaves in limbo the fate of some 14,000 items from three decades of the magazine's history."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/ebay-will-pull-gamestops-100-million-game-informer-vault-auction-over-policy-violation-2001004251"
+        },
+        {
+          "name": "Kotaku (Game Informer)",
+          "url": "https://kotaku.com/game-informer-has-approached-gamestop-to-get-its-priceless-game-vault-back-the-concept-of-selling-its-contents-was-and-is-sacrilege-2001004207"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Kotaku, que cita a Bloomberg, eBay retirará la subasta del Game Informer Vault por «violación de políticas» sin precisar cuál. El lote, con más de 14.000 objetos, salió a subasta el 2 de diciembre con un tope de 100 millones de dólares, y la plataforma lo había limitado el día 3.",
+          "Kotaku añade que eBay habría pedido a GameStop pasar el lote a un proceso para subastas de alto valor y que GameStop se negó; algunos observadores sospechan además de pujas falsas, algo que no está confirmado.",
+          "Personal actual y antiguo de Game Informer reclama que la colección vuelva a la revista o se done a un museo, y la cabecera ha contactado con GameStop para recuperarla. GameStop cerró la revista en 2024, que después fue vendida y relanzada, pero se quedó con el vault."
+        ],
+        "en": [
+          "According to Kotaku, citing Bloomberg, eBay will pull the Game Informer Vault auction over a \"policy violation\" it did not specify. The lot, with more than 14,000 items, went up on December 2 with a $100 million cap, which eBay had imposed on the 3rd.",
+          "Kotaku adds that eBay reportedly asked GameStop to move the lot to a process for high-value auctions and GameStop refused; some observers also suspect fake bids, which is unconfirmed.",
+          "Current and former Game Informer staff want the collection returned to the magazine or donated to a museum, and the title has approached GameStop to get it back. GameStop shut the magazine down in 2024; it was later sold and revived, but GameStop kept the vault."
+        ]
+      }
+    },
+    {
+      "id": "playerunknown-productions-bancarrota-prologue-artemis",
+      "category": "industria",
+      "title": {
+        "es": "PlayerUnknown Productions, el estudio del creador de PUBG, se declaró en bancarrota en verano",
+        "en": "PlayerUnknown Productions, studio of the PUBG creator, filed for bankruptcy over the summer"
+      },
+      "dek": {
+        "es": "El cierre, ocurrido en agosto, no se ha conocido hasta ahora; Artemis estaba al 30 %.",
+        "en": "The closure, in August, only became public now; Artemis was about 30% complete."
+      },
+      "why": {
+        "es": "Uno de los proyectos más ambiciosos de mundos virtuales se queda sin estudio.",
+        "en": "One of the more ambitious virtual-world projects is left without a studio."
+      },
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026338037/playerunknown-productions-el-estudio-del-creador-de-pubg-se-ha-declarado-en-bancarrota/"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/playerunknown-productions-se-declara-en-bancarrota"
+        }
+      ],
+      "body": {
+        "es": [
+          "El estudio de Brendan Greene, creador de PUBG, se ha declarado en bancarrota y ha cesado su actividad, según Game Developer, que cifra el trámite en los Países Bajos. PC Gamer sitúa el cierre en agosto y cita un documento oficial según el cual el estudio buscaba nuevos inversores desde principios de 2025 sin éxito.",
+          "El documento atribuye la situación a los bajos ingresos de Prologue: Go Wayback! y a la falta de financiación. Artemis, el tercer proyecto, estaba completado en torno a un 30 %, según Game Developer.",
+          "Prologue sigue disponible para descargar gratis, pero no se espera más soporte. Ni el estudio ni Greene han hecho una declaración nueva sobre el cierre."
+        ],
+        "en": [
+          "Brendan Greene's studio, the creator of PUBG, has filed for bankruptcy and ceased operations, according to Game Developer, which places the filing in the Netherlands. PC Gamer dates the closure to August and cites an official filing saying the studio had been seeking new backers since early 2025 without success.",
+          "The filing blames low revenue from Prologue: Go Wayback! and a lack of funding. Artemis, the third project, was around 30% complete, per Game Developer.",
+          "Prologue remains free to download but is not expected to receive further support. Neither the studio nor Greene has issued a new statement on the closure."
+        ]
+      }
+    },
+    {
+      "id": "dispatch-temporada-2-adhoc-aaron-paul",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg",
+        "credit": "AdHoc Studio / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2592160/"
+      },
+      "title": {
+        "es": "AdHoc Studio confirma Dispatch Season 2, con las decisiones de la primera temporada",
+        "en": "AdHoc Studio confirms Dispatch Season 2, carrying over Season 1 choices"
+      },
+      "dek": {
+        "es": "Aaron Paul lo anunció en un evento musical en Los Ángeles; está en fase temprana, sin fecha ni plataformas.",
+        "en": "Aaron Paul announced it at a music event in Los Angeles; it is in early development, with no date or platforms."
+      },
+      "why": {
+        "es": "Confirma continuidad para uno de los éxitos narrativos del año del primer aniversario.",
+        "en": "It confirms a follow-up to a narrative hit as the original marks its first anniversary."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/dispatch-season-2-now-official-in-the-early-stages-of-development"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/dispatch-season-2-adhoc-confirmed-critical-role-steam-episodic-adventure-2001003451"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/anunciado-dispatch-season-2"
+        }
+      ],
+      "body": {
+        "es": [
+          "AdHoc Studio ha confirmado una segunda temporada de Dispatch, su aventura de superhéroes con tono de comedia laboral. La noticia la dio el actor Aaron Paul, que repite como Robert, en Dispatch: Night Shift, un evento musical de una noche en Los Ángeles que cerraba la celebración del primer aniversario, según Kotaku y Push Square.",
+          "El estudio asegura que la historia continuará y que las decisiones tomadas en la primera temporada influirán en la trama. El desarrollo está en fases iniciales.",
+          "No se han anunciado fecha, ventana de lanzamiento ni plataformas."
+        ],
+        "en": [
+          "AdHoc Studio has confirmed a second season of Dispatch, its superhero workplace-comedy adventure. Actor Aaron Paul, who reprises Robert, broke the news at Dispatch: Night Shift, a one-night music event in Los Angeles that closed the first-anniversary celebrations, per Kotaku and Push Square.",
+          "The studio says the story will continue and that choices made in the first season will affect the plot. Development is at an early stage.",
+          "No date, release window or platforms have been announced."
+        ]
+      }
+    },
+    {
+      "id": "crusader-kings-3-silk-and-silver-ia-oltner",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4232910/053310e0bea6b0a5b4f13d8876772e460a410fbb/ss_053310e0bea6b0a5b4f13d8876772e460a410fbb.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4232910/cc86db7eb82ed26c62277261fc21f2892d5a5659/header.jpg",
+        "credit": "Paradox Interactive / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4232910/"
+      },
+      "title": {
+        "es": "El director de Crusader Kings 3 admite que usó IA en eventos de Silk & Silver",
+        "en": "Crusader Kings 3 director admits using AI on Silk & Silver events"
+      },
+      "dek": {
+        "es": "Alexander Oltner reconoce que parte del texto está «muy por debajo» del nivel exigido; Paradox lo reescribirá antes de Navidad.",
+        "en": "Alexander Oltner says some of the writing is \"significantly below\" standards; Paradox will rewrite it before Christmas."
+      },
+      "why": {
+        "es": "Reabre el debate sobre transparencia con la IA generativa en DLC de pago.",
+        "en": "It reopens the debate on transparency over generative AI in paid DLC."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/el-director-de-crusader-kings-3-admite-haber-escrito-nuevas-escenas-con-ia-en-la-actualizacion-silk-and-silver"
+        }
+      ],
+      "body": {
+        "es": [
+          "Alexander Oltner, director de Crusader Kings III en Paradox, confirmó en los foros del juego que usó IA para escribir varios eventos del DLC Silk & Silver, publicado en noviembre. Según Kotaku, la usó para ideas y propuestas de redacción, y los jugadores ya habían notado frases extrañas como «coin is coin».",
+          "Al escribirlos él mismo, su visto bueno fue definitivo y se saltaron la segunda revisión que reciben otros contenidos. Oltner admite que una parte de los eventos tiene una redacción «significativamente por debajo» de sus estándares.",
+          "Paradox promete reescribir los eventos más flojos con revisión completa en una actualización antes de Navidad. Oltner añade que la IA también se usa en otras áreas, como código del motor, pruebas automáticas y seguimiento de errores, y hay críticas por la falta de aviso en Steam."
+        ],
+        "en": [
+          "Alexander Oltner, Crusader Kings III game director at Paradox, confirmed on the game's forums that he used AI to write several events in the Silk & Silver DLC, released in November. Per Kotaku, he used it for brainstorming and phrasing suggestions, and players had already spotted odd lines such as \"coin is coin\".",
+          "Because he wrote them himself, his sign-off was final and they skipped the second review other content gets. Oltner admits part of the events have writing \"significantly below\" his quality standards.",
+          "Paradox promises to rewrite the weakest events with a full review in an update before Christmas. Oltner adds that AI is also used in other areas, such as engine code, automated tests and bug tracking, and some critics note the lack of disclosure on Steam."
+        ]
+      }
+    },
+    {
+      "id": "gta-6-the-game-awards-actuacion-musical-vice-city-dreamin",
+      "category": "juegos",
+      "title": {
+        "es": "GTA 6 tendrá actuación musical en The Game Awards y un álbum de CircoLoco en marzo",
+        "en": "GTA 6 gets a live music slot at The Game Awards and a CircoLoco album in March"
+      },
+      "dek": {
+        "es": "La gala es en la madrugada del 11 de diciembre (1:30, hora peninsular); Rockstar anuncia «Vice City Dreamin'».",
+        "en": "The show is early on December 11 (1:30 a.m. Spain time); Rockstar announces \"Vice City Dreamin'\"."
+      },
+      "why": {
+        "es": "Rockstar sigue exprimiendo la banda sonora del juego del año mientras aún se debate su premio principal.",
+        "en": "Rockstar keeps leaning on the soundtrack of the year's biggest game as it heads into the big awards."
+      },
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026338031/gta-6-y-su-musica-seran-protagonistas-en-the-game-awards-2026-anunciada-una-actuacion-especial-en-directo/"
+        },
+        {
+          "name": "Vandal (álbum)",
+          "url": "https://vandal.elespanol.com/noticia/2026338034/gta-6-tendra-un-album-recopilatorio-con-la-musica-de-una-de-sus-emisoras-de-radio-en-marzo-de-2027/"
+        }
+      ],
+      "body": {
+        "es": [
+          "The Game Awards ha anunciado que la música de GTA 6 tendrá una actuación especial en directo durante la gala. GameSpot aclara que aún no se sabe quiénes participarán. Vandal recuerda que el espectáculo se emite en la madrugada del 11 de diciembre, a la 1:30 en la península.",
+          "Por su parte, Rockstar ha anunciado Vice City Dreamin', un álbum recopilatorio con las canciones de CircoLoco Records Radio, una de las emisoras del juego, dedicada a la música electrónica. Saldrá en marzo de 2027 y ya se puede guardar en plataformas; el sencillo «Addicted», de Larry Latenight, ya está disponible.",
+          "Entre los artistas citados están Skream, Prospa, ANOTR, Jimi Jules y PAWSA. No se ha publicado la lista completa de temas."
+        ],
+        "en": [
+          "The Game Awards has announced that GTA 6's music will get a special live performance during the show. GameSpot notes it is not yet known who will take part. Vandal recalls the show airs in the early hours of December 11, at 1:30 a.m. in mainland Spain.",
+          "Meanwhile Rockstar has announced Vice City Dreamin', a compilation album of the songs from CircoLoco Records Radio, one of the game's stations, focused on electronic music. It arrives in March 2027 and can already be pre-saved; the single \"Addicted\" by Larry Latenight is already out.",
+          "Artists named include Skream, Prospa, ANOTR, Jimi Jules and PAWSA. The full tracklist has not been published."
+        ]
+      }
+    },
+    {
+      "id": "rayman-legends-retold-niveles-eliminados-ubisoft-parche",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/264e5b92dfa00b6fdc2cbe3b78be7297867d75c9/ss_264e5b92dfa00b6fdc2cbe3b78be7297867d75c9.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg",
+        "credit": "Ubisoft / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4084710/"
+      },
+      "title": {
+        "es": "Rayman Legends Retold, bajo la lupa por niveles eliminados y errores conocidos",
+        "en": "Rayman Legends Retold draws scrutiny over cut levels and known bugs"
+      },
+      "dek": {
+        "es": "Ubisoft avisa de problemas que arreglará en diciembre; Rayman Origins Enhanced solo viene dentro del juego.",
+        "en": "Ubisoft warns of issues it will fix in December; Rayman Origins Enhanced is only offered with the game."
+      },
+      "why": {
+        "es": "El estreno de la remasterización, disponible desde el 3 de diciembre, arranca con polémica.",
+        "en": "The remaster, out since December 3, launches amid controversy."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026338028/polemica-con-rayman-legends-retold-los-jugadores-se-quejan-de-que-algunos-niveles-han-sido-eliminados/"
+        },
+        {
+          "name": "Vandal (errores)",
+          "url": "https://vandal.elespanol.com/noticia/2026338016/ubisoft-advierte-que-rayman-legends-retold-tiene-problemas-que-seran-solucionados-en-diciembre/"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately"
+        }
+      ],
+      "body": {
+        "es": [
+          "Rayman Legends Retold salió el 3 de diciembre en PC, PS5, Xbox Series y Switch 2. Según Vandal, que recoge mensajes de jugadores en Reddit, faltan algunos niveles del original: unos diez de rescate de princesas y «Quick Sand». El medio señala que la cifra total no está confirmada y que no hay comunicado de Ubisoft sobre el recorte.",
+          "Aparte, Vandal informa de que Ubisoft ha avisado de que el juego salió con errores conocidos que se corregirán en diciembre.",
+          "Nintendo Life cuenta que Rayman Origins: Enhanced Edition, incluido con el juego, no se venderá por separado «por ahora»."
+        ],
+        "en": [
+          "Rayman Legends Retold launched on December 3 on PC, PS5, Xbox Series and Switch 2. According to Vandal, which gathers player posts on Reddit, some levels from the original are missing: around ten princess-rescue stages and \"Quick Sand\". The outlet notes the total is unconfirmed and that Ubisoft has not commented on the cuts.",
+          "Separately, Vandal reports that Ubisoft has warned the game shipped with known bugs that will be fixed in December.",
+          "Nintendo Life says Rayman Origins: Enhanced Edition, bundled with the game, will not be sold separately \"for now\"."
+        ]
+      }
+    },
+    {
+      "id": "nintendo-klarna-pago-fraccionado-switch-2-eeuu-canada",
+      "category": "nintendo",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/1280px-Nintendo_Switch_2_in_Docking_Console.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg",
+        "credit": "Crisco 1492 / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "title": {
+        "es": "Nintendo ofrece pago a plazos de Switch 2 con Klarna en EE. UU. y Canadá",
+        "en": "Nintendo offers Switch 2 instalments via Klarna in the US and Canada"
+      },
+      "dek": {
+        "es": "La consola puede dividirse en cuatro pagos sin intereses; los packs grandes tendrán otras opciones de financiación.",
+        "en": "The console can be split into four interest-free payments; bigger bundles get other financing options."
+      },
+      "why": {
+        "es": "Llega justo antes de Navidad, con la consola a 499,99 dólares (679,99 CAD).",
+        "en": "It arrives just ahead of Christmas, with the console at $499.99 ($679.99 CAD)."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-introduces-flexible-payment-options-for-switch-2-purchases-us-and-canada"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-comienza-a-ofrecer-financiacion-a-plazos-para-comprar-switch-2-por-ahora-en-estados-unidos-y-canada/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Nintendo y la tecnológica financiera Klarna han anunciado una colaboración para ofrecer pagos flexibles en la tienda de Nintendo en Estados Unidos y Canadá. Los compradores pueden dividir la compra de una Switch 2 en cuatro cuotas sin intereses.",
+          "Para compras mayores, como el pack Switch 2 con Mario Kart World, hay opciones de financiación adicionales con condiciones mostradas de antemano, que probablemente incluyen intereses, según Nintendo Life. La consola cuesta 499,99 dólares o 679,99 dólares canadienses.",
+          "Las fuentes no detallan tipos, comisiones ni requisitos, ni hay anuncio para otros países."
+        ],
+        "en": [
+          "Nintendo and fintech firm Klarna have announced a partnership to offer flexible payments on Nintendo's store in the US and Canada. Buyers can split a Switch 2 purchase into four interest-free payments.",
+          "For larger purchases, such as the Switch 2 plus Mario Kart World bundle, there are additional financing options with terms shown upfront that will likely include interest, per Nintendo Life. The console costs $499.99 USD or $679.99 CAD.",
+          "The sources give no rates, fees or eligibility rules, and there is no announcement for other countries."
+        ]
+      }
+    },
+    {
+      "id": "gran-turismo-7-juego-mas-vendido-saga-yamauchi",
+      "category": "playstation",
+      "title": {
+        "es": "Yamauchi cree que Gran Turismo 7 ya es el juego más vendido de la saga",
+        "en": "Yamauchi believes Gran Turismo 7 is now the series' best seller"
+      },
+      "dek": {
+        "es": "Habría superado a GT3 A-Spec (unos 15 millones); Sony no ha dado cifras oficiales.",
+        "en": "It would have passed GT3 A-Spec (about 15 million); Sony has given no official figures."
+      },
+      "why": {
+        "es": "Años después de su estreno, el juego sigue creciendo gracias a su soporte mensual.",
+        "en": "Years after launch, the game keeps growing thanks to monthly support."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ps5s-gran-turismo-7-is-now-best-selling-game-in-series-believes-creator"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/kazunori-yamauchi-cree-que-gran-turismo-7-ya-es-el-juego-mas-vendido-de-la-franquicia"
+        }
+      ],
+      "body": {
+        "es": [
+          "Kazunori Yamauchi, creador de Gran Turismo, cree que GT7 ha superado a Gran Turismo 3: A-Spec como entrega más vendida de la serie, según Push Square, que cita una entrevista en GT Planet. Yamauchi dijo creerlo, no estar seguro.",
+          "GT3, de 2001, vendió alrededor de 15 millones de copias. Push Square no encuentra una cifra oficial de GT7, pero recoge datos extraídos de PS5 que mostraban unos 1,1 millones de jugadores a finales de noviembre.",
+          "Polyphony Digital sigue publicando contenido cada mes."
+        ],
+        "en": [
+          "Kazunori Yamauchi, creator of Gran Turismo, believes GT7 has overtaken Gran Turismo 3: A-Spec as the series' best-selling entry, per Push Square, citing a GT Planet interview. Yamauchi said he believes it, not that he is certain.",
+          "GT3, from 2001, sold around 15 million copies. Push Square finds no official GT7 figure but cites datamined PS5 data showing about 1.1 million players in late November.",
+          "Polyphony Digital still releases new content every month."
+        ]
+      }
+    },
+    {
+      "id": "thief-reign-of-ash-waves-all-day-deckbuilder",
+      "category": "pc",
+      "title": {
+        "es": "Thief vuelve como un roguelite de cartas: Reign of Ash, de los cocreadores de la trilogía original",
+        "en": "Thief returns as a deckbuilding roguelite: Reign of Ash, from the original trilogy's co-creators"
+      },
+      "dek": {
+        "es": "Waves All Day, fundado por Randy Smith Evergreen y Daniel Thron, lo define como táctica por turnos con sigilo.",
+        "en": "Waves All Day, founded by Randy Smith Evergreen and Daniel Thron, calls it turn-based tactics with stealth."
+      },
+      "why": {
+        "es": "Es un giro inesperado para la saga de sigilo; faltan plataformas y fecha.",
+        "en": "It is an unexpected turn for the stealth series; platforms and date are still missing."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/thief-reign-of-ash-waves-all-day-deadly-shadows-deckbuilder-stealth-2001004182"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/thief-reign-of-ash-es-lo-que-nunca-esperarias-un-roguelike-de-construccion-de-mazos-de-thief"
+        }
+      ],
+      "body": {
+        "es": [
+          "Waves All Day, estudio de dos veteranos de Looking Glass, ha anunciado Thief: Reign of Ash, un juego de construcción de mazos con elementos roguelite ambientado en la franquicia, según Kotaku y Eurogamer.es.",
+          "Kotaku lo describe como un juego de tácticas por turnos en tercera persona: se encarna a Ash, aprendiz de Garrett, y hay que esquivar guardias, esconderse en las sombras y elegir rutas en misiones con historia. Los desarrolladores precisan que no es un immersive sim, y aparecen Hammerites, Guardianes y Paganos.",
+          "No se han dado plataformas ni ventana de lanzamiento."
+        ],
+        "en": [
+          "Waves All Day, a studio founded by two Looking Glass veterans, has announced Thief: Reign of Ash, a deckbuilding game with roguelite elements set in the franchise, per Kotaku and Eurogamer.es.",
+          "Kotaku describes it as a turn-based, third-person tactics game: you play Ash, one of Garrett's apprentices, sneaking past guards, hiding in shadows and choosing routes through story-rich missions. The developers say it is not an immersive sim, and the Hammerites, Keepers and Pagans appear.",
+          "No platforms or release window have been given."
+        ]
+      }
+    },
+    {
+      "id": "steam-mas-de-9000-lanzamientos-sin-10-jugadores-simultaneos",
+      "category": "pc",
+      "title": {
+        "es": "Más de 9.000 lanzamientos de Steam no llegaron a 10 jugadores simultáneos el mes pasado",
+        "en": "More than 9,000 Steam releases failed to reach 10 concurrent players last month"
+      },
+      "dek": {
+        "es": "Un informe de Alinea Analytics retrata la saturación del catálogo; 3DJuegos la vincula al auge de juegos con IA.",
+        "en": "An Alinea Analytics report paints a saturated catalogue; 3DJuegos links it to a surge in AI-made games."
+      },
+      "why": {
+        "es": "Las cifras mensuales difieren según qué se cuente, pero todas apuntan a una avalancha de títulos casi invisibles.",
+        "en": "Monthly totals differ depending on what is counted, but all point to a flood of near-invisible titles."
+      },
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/more-than-9000-new-steam-releases-couldnt-find-10-players-last-month/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/pc/noticias/alarmante-que-steam-haya-recibido-5-467-juegos-solo-noviembre-2026-hay-otro-dato-que-desvela-realidad-preocupante-pc"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según GameSpot, que cita un informe de Rhys Elliott, de Alinea Analytics, más de 9.000 lanzamientos nuevos en Steam el mes pasado no lograron 10 jugadores simultáneos. La cifra incluye demos y DLC, y el informe ve un aumento fuerte frente a los 1.900 títulos mensuales de hace cinco años.",
+          "Las fuentes difieren en el volumen total: 3DJuegos habla de 5.467 juegos en noviembre de 2026, mientras que GameSpot habla de más de 9.000 lanzamientos sin 10 jugadores e incluye demos y DLC.",
+          "3DJuegos añade que la IA generativa ha llegado con fuerza a la tienda en las últimas semanas."
+        ],
+        "en": [
+          "Per GameSpot, citing a report by Rhys Elliott of Alinea Analytics, more than 9,000 new Steam releases last month failed to reach 10 concurrent players. The figure includes demos and DLC, and the report sees a sharp rise from about 1,900 titles a month five years ago.",
+          "Sources differ on the total volume: 3DJuegos cites 5,467 games in November 2026, while GameSpot counts over 9,000 releases below 10 players and includes demos and DLC.",
+          "3DJuegos adds that generative AI has arrived strongly on the store in recent weeks."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Palworld recibirá la actualización 1.1 «Side by Side» el 15 de diciembre.",
+        "en": "Palworld gets its 1.1 \"Side by Side\" update on December 15."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/palworld-version-1-1-update-side-by-side-launches-december-15"
+      }
+    },
+    {
+      "text": {
+        "es": "Sanitarium Enhanced saldrá el 15 de diciembre en PS5, Xbox Series, PS4 y PC, y poco después en Switch.",
+        "en": "Sanitarium Enhanced launches December 15 on PS5, Xbox Series, PS4 and PC, with Switch shortly after."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch"
+      }
+    },
+    {
+      "text": {
+        "es": "Genshin Impact 7.3, «The World She Loves», llegará el 16 de diciembre.",
+        "en": "Genshin Impact 7.3, \"The World She Loves\", arrives December 16."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16"
+      }
+    },
+    {
+      "text": {
+        "es": "La expansión Jiangnan de Where Winds Meet llegará gratis el 25 de diciembre.",
+        "en": "Where Winds Meet's Jiangnan expansion arrives for free on December 25."
+      },
+      "source": {
+        "name": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/"
+      }
+    },
+    {
+      "text": {
+        "es": "Doom Breaker, un roguelike de acción del estudio surcoreano Offbeat, se anuncia para PS5, Xbox Series, Switch 2 y PC.",
+        "en": "Doom Breaker, an action roguelike from Seoul-based Offbeat, is announced for PS5, Xbox Series, Switch 2 and PC."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/doom-breaker-roguelike-action-game-announced-for-ps5-xbox-series-switch-2-and-pc"
+      }
+    },
+    {
+      "text": {
+        "es": "Arkham Horror: The Card Game llegará a PC y Mac en 2027.",
+        "en": "Arkham Horror: The Card Game is coming to PC and Mac in 2027."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "Conan: The Black Pyramid, RPG de acción roguelite de Grindstone Games, abre su primera prueba cerrada en Steam.",
+        "en": "Conan: The Black Pyramid, an action roguelite RPG from Grindstone Games, opens its first closed test on Steam."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026338033/el-nuevo-juego-de-conan-el-barbaro-ya-se-puede-probar-en-steam-asi-es-su-rpg-de-accion-roguelite/"
+      }
+    },
+    {
+      "text": {
+        "es": "Cloud9 abandona Valorant seis semanas después de decir que se quedaría, según Insider Gaming.",
+        "en": "Cloud9 leaves Valorant six weeks after saying it would stay, per Insider Gaming."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/cloud9-leaves-valorant-six-weeks-after-claiming-itd-stay/"
+      }
+    },
+    {
+      "text": {
+        "es": "Fortnite estará en los Esports World Cup 2027, según Insider Gaming.",
+        "en": "Fortnite is confirmed for the 2027 Esports World Cup, per Insider Gaming."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/fortnite-reload-confirmed-esports-world-cup-2027/"
+      }
+    },
+    {
+      "text": {
+        "es": "Los desarrolladores con Godot podrán portar a consola sin pasar por W4 Games, según Game Developer.",
+        "en": "Godot developers can now port to console without going through W4 Games, per Game Developer."
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4"
+      }
+    },
+    {
+      "text": {
+        "es": "Geoff Keighley promete en The Game Awards una tecnología nueva «que cambiará tu futuro», según PC Gamer.",
+        "en": "Geoff Keighley promises a new technology at The Game Awards that \"will literally change your future\", per PC Gamer."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Professor Layton and the New World of Steam",
+      "platforms": "Switch, Switch 2",
+      "note": {
+        "es": "10 de diciembre",
+        "en": "December 10"
+      },
+      "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5"
+    },
+    {
+      "title": "Sanitarium Enhanced",
+      "platforms": "PS5, Xbox Series, PS4, PC",
+      "note": {
+        "es": "15 de diciembre (Switch, poco después)",
+        "en": "December 15 (Switch shortly after)"
+      },
+      "url": "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch"
+    },
+    {
+      "title": "Palworld 1.1 «Side by Side»",
+      "platforms": "PC, consolas",
+      "note": {
+        "es": "15 de diciembre (actualización)",
+        "en": "December 15 (update)"
+      },
+      "url": "https://www.gematsu.com/2026/12/palworld-version-1-1-update-side-by-side-launches-december-15"
+    },
+    {
+      "title": "Genshin Impact 7.3",
+      "platforms": "Multiplataforma",
+      "note": {
+        "es": "16 de diciembre (actualización)",
+        "en": "December 16 (update)"
+      },
+      "url": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16"
+    },
+    {
+      "title": "Where Winds Meet: Jiangnan",
+      "platforms": "Multiplataforma",
+      "note": {
+        "es": "25 de diciembre (expansión gratuita)",
+        "en": "December 25 (free expansion)"
+      },
+      "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Críticas a Level-5 por prohibir compartir puzles y soluciones del nuevo Profesor Layton.",
+        "en": "Backlash against Level-5 for banning sharing of new Professor Layton puzzles and solutions."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/come-off-it-level-5-you-cant-police-what-we-post-about-the-new-professor-layton-2001004221"
+      }
+    },
+    {
+      "text": {
+        "es": "Antiguos y actuales miembros de Game Informer reclaman que GameStop devuelva el vault, según Kotaku.",
+        "en": "Current and former Game Informer staff demand GameStop return the vault, per Kotaku."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/game-informer-has-approached-gamestop-to-get-its-priceless-game-vault-back-the-concept-of-selling-its-contents-was-and-is-sacrilege-2001004207"
+      }
+    },
+    {
+      "text": {
+        "es": "Jugadores se quejan de niveles que faltan en Rayman Legends Retold, según Vandal.",
+        "en": "Players complain about missing levels in Rayman Legends Retold, per Vandal."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026338028/polemica-con-rayman-legends-retold-los-jugadores-se-quejan-de-que-algunos-niveles-han-sido-eliminados/"
+      }
+    },
+    {
+      "text": {
+        "es": "Críticas por el uso de IA en eventos de Crusader Kings 3 y por la falta de aviso en Steam.",
+        "en": "Criticism of AI use in Crusader Kings 3 events and the lack of disclosure on Steam."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "url": "https://store.steampowered.com/app/2272360/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Rayman Legends Retold",
+      "url": "https://store.steampowered.com/app/4084710/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Cyberpunk 2077: Ultimate Edition",
+      "url": "https://store.steampowered.com/app/32470/"
+    },
+    {
+      "name": "HUNGER",
+      "url": "https://store.steampowered.com/app/1752080/"
+    }
+  ]
+}
