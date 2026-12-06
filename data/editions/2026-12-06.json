@@ -1,0 +1,679 @@
+{
+  "date": "2026-12-06",
+  "headline": {
+    "es": "Fortnite entra en su era «Infinite» con récord de público y The Game Awards empieza a desvelar su cartel",
+    "en": "Fortnite enters its \"Infinite\" era with a record crowd as The Game Awards starts revealing its lineup"
+  },
+  "intro": {
+    "es": "Drake lleva el evento de Fortnite a más de 19 millones de jugadores, Resident Evil Veronica se confirma para la gala del 10 de diciembre y Bethesda defiende que Obsidian haga el nuevo Fallout.",
+    "en": "Drake takes Fortnite's event past 19 million players, Resident Evil Veronica is confirmed for the December 10 show and Bethesda defends Obsidian making the new Fallout."
+  },
+  "stories": [
+    {
+      "id": "fortnite-infinite-out-of-time-drake-19-millones",
+      "category": "juegos",
+      "image": {
+        "url": "https://i.ytimg.com/vi/KSXDMsHbkgg/maxresdefault.jpg",
+        "thumb": "https://i.ytimg.com/vi/KSXDMsHbkgg/maxresdefault.jpg",
+        "credit": "PlayStation / YouTube",
+        "creditUrl": "https://www.youtube.com/watch?v=KSXDMsHbkgg"
+      },
+      "title": {
+        "es": "Fortnite cierra los capítulos con 19 millones de jugadores en el concierto de Drake y estrena «Infinite»",
+        "en": "Fortnite ends its chapters with 19 million players at Drake's concert and launches \"Infinite\""
+      },
+      "dek": {
+        "es": "Epic bate su récord de público con el evento «Out of Time» y abre una nueva etapa con mapa nuevo y un modo en primera persona temporal.",
+        "en": "Epic breaks its attendance record with the \"Out of Time\" event and opens a new era with a new map and a limited-time first-person mode."
+      },
+      "why": {
+        "es": "Epic abandona la estructura de capítulos tras nueve años y apuesta por una temporada continua.",
+        "en": "Epic drops the chapter structure after nine years in favour of a continuous season."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/fortnite-live-event-breaks-concurrent-player-record-adds-fps-mode-in-new-infinite-season"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/fortnite/noticias/fortnite-se-reinventa-9-anos-historia-epic-games-abre-nueva-era-battle-royale-fortnite-infinito-dice-adios-a-capitulos"
+        }
+      ],
+      "body": {
+        "es": [
+          "Fortnite despidió el Capítulo 7 con el evento en directo «Out of Time», en el que actuó Drake. Según Push Square, superó los 19 millones de jugadores entre todas las plataformas y Epic lo califica como el mayor evento de la historia del juego; IGN también habla de un récord mundial. Horas antes el juego ya había alcanzado los 16 millones de jugadores simultáneos.",
+          "Tras el evento arrancó «Fortnite Infinite» el 5 de diciembre. Según 3DJuegos, supone el adiós al sistema de capítulos tras nueve años. Incluye un mapa nuevo, armas y mecánicas nuevas y un pase de batalla con personajes como Doomsday Thor y Shakira.",
+          "Entre las novedades está una partida que no termina con la victoria: los jugadores pueden invadir otra partida conservando todas sus armas y desbloquear recompensas exclusivas al seguir ganando. Además llega un modo Battle Royale en primera persona, por tiempo limitado, que Push Square interpreta como un banco de pruebas."
+        ],
+        "en": [
+          "Fortnite closed Chapter 7 with the live event \"Out of Time\", headlined by a Drake concert. Per Push Square it topped 19 million players across all platforms, which Epic calls the biggest event in the game's history; IGN also reports a world record. Hours earlier the game had already reached 16 million concurrent players.",
+          "\"Fortnite Infinite\" kicked off on December 5 once the event ended. According to 3DJuegos it marks the end of the chapter system after nine years. It brings a new map, new weapons and mechanics, and a Battle Pass featuring characters such as Doomsday Thor and Shakira.",
+          "One twist is a run that doesn't end with a win: players can invade another match keeping all their weapons and unlock exclusive rewards by continuing to win. A time-limited first-person Battle Royale mode is also added, which Push Square reads as a testing ground."
+        ]
+      }
+    },
+    {
+      "id": "game-awards-2026-resident-evil-veronica-soul-judas",
+      "category": "industria",
+      "title": {
+        "es": "The Game Awards confirma Resident Evil Veronica y Keighley promete «Soul», una tecnología que «cambiará tu futuro»",
+        "en": "The Game Awards confirms Resident Evil Veronica as Keighley teases \"Soul\", tech that will \"change your future\""
+      },
+      "dek": {
+        "es": "La gala del 10 de diciembre ya tiene un juego confirmado, mientras Jason Schreier rebaja las expectativas de grandes sorpresas.",
+        "en": "The December 10 show has one confirmed game, while Jason Schreier tempers hopes for huge surprises."
+      },
+      "why": {
+        "es": "A cinco días de la gala, entre confirmaciones, rumores y especulación, conviene separar lo oficial de lo que no lo es.",
+        "en": "Five days before the show, confirmations, rumours and speculation are mixing, so it pays to separate what is official from what is not."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-looking-like-a-lock-for-the-game-awards"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/resident-evil-veronica-game-awards-tease/"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/2026/12/no-habra-ninguna-sorpresa-enorme-en-los-game-awards-2026-segun-afirma-el-periodista-jason-schreier/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Geoff Keighley ha confirmado que Resident Evil Veronica tendrá presencia en The Game Awards, que se emiten el jueves 10 de diciembre. Lo anunció con la frase «Thursday, you're cordially invited to Rockfort Island». El remake de Capcom está previsto para 2027 y figura para PS5 y Switch 2. Un rumor recogido por Nintenderos, sin confirmar, lo sitúa entre agosto y noviembre de 2027.",
+          "Keighley también prometió un «atisbo de una nueva tecnología que cambiará literalmente tu futuro», con una imagen que mostraba un círculo con la palabra «Soul». Push Square señala que muchos fans lo relacionan con Judas, el juego de Ken Levine, donde «Soul» es un dispositivo que los personajes llevan en la mano; es una especulación y no hay ningún anuncio oficial.",
+          "Por su parte, el periodista Jason Schreier ha dicho que no ha oído hablar de nada que sea una «sorpresa enorme», aunque admite que Keighley podría guardarse algo que él no conoce."
+        ],
+        "en": [
+          "Geoff Keighley has confirmed Resident Evil Veronica will appear at The Game Awards, airing Thursday, December 10. He teased it with the line \"Thursday, you're cordially invited to Rockfort Island\". Capcom's remake is due in 2027 and is listed for PS5 and Switch 2. An unconfirmed rumour relayed by Nintenderos puts it between August and November 2027.",
+          "Keighley also promised a \"glimpse of new technology that will literally change your future\", with an image showing a circle and the word \"Soul\". Push Square notes many fans link it to Judas, Ken Levine's game, where \"Soul\" is a device characters wear in their hands; that is speculation and nothing has been announced.",
+          "Meanwhile, journalist Jason Schreier has said he hasn't heard of anything that would be a \"huge surprise\", though he allows that Keighley could be holding back something he doesn't know about."
+        ]
+      }
+    },
+    {
+      "id": "obsidian-avowed-2-fallout-bethesda-braff",
+      "category": "industria",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2457220/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2457220/capsule_616x353.jpg",
+        "credit": "Xbox Game Studios / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2457220/"
+      },
+      "title": {
+        "es": "Bethesda respalda que Obsidian haga el nuevo Fallout tras el aparcamiento de Avowed 2",
+        "en": "Bethesda backs Obsidian making the new Fallout after Avowed 2 was shelved"
+      },
+      "dek": {
+        "es": "La presidenta de Bethesda Softworks, Jill Braff, dice que nadie obliga a un estudio a hacer un juego que no quiere hacer.",
+        "en": "Bethesda Softworks president Jill Braff says no one forces a studio to make a game it doesn't want to make."
+      },
+      "why": {
+        "es": "Tras la reorganización de Xbox, Obsidian depende ahora de Bethesda y su próximo proyecto es un Fallout.",
+        "en": "After Xbox's restructuring, Obsidian now sits under Bethesda and its next project is a Fallout."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026339009/obsidian-aparca-avowed-2-por-fallout-y-bethesda-se-defiende-nadie-obliga-a-nadie-a-hacer-un-juego-que-no-quiere/"
+        },
+        {
+          "name": "Gematsu (Bloomberg)",
+          "url": "https://gematsu.com/2026/07/bloomberg-obsidian-entertainment-cancels-avowed-sequel-starts-work-on-fallout-title-amid-layoffs"
+        },
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/obsidian-cancels-avowed-2-to-focus-on-new-fallout/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Vandal, que recoge declaraciones a The Washington Post, Jill Braff afirma que Obsidian quiere desarrollar el nuevo Fallout en colaboración con Bethesda Game Studios y que «nadie fuerza a nadie» a crear algo que no quiere. También dijo que Bethesda busca un ritmo estable de lanzamientos de Fallout, no cantidad.",
+          "La cancelación de Avowed 2 no se ha anunciado oficialmente: procede de un informe de Bloomberg de julio, que también hablaba de que el estudio trabajaba en un Fallout con Josh Sawyer, director de New Vegas, al frente. Obsidian pasó de Xbox Game Studios a Bethesda Softworks tras la reestructuración de Xbox.",
+          "En paralelo, Fallout 5 está en preproducción en Bethesda Game Studios, que también trabaja en The Elder Scrolls VI, según Vandal."
+        ],
+        "en": [
+          "According to Vandal, citing remarks to The Washington Post, Jill Braff says Obsidian wants to develop the new Fallout in collaboration with Bethesda Game Studios and that \"nobody forces anybody\" to create something they don't want to. She also said Bethesda wants a steady pace of Fallout releases rather than volume.",
+          "The Avowed 2 cancellation has not been officially announced: it comes from a July Bloomberg report, which also said the studio was working on a Fallout led by New Vegas director Josh Sawyer. Obsidian moved from Xbox Game Studios to Bethesda Softworks after Xbox's restructuring.",
+          "Separately, Fallout 5 is in pre-production at Bethesda Game Studios, which is also working on The Elder Scrolls VI, per Vandal."
+        ]
+      }
+    },
+    {
+      "id": "persona-4-revival-switch-2-20-mayo-2027",
+      "category": "nintendo",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/d14b324cb0a9c42fde6f63f5c954fc501cff6fb1/header.jpg",
+        "credit": "SEGA / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2963950/"
+      },
+      "title": {
+        "es": "Persona 4 Revival llegará a Switch 2 el 20 de mayo de 2027, tres meses después que el resto",
+        "en": "Persona 4 Revival reaches Switch 2 on May 20, 2027, three months after other platforms"
+      },
+      "dek": {
+        "es": "Atlus atribuye el retraso a la optimización del hardware, en una entrevista recogida por Nintenderos.",
+        "en": "Atlus puts the delay down to hardware optimisation, in an interview relayed by Nintenderos."
+      },
+      "why": {
+        "es": "Los jugadores de Switch 2 esperarán unos 91 días más; el equipo asegura que no recortará el apartado visual.",
+        "en": "Switch 2 players will wait about 91 days longer; the team says it won't cut visuals."
+      },
+      "sources": [
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/nintendo-switch-2/persona-4-revival-llegara-mas-tarde-a-nintendo-switch-2-por-cuestiones-de-optimizacion-y-otros-detalles-de-su-desarrollo/"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://gematsu.com/2026/09/persona-4-revival-coming-to-switch-2-on-may-20-2027"
+        }
+      ],
+      "body": {
+        "es": [
+          "Persona 4 Revival saldrá en PS5, Xbox Series y PC en febrero de 2027 (el 18 de febrero, según Gematsu) y en Switch 2 el 20 de mayo de 2027. Atlus lo anunció en el Nintendo Direct de septiembre.",
+          "Según Nintenderos, que se apoya en una entrevista de Atlus con This is Game, el motivo es exclusivamente la optimización del hardware: el estudio no conocía las especificaciones de Switch 2 cuando empezó el desarrollo. Kazuhisa Wada habría convencido al equipo de seguir con la versión tras plantearse descartarla.",
+          "El principal reto es adaptar los efectos de niebla y varias funciones de Unreal Engine sin cambiar el aspecto del juego."
+        ],
+        "en": [
+          "Persona 4 Revival launches on PS5, Xbox Series and PC in February 2027 (February 18, per Gematsu) and on Switch 2 on May 20, 2027. Atlus announced the dates in September's Nintendo Direct.",
+          "According to Nintenderos, citing an Atlus interview with This is Game, the reason is solely hardware optimisation: the studio didn't know the Switch 2 specs when development began. Kazuhisa Wada reportedly convinced the team to keep going with the version after considering dropping it.",
+          "The main challenge is adapting fog effects and several Unreal Engine features without changing how the game looks."
+        ]
+      }
+    },
+    {
+      "id": "dragon-quest-monsters-withered-world-resenas-switch-2",
+      "category": "nintendo",
+      "image": {
+        "url": "https://i.ytimg.com/vi/m0hT9j_tJO8/maxresdefault.jpg",
+        "thumb": "https://i.ytimg.com/vi/m0hT9j_tJO8/maxresdefault.jpg",
+        "credit": "Nintendo of America / YouTube",
+        "creditUrl": "https://www.youtube.com/watch?v=m0hT9j_tJO8"
+      },
+      "title": {
+        "es": "Dragon Quest Monsters: The Withered World recibe críticas de mixtas a positivas",
+        "en": "Dragon Quest Monsters: The Withered World gets mixed-to-positive reviews"
+      },
+      "dek": {
+        "es": "El juego de Square Enix ya está en Switch y Switch 2, con notas entre el 6 y el 9 sobre 10.",
+        "en": "Square Enix's game is out on Switch and Switch 2, with scores between 6 and 9 out of 10."
+      },
+      "why": {
+        "es": "La captura y mejora de monstruos funciona, pero varios medios echan en falta profundidad en historia y combate.",
+        "en": "Monster collecting and breeding work, but several outlets miss depth in story and combat."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-for-dragon-quest-monsters-the-withered-world-are-in"
+        },
+        {
+          "name": "Nintendo of America (YouTube)",
+          "url": "https://www.youtube.com/watch?v=m0hT9j_tJO8"
+        }
+      ],
+      "body": {
+        "es": [
+          "Square Enix ha lanzado esta semana Dragon Quest Monsters: The Withered World para Nintendo Switch y Switch 2. El resumen de Nintendo Life recoge notas de Nintendo World Report (9/10), Siliconera (8/10), Nintendo Life e IGN (7/10), Play Day One (6,5/10) y RPG Site (6/10).",
+          "Los análisis elogian la captura de monstruos, la formación de equipos, los combates, el apartado visual y el humor de la serie. Entre las críticas aparecen una historia fina, un combate básico, cierta sensación de repetición y, según IGN, un DLC que bloquea el mejor método para farmear. RPG Site lo ve un paso atrás respecto a la entrega anterior."
+        ],
+        "en": [
+          "Square Enix released Dragon Quest Monsters: The Withered World this week on Nintendo Switch and Switch 2. Nintendo Life's roundup lists scores from Nintendo World Report (9/10), Siliconera (8/10), Nintendo Life and IGN (7/10), Play Day One (6.5/10) and RPG Site (6/10).",
+          "Reviews praise the monster collecting, team building, battles, visuals and the series' humour. Criticisms include a thin story, basic combat, some repetition and, per IGN, DLC that locks the best grinding method. RPG Site sees it as a step back from the previous entry."
+        ]
+      }
+    },
+    {
+      "id": "rayman-legends-retold-origins-exclusivo-rayman-2-3",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/264e5b92dfa00b6fdc2cbe3b78be7297867d75c9/ss_264e5b92dfa00b6fdc2cbe3b78be7297867d75c9.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg",
+        "credit": "Ubisoft / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4084710/"
+      },
+      "title": {
+        "es": "Ubisoft no venderá por separado Rayman Origins Enhanced y deja abierta la puerta a Rayman 2 y 3",
+        "en": "Ubisoft won't sell Rayman Origins Enhanced separately and leaves the door open for Rayman 2 and 3"
+      },
+      "dek": {
+        "es": "La edición mejorada de Origins solo se incluye con Rayman Legends Retold, y los remakes futuros dependerán de sus resultados.",
+        "en": "The enhanced Origins edition only comes with Rayman Legends Retold, and future remakes will depend on its performance."
+      },
+      "why": {
+        "es": "Es el primer movimiento serio de Ubisoft con la saga en años y su recepción condiciona lo que venga después.",
+        "en": "It is Ubisoft's first serious move with the series in years, and its reception shapes what comes next."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026339008/jarro-de-agua-fria-para-los-fans-el-regreso-de-rayman-2-y-3-es-posible-pero-no-hay-nada-planeado-por-ahora/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Ubisoft ha dicho a Nintendo Everything que Rayman Origins: Enhanced Edition, incluido con Rayman Legends Retold, está «solo disponible en Retold» por ahora: no se lanzará por separado, aunque tampoco retirará lo que ya existía. Según Nintendo Life, el Origins original sigue a la venta.",
+          "Por otro lado, el director creativo de Retold, Loïc Gounon, explicó en esa misma entrevista que Rayman 2 y Rayman 3 «podrían beneficiarse algún día» de una remasterización o remake, pero que no hay nada planeado por ahora. Dependerá de cómo funcione Retold y de lo que pidan los fans, según Vandal."
+        ],
+        "en": [
+          "Ubisoft told Nintendo Everything that Rayman Origins: Enhanced Edition, bundled with Rayman Legends Retold, is \"only available to Retold\" for now: it won't be released separately, though it also won't remove what already existed. Per Nintendo Life, the original Origins remains on sale.",
+          "In the same interview, Retold creative director Loïc Gounon said Rayman 2 and Rayman 3 \"could one day benefit\" from a remaster or remake, but nothing is planned for now. It will depend on how Retold performs and what fans ask for, per Vandal."
+        ]
+      }
+    },
+    {
+      "id": "kutaragi-consolas-precios-ia-futuro",
+      "category": "hardware",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Ken_Kutaragi_-_Game_Developers_Choice_Awards_2014.jpg/1280px-Ken_Kutaragi_-_Game_Developers_Choice_Awards_2014.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Ken_Kutaragi_-_Game_Developers_Choice_Awards_2014.jpg/960px-Ken_Kutaragi_-_Game_Developers_Choice_Awards_2014.jpg",
+        "credit": "Official GDC / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Ken_Kutaragi_-_Game_Developers_Choice_Awards_2014.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "title": {
+        "es": "Ken Kutaragi cree que los precios altos y la IA pueden poner en peligro las consolas",
+        "en": "Ken Kutaragi says high prices and AI could endanger consoles"
+      },
+      "dek": {
+        "es": "El «padre de PlayStation» considera «poco sana» la situación actual y apunta a una plataforma nueva impulsada por IA.",
+        "en": "The \"father of PlayStation\" calls the current situation \"unhealthy\" and points to a new AI-driven platform."
+      },
+      "why": {
+        "es": "Lo dice alguien que hoy dirige una empresa de IA, y a título personal, no en nombre de Sony.",
+        "en": "He is now running an AI company and speaks personally, not for Sony."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026339006/el-creador-de-playstation-avisa-del-fin-de-las-consolas-por-los-precios-altos-y-la-ia-no-es-una-situacion-sana/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/playstation-ken-kutaragi-ai-could-end-game-consoles/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Vandal, Ken Kutaragi duda de que las consolas tengan futuro: las actuales son «supercaras», algo que atribuye a la escasez de componentes, sobre todo memoria, ligada a la demanda de IA, y al giro de Sony y Microsoft hacia arquitecturas parecidas a las de PC. Comparó el coste del hardware de PC con el de un coche.",
+          "Kutaragi cree que la IA evolucionará hasta permitir una plataforma que no sea ni consola ni móvil y que esos cambios pueden llegar antes de lo esperado. Conviene recordar que son opiniones personales, no la posición de Sony."
+        ],
+        "en": [
+          "According to Vandal, Ken Kutaragi isn't sure consoles have a future: current ones are \"super expensive\", which he attributes to component shortages, especially memory tied to AI demand, and to Sony and Microsoft moving to PC-like architectures. He compared PC hardware costs to those of a car.",
+          "Kutaragi believes AI will evolve enough to enable a platform that is neither console nor smartphone, and that such changes may come sooner than expected. These are personal opinions, not Sony's position."
+        ]
+      }
+    },
+    {
+      "id": "power-rangers-battle-for-the-grid-retirada-servidores-31-diciembre",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110100/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110100/capsule_616x353.jpg",
+        "credit": "nWay, INC / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1110100/"
+      },
+      "title": {
+        "es": "Power Rangers: Battle for the Grid se retira de las tiendas y cerrará sus servidores el 31 de diciembre",
+        "en": "Power Rangers: Battle for the Grid is delisted and its servers close on December 31"
+      },
+      "dek": {
+        "es": "nWay quita el juego de lucha de Steam, PS Store y otras tiendas; el modo offline seguirá funcionando.",
+        "en": "nWay pulls the fighting game from Steam, the PS Store and other stores; offline modes remain playable."
+      },
+      "why": {
+        "es": "Quien lo tenga lo conserva, pero pierde el online y el DLC deja de venderse.",
+        "en": "Owners keep it, but lose online play and DLC is no longer sold."
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/beloved-power-rangers-ps4-fighter-suddenly-delisted-going-offline"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today"
+        }
+      ],
+      "body": {
+        "es": [
+          "El juego de lucha de nWay, lanzado en 2019, se ha retirado de las tiendas: según Push Square, la baja fue el 4 de diciembre (en algunas tiendas seguía a la venta al redactarse). Nintendo Life avisa de la retirada de la eShop y PC Gamer, de la de Steam.",
+          "Las funciones online, como el emparejamiento y las clasificaciones, terminan el 31 de diciembre. El contenido offline sigue jugable y quienes ya lo compraron lo conservan en su biblioteca, aunque el DLC también se retira."
+        ],
+        "en": [
+          "nWay's fighting game, released in 2019, has been pulled from stores: per Push Square the delisting date was December 4 (it was still on sale in some stores at time of writing). Nintendo Life flags the eShop removal and PC Gamer the Steam one.",
+          "Online features, such as matchmaking and leaderboards, end on December 31. Offline content stays playable and existing owners keep it in their library, though DLC is delisted too."
+        ]
+      }
+    },
+    {
+      "id": "retiradas-playstation-xbox-diciembre-2026-nba-2k25",
+      "category": "industria",
+      "title": {
+        "es": "Retiradas y cierres de servidores de diciembre: NBA 2K25 y una veintena de juegos en PlayStation y Xbox",
+        "en": "December delistings and server closures: NBA 2K25 and around twenty games on PlayStation and Xbox"
+      },
+      "dek": {
+        "es": "Push Square y Pure Xbox recopilan las bajas del mes, la mayoría concentradas en torno al 31 de diciembre.",
+        "en": "Push Square and Pure Xbox compile the month's removals, most clustered around December 31."
+      },
+      "why": {
+        "es": "Los juegos retirados siguen en la biblioteca de quien ya los compró, pero cierres online como el de NBA 2K25 limitan lo que se puede jugar.",
+        "en": "Delisted games stay in the libraries of those who bought them, but online closures such as NBA 2K25's limit what can be played."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/these-15plus-ps5-games-will-be-delisted-in-december-2026"
+        },
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/nine-xbox-delistings-and-server-closures-are-planned-for-december-2026"
+        }
+      ],
+      "body": {
+        "es": [
+          "Push Square cuenta unos 15 títulos afectados en PlayStation. El 31 de diciembre se retiran de la PS Store Avatar: The Last Airbender - Quest for Balance, Hotel Transylvania 3: Monsters Overboard, Street Outlaws: The List y Street Outlaws 2, y terminan los servicios online de NBA 2K25 (los modos para un jugador siguen). Antes caen A Cafe at the End of the World, Mind Twist y Shattered Frames (7 de diciembre) y Cat in Rain y Akinakes (22).",
+          "En Xbox, Pure Xbox enumera nueve cambios: NBA 2K25 cierra servidores el 31 de diciembre, SYNDUALITY Echo of Ada deja de monetizarse el 18 de diciembre con cierre total en 2027, y varios de los títulos anteriores también se retiran."
+        ],
+        "en": [
+          "Push Square counts about 15 affected PlayStation titles. On December 31, Avatar: The Last Airbender - Quest for Balance, Hotel Transylvania 3: Monsters Overboard, Street Outlaws: The List and Street Outlaws 2 leave the PS Store, and NBA 2K25's online services end (single-player modes remain). Earlier, A Cafe at the End of the World, Mind Twist and Shattered Frames drop on December 7, and Cat in Rain and Akinakes on December 22.",
+          "On Xbox, Pure Xbox lists nine changes: NBA 2K25 servers close on December 31, SYNDUALITY Echo of Ada stops monetisation on December 18 with a full shutdown in 2027, and several of the titles above are delisted too."
+        ]
+      }
+    },
+    {
+      "id": "gran-turismo-7-actualizacion-diciembre-modo-familia",
+      "category": "playstation",
+      "title": {
+        "es": "Gran Turismo 7 estrena el 10 de diciembre un Modo Familia, siete coches y un circuito",
+        "en": "Gran Turismo 7 adds Family Mode, seven cars and a circuit on December 10"
+      },
+      "dek": {
+        "es": "La actualización gratuita incluye minijuegos de carreras pensados para niños.",
+        "en": "The free update includes racing-themed minigames aimed at kids."
+      },
+      "why": {
+        "es": "Polyphony amplía el público del juego con un modo pensado para jugar en familia.",
+        "en": "Polyphony broadens the game's audience with a mode designed for family play."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents"
+        },
+        {
+          "name": "PlayStation (YouTube)",
+          "url": "https://www.youtube.com/watch?v=PmTO4BWAUFA"
+        }
+      ],
+      "body": {
+        "es": [
+          "La próxima gran actualización gratuita de Gran Turismo 7, prevista para el 10 de diciembre, añade un Modo Familia con minijuegos de carreras para niños: pasar por aros, conducir una ambulancia o llevar con cuidado un vaso de zumo para que no se derrame, según Push Square.",
+          "También regresa el circuito Autumn Ring con una nueva variante y llegan siete coches: BMW 2002 Turbo, BMW M5, HRC NSX Gr. 4, HRC Prelude Gr. 3, Toyota GR86 Drift Car, Toyota Prius Z Plug-In Hybrid y Yangwang U9 Extreme."
+        ],
+        "en": [
+          "The next major free Gran Turismo 7 update, due December 10, adds a Family Mode with racing-themed minigames for kids: driving through rings, controlling an ambulance or carrying a cup of orange juice carefully so it doesn't spill, per Push Square.",
+          "The Autumn Ring circuit also returns with new variants, and seven cars arrive: BMW 2002 Turbo, BMW M5, HRC NSX Gr. 4, HRC Prelude Gr. 3, Toyota GR86 Drift Car, Toyota Prius Z Plug-In Hybrid and Yangwang U9 Extreme."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "YouTube planearía dejar fuera de su programa de royalties de Premium la música hecha con IA y lanzar herramientas contra imitaciones de voz, según Variety recogido por Kotaku; no está confirmado.",
+        "en": "YouTube reportedly plans to bar AI-made music from its Premium royalty pool and launch tools against voice imitation, per Variety via Kotaku; unconfirmed."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/youtube-reportedly-planning-to-demonetize-ai-generated-music-2001005247"
+      }
+    },
+    {
+      "text": {
+        "es": "Los peluches de los iniciales de Pokémon Winds & Waves (Browt, Pombon y Gecqua) ya se venden en Japón; llegarán al resto del mundo en 2027.",
+        "en": "Plush toys of the Pokémon Winds & Waves starters (Browt, Pombon and Gecqua) are on sale in Japan; the rest of the world gets them in 2027."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed"
+      }
+    },
+    {
+      "text": {
+        "es": "Xenoblade Chronicles 3 - Switch 2 Edition salió el 3 de diciembre con un nuevo héroe, el modo Heroes' Vault y mejoras de resolución y rendimiento.",
+        "en": "Xenoblade Chronicles 3 - Switch 2 Edition launched December 3 with a new hero, Heroes' Vault mode and resolution and performance upgrades."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in"
+      }
+    },
+    {
+      "text": {
+        "es": "Path of Exile Mobile no está cancelado, pero tampoco en desarrollo activo, según el director de Path of Exile, Jonathan Rogers.",
+        "en": "Path of Exile Mobile isn't cancelled but isn't in active development either, per Path of Exile director Jonathan Rogers."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026339011/path-of-exile-mobile-no-esta-cancelado-pero-no-lo-esperes-pronto/"
+      }
+    },
+    {
+      "text": {
+        "es": "Kitaria Fables 2 saldrá el 22 de abril de 2027.",
+        "en": "Kitaria Fables 2 launches April 22, 2027."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/kitaria-fables-2-launches-april-22-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "El próximo metroidvania de los creadores de Guacamelee saldrá en primavera de 2027.",
+        "en": "The next metroidvania from the Guacamelee creators arrives in spring 2027."
+      },
+      "source": {
+        "name": "Eurogamer.es",
+        "url": "https://www.eurogamer.es/el-proximo-metroidvania-de-los-creadores-de-guacamelee-saldra-en-primavera-de-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "The Talos Principle III tendrá también versión para Xbox Series X/S.",
+        "en": "The Talos Principle III will also come to Xbox Series X/S."
+      },
+      "source": {
+        "name": "Eurogamer.es",
+        "url": "https://www.eurogamer.es/the-talos-principle-iii-tendra-tambien-version-para-xbox-series-xs"
+      }
+    },
+    {
+      "text": {
+        "es": "El Director's Cut de Sea of Solitude llegará a PS5, Xbox y PC en primavera de 2027.",
+        "en": "Sea of Solitude: Director's Cut comes to PS5, Xbox and PC in spring 2027."
+      },
+      "source": {
+        "name": "Eurogamer.es",
+        "url": "https://www.eurogamer.es/el-directors-cut-de-sea-of-solitude-llegara-a-ps5-xbox-y-pc-en-primavera-de-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "Everbloom suma versiones para PS5 y Xbox Series.",
+        "en": "Everbloom adds PS5 and Xbox Series versions."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/everbloom-adds-ps5-xbox-series-versions"
+      }
+    },
+    {
+      "text": {
+        "es": "Rayman Legends Retold figura entre los más vendidos de Steam.",
+        "en": "Rayman Legends Retold is among Steam's top sellers."
+      },
+      "source": {
+        "name": "Steam",
+        "url": "https://store.steampowered.com/app/4084710/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Dragon Quest Monsters: The Withered World",
+      "platforms": "Switch, Switch 2",
+      "note": {
+        "es": "Ya disponible",
+        "en": "Out now"
+      },
+      "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-for-dragon-quest-monsters-the-withered-world-are-in"
+    },
+    {
+      "title": "Professor Layton and the New World of Steam",
+      "platforms": "Switch, Switch 2",
+      "note": {
+        "es": "10 de diciembre",
+        "en": "December 10"
+      },
+      "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5"
+    },
+    {
+      "title": "Gran Turismo 7: actualización de diciembre",
+      "platforms": "PS5",
+      "note": {
+        "es": "10 de diciembre (gratis)",
+        "en": "December 10 (free)"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents"
+    },
+    {
+      "title": "Sanitarium Enhanced",
+      "platforms": "PS5, Xbox Series, PS4, PC",
+      "note": {
+        "es": "15 de diciembre",
+        "en": "December 15"
+      },
+      "url": "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch"
+    },
+    {
+      "title": "Palworld 1.1 «Side by Side»",
+      "platforms": "PC, consolas",
+      "note": {
+        "es": "15 de diciembre (actualización)",
+        "en": "December 15 (update)"
+      },
+      "url": "https://www.gematsu.com/2026/12/palworld-version-1-1-update-side-by-side-launches-december-15"
+    },
+    {
+      "title": "Genshin Impact 7.3",
+      "platforms": "Multiplataforma",
+      "note": {
+        "es": "16 de diciembre (actualización)",
+        "en": "December 16 (update)"
+      },
+      "url": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Los fans especulan con que la tecnología «Soul» de Keighley sea el regreso de Judas, de Ken Levine; no hay confirmación.",
+        "en": "Fans speculate Keighley's \"Soul\" tech is the return of Ken Levine's Judas; nothing is confirmed."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-looking-like-a-lock-for-the-game-awards"
+      }
+    },
+    {
+      "text": {
+        "es": "Chris Avellone opina que Fallout «ha reducido las mecánicas una y otra vez» y ya no parece tanto un RPG.",
+        "en": "Chris Avellone says Fallout has \"reduced mechanics again and again\" and no longer feels as much like an RPG."
+      },
+      "source": {
+        "name": "3DJuegos",
+        "url": "https://www.3djuegos.com/juegos/fallout-new-vegas/noticias/chris-avellone-55-creativo-new-vegas-bethesda-fallout-ha-reducido-mecanicas-otra-vez-no-parece-rpg"
+      }
+    },
+    {
+      "text": {
+        "es": "Jugadores de Stardew Valley teorizan que la 1.7 ampliará la ruta de JojaMart.",
+        "en": "Stardew Valley players theorise the 1.7 update will expand the JojaMart route."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/"
+      }
+    },
+    {
+      "text": {
+        "es": "La comunidad de GTA 6 pide a Rockstar más comodidad en los pisos francos.",
+        "en": "The GTA 6 community asks Rockstar for more convenience in safehouses."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026339002/la-comunidad-de-gta-6-tiene-una-gran-queja-con-los-pisos-francos-por-que-no-incluyeron-esta-opcion/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180/"
+    },
+    {
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "url": "https://store.steampowered.com/app/2272360/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Rayman Legends Retold",
+      "url": "https://store.steampowered.com/app/4084710/"
+    },
+    {
+      "name": "Resident Evil Requiem",
+      "url": "https://store.steampowered.com/app/3764200/"
+    },
+    {
+      "name": "Cyberpunk 2077: Ultimate Edition",
+      "url": "https://store.steampowered.com/app/32470/"
+    },
+    {
+      "name": "Cyberpunk 2077: Phantom Liberty",
+      "url": "https://store.steampowered.com/app/2138330/"
+    }
+  ]
+}
