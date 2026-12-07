@@ -1,0 +1,628 @@
+{
+  "date": "2026-12-07",
+  "headline": {
+    "es": "GTA 6 explica su perfil criminal y Micron deja la NAND móvil mientras Overwatch presenta a Hudson",
+    "en": "GTA 6 explains its criminal profile and Micron exits mobile NAND as Overwatch unveils Hudson"
+  },
+  "intro": {
+    "es": "Rockstar defiende que la violencia tenga consecuencias, un descenso de avisos policiales se atribuye con humor al juego y el fabricante Micron se centra en la IA. También llegan Hudson, Silver Palace y más Fire Emblem.",
+    "en": "Rockstar says violence should have consequences, a police drop in calls is jokingly credited to the game, and Micron pivots to AI. Hudson, Silver Palace and more Fire Emblem also arrive."
+  },
+  "stories": [
+    {
+      "id": "gta-6-perfil-criminal-fisica-vuelo-rockstar",
+      "category": "juegos",
+      "title": {
+        "es": "Rockstar explica el perfil criminal de GTA 6 y por qué volar es ahora más difícil",
+        "en": "Rockstar explains GTA 6's criminal profile and why flying is now harder"
+      },
+      "dek": {
+        "es": "Rob Nelson defiende que la violencia tenga consecuencias duraderas y Ben Lyons detalla la nueva simulación de vehículos.",
+        "en": "Rob Nelson says violence should carry lasting consequences, while Ben Lyons details the new vehicle simulation."
+      },
+      "why": {
+        "es": "Dos de las mecánicas más comentadas del juego, lanzado el 19 de noviembre en PS5 y Xbox Series, dividen a los jugadores.",
+        "en": "Two of the most talked-about mechanics in the game, out since November 19 on PS5 and Xbox Series, are dividing players."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026340007/ya-no-hay-caos-gratis-en-gta-6-rockstar-explica-por-que-tus-crimenes-y-violencia-ahora-tienen-consecuencias/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026340005/volar-en-gta-6-es-mas-dificil-que-nunca-y-rockstar-explica-por-que-lo-hemos-reescrito-por-completo/"
+        },
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gta/rockstar-explains-why-gta-6-added-its-criminal-profile-system-3431455/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-still-gta-higher-stakes/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Rob Nelson, responsable de desarrollo de Rockstar, explicó en una entrevista con Eurogamer, recogida por Vandal, que el sistema de perfil criminal busca que la violencia tenga más peso y no sea siempre la salida más cómoda. Jason y Lucia tienen perfiles propios que evolucionan con su comportamiento y afectan a la respuesta policial y a la recuperación de habilidades especiales; abusar de la violencia puede deteriorarlo de forma permanente, algo que ha dividido a los aficionados.",
+          "Según Nelson, la idea se inspira en el sistema de honor de Red Dead Redemption 2, aunque aquí no separa el bien del mal, sino distintas formas de actividad criminal. Insider Gaming resume el planteamiento de la guionista Elizabeth Gauvey-Kern: sigue siendo GTA, pero con riesgos más persistentes.",
+          "Por otro lado, el director técnico Ben Lyons dijo, según Vandal citando a PC Gamer, que Rockstar reescribió por completo la simulación de vehículos. En los aviones se modelan por separado perfiles aerodinámicos, hélices, superficies de control y motores, y las nubes y el clima influyen; dañar un ala en el despegue obliga a corregir el vuelo constantemente."
+        ],
+        "en": [
+          "Rob Nelson, Rockstar's development lead, told Eurogamer (as relayed by Vandal) that the criminal profile system is meant to give violence more weight so it isn't always the easiest answer. Jason and Lucia each have their own profile, which evolves with their behaviour and affects police response and the recovery of special abilities; abusing violence can degrade it permanently, a choice that has split fans.",
+          "Nelson says the idea draws on Red Dead Redemption 2's honor system, though here it separates not good from evil but different kinds of criminal activity. Insider Gaming sums up writer Elizabeth Gauvey-Kern's take: it is still GTA, but with more persistent stakes.",
+          "Separately, technical director Ben Lyons said, per Vandal citing PC Gamer, that Rockstar rewrote vehicle simulation from scratch. Aircraft model aerofoils, propellers, control surfaces and engines separately, and clouds and weather matter; damaging a wing on take-off forces constant correction in flight."
+        ]
+      }
+    },
+    {
+      "id": "greensboro-policia-gta-6-descenso-avisos-delitos",
+      "category": "industria",
+      "title": {
+        "es": "La policía de Greensboro atribuye con humor a GTA 6 un descenso de avisos, pero no puede probarlo",
+        "en": "Greensboro police jokingly credit GTA 6 for fewer calls but can't prove it"
+      },
+      "dek": {
+        "es": "Los avisos por robos con violencia y peleas habrían caído un 50 % la semana posterior al lanzamiento.",
+        "en": "Calls about robberies and fights reportedly fell 50% the week after launch."
+      },
+      "why": {
+        "es": "Es una anécdota de una sola semana: el propio departamento admite que no puede confirmar que el juego sea la causa.",
+        "en": "It's a one-week anecdote: the department itself admits it can't confirm the game is the cause."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-juego-protagonizado-delincuentes-ha-dado-respiro-a-policia-ciudad-estados-unidos-tremendamente-sospechoso"
+        },
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gta/police-say-robbery-calls-fell-50-after-gta-6-launch-3433402/"
+        },
+        {
+          "name": "Officer.com",
+          "url": "https://www.officer.com/investigations/news/55422459/greensboro-police-report-drop-in-robberies-auto-thefts-after-gta-6-release"
+        }
+      ],
+      "body": {
+        "es": [
+          "El Departamento de Policía de Greensboro, en Carolina del Norte, publicó el 1 de diciembre que los avisos recibidos habían bajado tras el estreno de GTA 6, comparando la semana previa con la posterior: un 50 % menos en robos con violencia y peleas, un 33 % en robos de vehículos y un 25 % en vandalismo. Los robos dentro de vehículos solo bajaron un 6 %.",
+          "El tono de la publicación es humorístico y la propia policía reconoce que no puede confirmar que el juego sea la causa. 3DJuegos recuerda además que la comparación cubre solo una semana y que un estudio de 2017 sobre GTA 5 en Países Bajos halló un descenso muy pequeño de la violencia juvenil."
+        ],
+        "en": [
+          "Greensboro Police Department in North Carolina posted on December 1 that calls had dropped after GTA 6 launched, comparing the week before with the week after: robbery and fight calls down 50%, auto theft down 33% and vandalism down 25%. Vehicle burglary fell just 6%.",
+          "The tone is tongue-in-cheek and the police admit they can't confirm the game is the cause. 3DJuegos also notes the comparison covers only a week, and that a 2017 study on GTA 5 in the Netherlands found a very small drop in youth violence."
+        ]
+      }
+    },
+    {
+      "id": "micron-abandona-nand-moviles-ssd-centros-datos",
+      "category": "hardware",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Micron_Fab_in_Taichung%2C_Taiwan.jpeg/1280px-Micron_Fab_in_Taichung%2C_Taiwan.jpeg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Micron_Fab_in_Taichung%2C_Taiwan.jpeg/960px-Micron_Fab_in_Taichung%2C_Taiwan.jpeg",
+        "credit": "Thingreenline4546 / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "title": {
+        "es": "Micron dice que ya está «prácticamente» fuera de la NAND para móviles y se centra en SSD para IA",
+        "en": "Micron says it is \"pretty much out\" of mobile NAND and focuses on AI SSDs"
+      },
+      "dek": {
+        "es": "El consejero delegado lo afirmó en una conferencia de UBS el 1 de diciembre, un año después de cerrar Crucial.",
+        "en": "The CEO said so at a UBS conference on December 1, a year after shutting down Crucial."
+      },
+      "why": {
+        "es": "Menos oferta pensada para el consumidor puede alargar los precios altos de SSD y memoria para quien quiera montar o actualizar un PC.",
+        "en": "Less supply aimed at consumers could prolong high SSD and memory prices for anyone building or upgrading a PC."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/pc/noticias/crisis-ssd-podria-empeorar-uno-gigantes-memoria-sacrificara-todavia-mercado-consumo-ia"
+        },
+        {
+          "name": "Tech-ish",
+          "url": "https://tech-ish.com/2026/12/04/micron-exits-mobile-nand-phone-storage/"
+        },
+        {
+          "name": "Xenospectrum",
+          "url": "https://xenospectrum.com/en/micron-mobile-nand-exit-datacenter-ssd/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Sanjay Mehrotra, consejero delegado de Micron, dijo en una conferencia de UBS que la compañía está «prácticamente» fuera de la NAND para smartphones. Seguirá fabricando RAM móvil LPDDR5X y LPDDR6, pero prioriza los SSD para centros de datos de IA, su negocio más rentable.",
+          "Según los medios consultados, los ingresos de Micron por SSD de centros de datos se han multiplicado por más de diez en un año. Micron ya anunció hace un año el cierre de Crucial, su marca para el consumidor, y 3DJuegos entiende que este movimiento reduce aún más su presencia en ese mercado y que la escasez podría prolongarse; el siguiente balance de la empresa está previsto para el 17 de diciembre."
+        ],
+        "en": [
+          "Micron CEO Sanjay Mehrotra said at a UBS conference that the company is \"pretty much out\" of smartphone NAND. It will keep making LPDDR5X and LPDDR6 mobile RAM but prioritises data-centre SSDs for AI, its most profitable business.",
+          "According to the outlets consulted, Micron's data-centre SSD revenue has grown more than tenfold in a year. Micron announced the shutdown of its consumer brand Crucial a year ago, and 3DJuegos reads this move as a further retreat from that market that could prolong the shortage; the company's next earnings report is due December 17."
+        ]
+      }
+    },
+    {
+      "id": "switch-2-coste-fisico-game-key-card-totilo",
+      "category": "nintendo",
+      "title": {
+        "es": "Publicar en físico en Switch 2 costaría más del doble que en PS5 y Xbox, según Game File",
+        "en": "Physical publishing on Switch 2 reportedly costs more than double PS5 and Xbox, per Game File"
+      },
+      "dek": {
+        "es": "Stephen Totilo cifra el cartucho de 64 GB en 17–20 dólares frente a unos 9 del disco, lo que explicaría el auge de las Game-Key Cards.",
+        "en": "Stephen Totilo puts a 64 GB cartridge at $17–20 against roughly $9 for a disc, which would explain the rise of Game-Key Cards."
+      },
+      "why": {
+        "es": "Ayuda a entender por qué tantos juegos de terceros llegan a Switch 2 en tarjetas que obligan a descargar el juego.",
+        "en": "It helps explain why so many third-party Switch 2 games ship on cards that require a download."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/nintendo-switch/noticias/publicar-juego-fisico-nintendo-switch-2-puede-costar-doble-que-ps5-xbox-cifras-ayudan-a-entender-auge-game-key-cards"
+        },
+        {
+          "name": "My Nintendo News",
+          "url": "https://mynintendonews.com/2026/12/03/stephen-totillo-nintendo-third-parties-earn-far-less-on-game-key-than-digital-costs-nintendo-17-20-for-game-on-64gb-cart/"
+        },
+        {
+          "name": "LevelUp",
+          "url": "https://www.levelup.com/en/news/expert-says-nintendo-should-abandon-physical-games-as-game-key-cards-are-hurting-even-studios-interested-in-switch-2/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según la investigación de Stephen Totilo en Game File, recogida por 3DJuegos, fabricar una unidad física cuesta unos 9 dólares en PS5 y Xbox, entre 17 y 20 en un cartucho de 64 GB de Switch 2 y alrededor de 10 dólares o más en una Game-Key Card, que no contiene el juego completo. Se trata de las tarifas que Nintendo cobraría a las editoras externas.",
+          "Las cifras llegan de segunda mano y los medios difieren en si hay una tarifa adicional según el tamaño de la descarga. Nintendo dijo a Totilo que elige el formato más adecuado para cada juego y que en Kirby and the World Beyond optó por Game-Key Card además de la descarga digital."
+        ],
+        "en": [
+          "According to Stephen Totilo's Game File reporting, relayed by 3DJuegos, a physical unit costs about $9 on PS5 and Xbox, $17–20 for a 64 GB Switch 2 cartridge and roughly $10 or more for a Game-Key Card, which doesn't hold the full game. These are said to be the fees Nintendo charges third-party publishers.",
+          "The figures come second-hand, and outlets differ on whether an extra fee applies by download size. Nintendo told Totilo it picks the most suitable format for each game and chose a Game-Key Card plus a digital download for Kirby and the World Beyond."
+        ]
+      }
+    },
+    {
+      "id": "fire-emblem-fortunes-weave-pase-expansion-ola-2-16-diciembre",
+      "category": "nintendo",
+      "title": {
+        "es": "Fire Emblem: Fortune's Weave lanza el 16 de diciembre la segunda ola de su Pase de expansión",
+        "en": "Fire Emblem: Fortune's Weave gets Expansion Pass Wave 2 on December 16"
+      },
+      "dek": {
+        "es": "«Godly Aid» suma tres dioses, cuatro trajes y llega junto a una actualización gratuita, la versión 1.2.0.",
+        "en": "\"Godly Aid\" adds three gods and four outfits, alongside a free 1.2.0 update."
+      },
+      "why": {
+        "es": "Nintendo sigue ampliando con contenido de pago el tactical RPG de Switch 2 en su primer mes de vida.",
+        "en": "Nintendo keeps expanding the Switch 2 tactical RPG with paid content early in its life."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/nintendo-switch-2/fire-emblem-fortunes-weave-pone-fecha-a-la-segunda-parte-de-su-pase-de-expansion-y-confirma-mas-detalles/"
+        }
+      ],
+      "body": {
+        "es": [
+          "«Expansion Pass Wave 2: Godly Aid» llegará el 16 de diciembre, según Gematsu. Permite que tres dioses, Aurora, Smyrnos y Jurah, se unan a la lucha contra Balor en la Parte III, tras completar misiones concretas. A diferencia de las unidades normales, no suben de nivel ni cambian de clase.",
+          "También añade cuatro trajes especiales —Arena-King Garb, Agarthan Uniform, Sunbearer Finery y Har Hali Regalia—, que se consiguen en el tiempo libre según los caminos completados. Nintendo Life indica que la semana próxima también llega la actualización gratuita 1.2.0; los medios consultados no detallan aquí su contenido ni el precio."
+        ],
+        "en": [
+          "\"Expansion Pass Wave 2: Godly Aid\" arrives on December 16, per Gematsu. It lets three gods, Aurora, Smyrnos and Jurah, join the fight against Balor in Part III after clearing specific quests. Unlike regular units they don't level up or change class.",
+          "It also adds four special outfits — Arena-King Garb, Agarthan Uniform, Sunbearer Finery and Har Hali Regalia — obtained in free time depending on the paths cleared. Nintendo Life says the free 1.2.0 update lands next week too; the coverage consulted here doesn't detail its content or the price."
+        ]
+      }
+    },
+    {
+      "id": "overwatch-hudson-heroe-55-detective-omnico-temporada-6",
+      "category": "juegos",
+      "image": {
+        "url": "https://i.ytimg.com/vi/ZvdwqtNPx14/maxresdefault.jpg",
+        "thumb": "https://i.ytimg.com/vi/ZvdwqtNPx14/maxresdefault.jpg",
+        "credit": "PlayStation / YouTube",
+        "creditUrl": "https://www.youtube.com/watch?v=ZvdwqtNPx14"
+      },
+      "title": {
+        "es": "Overwatch presenta a Hudson, su héroe 55: un detective ómnico de daño",
+        "en": "Overwatch introduces Hudson, hero 55: an omnic damage detective"
+      },
+      "dek": {
+        "es": "El tráiler de jugabilidad muestra a un investigador con pistola, paraguas-escudo y gancho; llegaría con la Temporada 6 el 8 de diciembre.",
+        "en": "The gameplay trailer shows a private eye with a handgun, umbrella shield and grapple; he reportedly arrives with Season 6 on December 8."
+      },
+      "why": {
+        "es": "Hudson pasó de ser un apoyo a un héroe de daño durante el desarrollo, un cambio de rol poco habitual.",
+        "en": "Hudson switched from support to damage during development, an unusual change of role."
+      },
+      "sources": [
+        {
+          "name": "PlayStation (YouTube)",
+          "url": "https://www.youtube.com/watch?v=ZvdwqtNPx14"
+        },
+        {
+          "name": "Xbox (YouTube)",
+          "url": "https://www.youtube.com/watch?v=sIqVNeYvJuE"
+        },
+        {
+          "name": "GoSuGamers",
+          "url": "https://www.gosugamers.net/entertainment/news/79565-overwatch-hero-trailer-reveals-new-damage-hero-hudson-voiced-by-liam-o-brien"
+        },
+        {
+          "name": "GoSuGamers",
+          "url": "https://gosugamers.net/entertainment/news/79555-overwatch-confirms-hero-55-hudson-reveal-roadmap-launches-with-season-6-next-week"
+        }
+      ],
+      "body": {
+        "es": [
+          "Los canales oficiales de PlayStation y Xbox han publicado el tráiler de jugabilidad de Hudson, descrito como el nuevo héroe de daño: un detective de la calle que dispara con su pistola Interrogator, convierte su paraguas en una barrera y se desplaza con un gancho.",
+          "Según GoSuGamers, es el héroe número 55, llega con la Temporada 6 el 8 de diciembre y incluye pase de batalla y skins míticas. El mismo medio recuerda que se anunció primero como apoyo y luego pasó a daño; alguna fuente da otra fecha, así que conviene confirmarla en los canales oficiales."
+        ],
+        "en": [
+          "The official PlayStation and Xbox channels have published Hudson's gameplay trailer, describing him as the new damage hero: a streetwise private eye who fires his Interrogator handgun, turns his umbrella into a barrier and swings around with a grapple.",
+          "According to GoSuGamers he is hero number 55, arrives with Season 6 on December 8 and comes with a Battle Pass and Mythic skins. The outlet notes he was first teased as a support before becoming a damage hero; one source gives a different date, so check the official channels to confirm."
+        ]
+      }
+    },
+    {
+      "id": "silver-palace-ps5-14-diciembre-house-of-greed",
+      "category": "playstation",
+      "title": {
+        "es": "Silver Palace llega gratis a PS5 el 14 de diciembre y su modo inspirado en Resident Evil llegará después",
+        "en": "Silver Palace launches free on PS5 on December 14, with its Resident Evil-inspired mode coming later"
+      },
+      "dek": {
+        "es": "«House of Greed» será una actualización gratuita que mezcla disparos en tercera persona y deducción social.",
+        "en": "\"House of Greed\" will be a free update mixing third-person shooting and social deduction."
+      },
+      "why": {
+        "es": "Un RPG de mundo abierto gratuito cierra el año de PS5 con una apuesta multijugador poco habitual.",
+        "en": "A free open-world RPG closes PS5's year with an unusual multiplayer bet."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/silver-palaces-resident-evil-inspired-gothic-multiplayer-mode-fully-revealed-for-ps5"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/this-is-your-next-free-ps5-rpg-obsession"
+        }
+      ],
+      "body": {
+        "es": [
+          "Silver Palace, un RPG de acción de mundo abierto ambientado en la época victoriana, sale el 14 de diciembre en PS5. Lo desarrolla Silver Studio y lo publica Elementa, y es gratuito.",
+          "Según Push Square, el modo multijugador «House of Greed», inspirado en Resident Evil, llegará gratis en una actualización posterior. Parece combinar disparos en tercera persona con deducción social, aunque los detalles siguen sin estar claros. El autor de esa web, que probó el juego antes, se mostró algo decepcionado por sus similitudes con otros títulos."
+        ],
+        "en": [
+          "Silver Palace, a Victorian-era open-world action RPG, launches on December 14 on PS5. It is developed by Silver Studio, published by Elementa, and free to play.",
+          "According to Push Square, the Resident Evil-inspired multiplayer mode \"House of Greed\" will arrive free in a later update. It appears to mix third-person shooting with social deduction, though details remain unclear. The site's writer, who played it earlier, was a little underwhelmed by its similarities to other titles."
+        ]
+      }
+    },
+    {
+      "id": "chris-wilson-juegos-como-servicio-baldurs-gate-3",
+      "category": "industria",
+      "title": {
+        "es": "El cofundador de Path of Exile pide menos juegos como servicio y más Baldur's Gate 3",
+        "en": "Path of Exile's co-founder wants fewer live-service games and more Baldur's Gate 3"
+      },
+      "dek": {
+        "es": "Chris Wilson cree que la industria saldría de su crisis con más títulos centrados en la historia.",
+        "en": "Chris Wilson believes the industry would climb out of its slump with more story-driven titles."
+      },
+      "why": {
+        "es": "Llega de alguien que ha construido su carrera en un juego como servicio, lo que da peso a la crítica.",
+        "en": "It comes from someone whose career is built on a live-service game, which lends the criticism weight."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026340006/el-cocreador-de-path-of-exile-pide-dejar-atras-los-juegos-como-servicio-y-volver-al-modelo-de-baldurs-gate-3/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Chris Wilson, cofundador de Grinding Gear Games, afirma según Vandal (que cita a GamesRadar) que los estudios deberían abandonar el modelo de juego como servicio y hacer más títulos como Baldur's Gate 3. El artículo no precisa en qué declaración lo dijo.",
+          "Wilson pone a Larian como ejemplo: un largo acceso anticipado para recoger opiniones y un lanzamiento sincero que se tradujo en jugadores satisfechos. Añade que volver a ese tipo de juegos es menos complicado de lo que parece y que se pueden hacer más juegos de historia sin que todo sea un servicio."
+        ],
+        "en": [
+          "Chris Wilson, co-founder of Grinding Gear Games, says per Vandal (citing GamesRadar) that studios should move away from the live-service model and make more games like Baldur's Gate 3. The article doesn't specify where he said it.",
+          "Wilson holds up Larian as an example: a long early access to gather feedback and an honest launch that paid off in happy players. He adds that going back to that kind of game is less complicated than it sounds and that more story-driven games can be made without everything being a service."
+        ]
+      }
+    },
+    {
+      "id": "pokemon-research-pikapika-ash-8-enero-japon",
+      "category": "adaptaciones",
+      "title": {
+        "es": "Ash y Pikachu vuelven a la tele japonesa con un programa especial, no con una nueva serie",
+        "en": "Ash and Pikachu return to Japanese TV in a special programme, not a new series"
+      },
+      "dek": {
+        "es": "«Pokémon Research! Pikapika» se estrena el 8 de enero de 2027 para celebrar tres décadas de la franquicia.",
+        "en": "\"Pokémon Research! Pikapika\" premieres on January 8, 2027 to mark three decades of the franchise."
+      },
+      "why": {
+        "es": "Evita falsas expectativas: es un programa conmemorativo y no un regreso de Ash como protagonista.",
+        "en": "It sets expectations straight: it is a commemorative show, not Ash returning as lead."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/manga-anime/noticias/oficial-pokemon-recupera-a-ash-ketchum-4-anos-motivo-nuevo-proyecto-televisivo"
+        }
+      ],
+      "body": {
+        "es": [
+          "The Pokémon Company anunció en su web oficial «Pokémon Research! Pikapika», un programa que repasa momentos clave de Ash y Pikachu junto con escenas de Liko y Roy. Se emitirá en Japón desde el 8 de enero de 2027.",
+          "Según TV Tokyo, lo presentan el grupo Naniwa Danshi y el dúo Rainbow, como investigadores Pokémon. 3DJuegos añade que Horizontes Pokémon termina su arco actual el 18 de diciembre y volverá en octubre de 2027 tras una pausa de más de nueve meses."
+        ],
+        "en": [
+          "The Pokémon Company announced \"Pokémon Research! Pikapika\" on its official site, a programme revisiting key moments of Ash and Pikachu alongside scenes of Liko and Roy. It airs in Japan from January 8, 2027.",
+          "Per TV Tokyo, it is hosted by the group Naniwa Danshi and the comedy duo Rainbow as Pokémon researchers. 3DJuegos adds that Pokémon Horizons ends its current arc on December 18 and returns in October 2027 after a break of more than nine months."
+        ]
+      }
+    },
+    {
+      "id": "bethesda-aficionado-enfermo-elder-scrolls-6-sentinel",
+      "category": "industria",
+      "title": {
+        "es": "Bethesda invita a un aficionado con cáncer a probar una versión temprana de The Elder Scrolls 6: Sentinel",
+        "en": "Bethesda invites a fan with cancer to play an early build of The Elder Scrolls 6: Sentinel"
+      },
+      "dek": {
+        "es": "El fan temía no llegar al lanzamiento y dice que lo que pedía ya estaba previsto en el juego.",
+        "en": "The fan feared not living to see launch and says what they wanted was already planned for the game."
+      },
+      "why": {
+        "es": "Es uno de los pocos testimonios externos sobre un juego del que apenas se sabe nada.",
+        "en": "It is one of the few outside accounts of a game about which little is known."
+      },
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según IGN y PC Gamer, Bethesda hizo viajar a un aficionado de Skyrim con una enfermedad terminal para que probara una versión temprana de The Elder Scrolls 6: Sentinel, después de que temiera no llegar vivo al lanzamiento.",
+          "PC Gamer recoge su impresión: todo lo que preguntó que quería ver ya estaba planeado o incluido, y el equipo, dice, se enorgullece de lo que hace. No se han publicado más detalles verificables del juego en las fuentes consultadas."
+        ],
+        "en": [
+          "According to IGN and PC Gamer, Bethesda flew a terminally ill Skyrim fan out to play an early build of The Elder Scrolls 6: Sentinel after they feared they wouldn't live to see launch.",
+          "PC Gamer quotes their impression: everything they asked about wanting was already planned or included, and the team, they say, takes pride in its work. The sources consulted don't give further verifiable details about the game."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Los creadores de Tabletop Simulator aseguran que el juego usa «cero» recursos de IA, tras las sospechas de parte de la comunidad por la actualización 2.0.",
+        "en": "Tabletop Simulator's creator says the game uses \"zero AI assets\" after some community suspicion over the 2.0 update."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/"
+      }
+    },
+    {
+      "text": {
+        "es": "Arkham Horror: The Card Game tendrá edición digital que, según sus creadores, implementa el juego de mesa «carta por carta» y se puede jugar en solitario.",
+        "en": "Arkham Horror: The Card Game is getting a digital edition that its makers say implements the tabletop game \"card for card\" and can be played solo."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/"
+      }
+    },
+    {
+      "text": {
+        "es": "Ed Boon ha aclarado qué quiso decir al afirmar que el próximo Mortal Kombat «no es otro reboot».",
+        "en": "Ed Boon has clarified what he meant when he said the next Mortal Kombat is \"not another reboot\"."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors"
+      }
+    },
+    {
+      "text": {
+        "es": "Marcus Lehto, cocreador de Halo, se ofrece a ayudar a Methodical Games, que supervisa el próximo Halo, si el estudio lo necesita.",
+        "en": "Halo co-creator Marcus Lehto says he's open to helping Methodical Games, which oversees the next Halo, if it wants the help."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter"
+      }
+    },
+    {
+      "text": {
+        "es": "Mouse: P.I. For Hire presenta el DLC «The Invincible Trio», previsto para febrero de 2027.",
+        "en": "Mouse: P.I. For Hire unveils its \"The Invincible Trio\" DLC, due February 2027."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "Grasshopper Manufacture registró en Japón la marca «Remote Control Dandy» el 26 de noviembre.",
+        "en": "Grasshopper Manufacture filed a trademark for \"Remote Control Dandy\" in Japan on November 26."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/grasshopper-manufacture-trademarks-remote-control-dandy-in-japan"
+      }
+    },
+    {
+      "text": {
+        "es": "AMD FSR 4 llegará a No Man's Sky en Xbox junto a otras dos novedades, según Pure Xbox.",
+        "en": "AMD FSR 4 is coming to No Man's Sky on Xbox along with two other features, per Pure Xbox."
+      },
+      "source": {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/amd-fsr-4-is-coming-to-no-mans-sky-on-xbox-plus-two-other-features"
+      }
+    },
+    {
+      "text": {
+        "es": "Jensen Huang respondió «no lo sé» o «no lo recuerdo» 260 veces en un testimonio a puerta cerrada, según PC Gamer.",
+        "en": "Jensen Huang answered \"I don't know\" or \"I do not recall\" 260 times in closed-door testimony, per PC Gamer."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/"
+      }
+    },
+    {
+      "text": {
+        "es": "Nightdive dice que reutilizar el motor y el equipo de System Shock 2 aceleró el desarrollo de Thief: The Dark Project Remastered.",
+        "en": "Nightdive says reusing System Shock 2's engine work and team sped up Thief: The Dark Project Remastered."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Overwatch: Hudson (Temporada 6)",
+      "platforms": "PC, PS5, Xbox Series",
+      "note": {
+        "es": "8 de diciembre (según GoSuGamers)",
+        "en": "December 8 (per GoSuGamers)"
+      },
+      "url": "https://gosugamers.net/entertainment/news/79555-overwatch-confirms-hero-55-hudson-reveal-roadmap-launches-with-season-6-next-week"
+    },
+    {
+      "title": "Professor Layton and the New World of Steam",
+      "platforms": "Switch, Switch 2",
+      "note": {
+        "es": "10 de diciembre",
+        "en": "December 10"
+      },
+      "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5"
+    },
+    {
+      "title": "Silver Palace",
+      "platforms": "PS5",
+      "note": {
+        "es": "14 de diciembre (gratis)",
+        "en": "December 14 (free)"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/this-is-your-next-free-ps5-rpg-obsession"
+    },
+    {
+      "title": "Fire Emblem: Fortune's Weave – Godly Aid",
+      "platforms": "Switch 2",
+      "note": {
+        "es": "16 de diciembre",
+        "en": "December 16"
+      },
+      "url": "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16"
+    },
+    {
+      "title": "Attack on Titan 3",
+      "platforms": "PS5, Xbox Series, Switch 2, PC",
+      "note": {
+        "es": "Esta semana en Japón",
+        "en": "This week in Japan"
+      },
+      "url": "https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-attack-on-titan-3-professor-layton-and-the-new-world-of-steam-more"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Parte de los jugadores de GTA 6 discute el perfil criminal, que puede deteriorarse de forma permanente por abusar de la violencia.",
+        "en": "Some GTA 6 players are debating the criminal profile, which can degrade permanently if you abuse violence."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026340007/ya-no-hay-caos-gratis-en-gta-6-rockstar-explica-por-que-tus-crimenes-y-violencia-ahora-tienen-consecuencias/"
+      }
+    },
+    {
+      "text": {
+        "es": "Sospechas de IA en Tabletop Simulator 2.0 llevan al estudio a desmentirlas en público.",
+        "en": "AI suspicions around Tabletop Simulator 2.0 led the studio to publicly deny it."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/"
+      }
+    },
+    {
+      "text": {
+        "es": "Podcasters de marketing se sorprenden de que GTA 6 no incluya más publicidad: «No están siguiendo a Fortnite».",
+        "en": "Branding podcasters are surprised GTA 6 doesn't have more ads: \"They're not following Fortnite\"."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258"
+      }
+    },
+    {
+      "text": {
+        "es": "Jugadores de Stardew Valley teorizan que la 1.7 ampliará la ruta de JojaMart.",
+        "en": "Stardew Valley players theorise the 1.7 update will expand the JojaMart route."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "Cyberpunk 2077: Ultimate Edition",
+      "url": "https://store.steampowered.com/app/32470/"
+    },
+    {
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "url": "https://store.steampowered.com/app/2272360/"
+    },
+    {
+      "name": "Queen's Domain",
+      "url": "https://store.steampowered.com/app/1799840/"
+    },
+    {
+      "name": "Attack on Titan 3",
+      "url": "https://store.steampowered.com/app/2916700/"
+    }
+  ]
+}
