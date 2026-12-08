@@ -1,0 +1,703 @@
+{
+  "date": "2026-12-08",
+  "headline": {
+    "es": "BlizzCon se toma 2027 y la IA vuelve a incendiar Fortnite, Rayman y Crusader Kings",
+    "en": "BlizzCon takes 2027 off as AI again stirs up Fortnite, Rayman and Crusader Kings"
+  },
+  "intro": {
+    "es": "Blizzard aplaza su gran evento hasta noviembre de 2028 mientras Epic, Ubisoft, EA y Paradox quedan envueltas en polémicas por la inteligencia artificial. También llegan novedades de Ananta, Xbox y PS Portal.",
+    "en": "Blizzard pushes its big event to November 2028 while Epic, Ubisoft, EA and Paradox get caught up in AI controversies. Ananta, Xbox and PS Portal also bring news."
+  },
+  "stories": [
+    {
+      "id": "blizzcon-2028-anaheim-sin-blizzcon-2027",
+      "category": "juegos",
+      "title": {
+        "es": "BlizzCon no se celebrará en 2027 y volverá en noviembre de 2028 a Anaheim",
+        "en": "BlizzCon skips 2027 and returns to Anaheim in November 2028"
+      },
+      "dek": {
+        "es": "Blizzard sustituirá el evento por un Blizzard Showcase con novedades de sus franquicias.",
+        "en": "Blizzard will replace the event with a Blizzard Showcase featuring franchise news."
+      },
+      "why": {
+        "es": "Los aficionados tendrán que esperar dos años para el próximo gran evento presencial de Blizzard.",
+        "en": "Fans will wait two years for Blizzard's next big in-person event."
+      },
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/blizzard-confirms-blizzcon-will-return-to-california-in-2028/"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/blizzcon-will-skip-2027-but-franchise-showcases-will-return/"
+        },
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/07/blizzard-announces-blizzcon-2028/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Blizzard anunció que no habrá BlizzCon en 2027 y que la siguiente edición será el 18 y 19 de noviembre de 2028 en el Anaheim Convention Center, en California, según VGC.",
+          "En lugar del evento completo, la compañía prepara un Blizzard Showcase con presentaciones de sus juegos. GameSpot cuenta que el anuncio se hizo en un blog de fin de año y que se darán novedades de World of Warcraft, Diablo y Overwatch. VGC recuerda que en la edición de 2026 se revelaron un shooter de StarCraft de mundo abierto y Diablo 5, ninguno previsto antes de final de la década."
+        ],
+        "en": [
+          "Blizzard announced there will be no BlizzCon in 2027 and that the next edition will take place on November 18-19, 2028 at the Anaheim Convention Center in California, according to VGC.",
+          "Instead of the full event, the company is planning a Blizzard Showcase with game presentations. GameSpot says the announcement came in a year-end blog and that news on World of Warcraft, Diablo and Overwatch will be shared. VGC recalls that the 2026 edition revealed an open-world StarCraft shooter and Diablo 5, neither expected before the end of the decade."
+        ]
+      }
+    },
+    {
+      "id": "iron-man-ea-motive-aviso-ia-generativa-steam",
+      "category": "industria",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494670/7695c55fa94c922dbecd205f57f5c54615c71c69/ss_7695c55fa94c922dbecd205f57f5c54615c71c69.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494670/2bd96560c8a763dface06028212bb476cb4aed53/header.jpg",
+        "credit": "Electronic Arts / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2494670/"
+      },
+      "title": {
+        "es": "Iron Man de EA admite en Steam que «pudo» usar IA generativa, retira el aviso y vuelve a ponerlo",
+        "en": "EA's Iron Man says on Steam it \"may have\" used generative AI, pulls the notice, then restores it"
+      },
+      "dek": {
+        "es": "El texto es vago: habla de contenido pregrabado o generado en tiempo real sin concretar qué.",
+        "en": "The wording is vague: it mentions pre-rendered or live-generated content without saying which."
+      },
+      "why": {
+        "es": "Sigue la polémica del sector sobre cuánta IA se usa en los juegos y si debe declararse con claridad.",
+        "en": "It feeds the industry debate over how much AI goes into games and whether it should be clearly disclosed."
+      },
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/iron-mans-steam-page-has-nuked-its-gen-ai-disclosure-2001005584"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/ea-deletes-ai-iron-man-info/"
+        }
+      ],
+      "body": {
+        "es": [
+          "La ficha de Steam de Marvel's Iron Man, de Motive Studio y publicado por EA, incluía una nota según la cual la IA generativa «puede haberse utilizado» para crear contenido pregrabado o generado en directo. Kotaku explica que, tras difundirse capturas en redes, la ficha se actualizó y el aviso desapareció.",
+          "PC Gamer informa de que el aviso ha vuelto a aparecer con el mismo texto. Las fuentes consultadas no recogen una respuesta de EA que aclare qué se generó con IA."
+        ],
+        "en": [
+          "The Steam page for Marvel's Iron Man, developed by Motive Studio and published by EA, carried a note saying generative AI \"may have been used\" to create pre-rendered or live-generated content. Kotaku reports that after screenshots spread on social media, the page was updated and the notice vanished.",
+          "PC Gamer reports the disclosure has since returned with the same wording. The sources consulted include no EA statement clarifying what was generated with AI."
+        ]
+      }
+    },
+    {
+      "id": "tim-sweeney-ia-fortnite-skins-polemica",
+      "category": "industria",
+      "title": {
+        "es": "Tim Sweeney descarta cambiar la apuesta de Epic por la IA pese a las críticas de los jugadores de Fortnite",
+        "en": "Tim Sweeney rules out changing Epic's AI stance despite Fortnite player criticism"
+      },
+      "dek": {
+        "es": "«Todo lo que podamos hacer mejor y más rápido con IA, lo haremos», escribió en X.",
+        "en": "\"Anything we can make better and faster with AI, we'll do it,\" he wrote on X."
+      },
+      "why": {
+        "es": "La polémica estalla justo tras el lanzamiento de Fortnite Infinite, el 5 de diciembre.",
+        "en": "The row erupts just after Fortnite Infinite's December 5 launch."
+      },
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026341022/el-jefe-de-epic-games-defiende-el-uso-de-ia-en-fortnite-pese-a-las-criticas-de-los-jugadores-vamos-con-todo/"
+        }
+      ],
+      "body": {
+        "es": [
+          "El consejero delegado de Epic, Tim Sweeney, negó en X que la compañía vaya a replantearse su postura sobre la IA, después de que Chris Yu, director sénior de Fortnite, dijera en Twitch que el asunto se debatía internamente. Sweeney escribió: «Todo lo que podamos hacer mejor y más rápido con IA, lo haremos».",
+          "Parte de los jugadores sospecha que se usó IA generativa en las skins Asher y Aria del pase de batalla, más realistas que el estilo habitual, y señala incoherencias en carteles, iconos y criaturas del mapa. Epic no ha confirmado si la IA creó esos elementos. En octubre, la empresa anunció una reorganización interna para ampliar el uso de IA."
+        ],
+        "en": [
+          "Epic CEO Tim Sweeney denied on X that the company is reconsidering its AI stance, after Fortnite senior director Chris Yu said on Twitch the matter was being debated internally. Sweeney wrote: \"Anything we can make better and faster with AI, we'll do it.\"",
+          "Some players suspect generative AI was used for the Battle Pass skins Asher and Aria, which look more realistic than the usual style, and point to inconsistencies in signs, icons and creatures on the map. Epic hasn't confirmed whether AI created those elements. In October the company announced an internal reorganisation to expand AI use."
+        ]
+      }
+    },
+    {
+      "id": "rayman-legends-retold-mensaje-oculto-anti-ia",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/264e5b92dfa00b6fdc2cbe3b78be7297867d75c9/ss_264e5b92dfa00b6fdc2cbe3b78be7297867d75c9.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg",
+        "credit": "Ubisoft / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4084710/"
+      },
+      "title": {
+        "es": "Rayman Legends Retold esconde un mensaje contra la IA que se activa con un código",
+        "en": "Rayman Legends Retold hides an anti-AI message unlocked by a cheat code"
+      },
+      "dek": {
+        "es": "El audio, hallado por un usuario, defiende que «sin desarrolladores no hay juegos».",
+        "en": "The audio, found by a user, says that \"without devs there are no games\"."
+      },
+      "why": {
+        "es": "Refleja el malestar de parte de la industria con la apuesta de Ubisoft por la IA.",
+        "en": "It reflects unease in parts of the industry over Ubisoft's AI push."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/someone-hid-an-anti-ai-speech-in-ubisofts-new-rayman-game-devs-are-people-and-without-devs-there-are-no-games-2001005663"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-cheat-code-unlocks-hidden-anti-ai-message"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Un usuario conocido como Got4n descubrió un archivo de audio oculto en Rayman Legends Retold, según Kotaku. Para oírlo hay que activar la narración de pantalla, empezar un nivel, pausar e introducir una larga secuencia de botones, y Nintendo Life lo comprobó en PS5.",
+          "El mensaje afirma que los desarrolladores son personas y que sin ellos no hay juegos, y que ninguna IA igualará el «amor, alma y pasión» de un juego hecho por humanos. Según Nintendo Life, parece dirigido a la inversión de Ubisoft en IA; no se ha recogido ninguna respuesta de la compañía y el mensaje podría eliminarse en una actualización."
+        ],
+        "en": [
+          "A user known as Got4n uncovered a hidden audio file in Rayman Legends Retold, per Kotaku. To hear it you enable screen narration, start a level, pause and enter a long button sequence; Nintendo Life verified it on PS5.",
+          "The message says developers are people and that without them there are no games, and that no AI will match the \"love, soul and passion\" of a human-made game. Nintendo Life says it appears aimed at Ubisoft's AI investment; no company response has been reported and the message could be removed in a future update."
+        ]
+      }
+    },
+    {
+      "id": "crusader-kings-3-silk-silver-oltner-ia-parche-1-21-2",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4232910/053310e0bea6b0a5b4f13d8876772e460a410fbb/ss_053310e0bea6b0a5b4f13d8876772e460a410fbb.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4232910/cc86db7eb82ed26c62277261fc21f2892d5a5659/header.jpg",
+        "credit": "Paradox Interactive / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4232910/"
+      },
+      "title": {
+        "es": "El director de Crusader Kings 3 admite que usó IA en Silk & Silver y promete reescribir los textos",
+        "en": "Crusader Kings 3's director admits using AI in Silk & Silver and promises to rewrite the texts"
+      },
+      "dek": {
+        "es": "Alexander Oltner asume la responsabilidad; los eventos se rehacerán en la actualización 1.21.2, antes de Navidad.",
+        "en": "Alexander Oltner takes responsibility; events will be redone in update 1.21.2, before Christmas."
+      },
+      "why": {
+        "es": "Confirma las sospechas de los jugadores y llega con la expansión mal valorada en Steam.",
+        "en": "It confirms players' suspicions and comes with the expansion poorly rated on Steam."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026341018/el-director-de-crusader-kings-3-admite-haber-usado-ia-para-escribir-su-ultimo-dlc-y-promete-rehacer-los-textos/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/crusader-kings-iii/noticias/algo-olia-mal-nuevo-dlc-crusader-kings-3-su-propio-director-ha-confirmado-peores-sospechas"
+        }
+      ],
+      "body": {
+        "es": [
+          "Alexander Oltner, director de Crusader Kings III en Paradox Interactive, confirmó que utilizó IA generativa para ayudar a escribir parte de los textos de eventos de Silk & Silver, la expansión de comercio de noviembre. Según Vandal, la usó sobre todo para ideas y formulaciones, y aceptó más sugerencias de las debidas.",
+          "Oltner señala que el fallo mayor fue que nadie revisó sus textos, ya que como director puede aprobarlos él mismo. El resto del equipo reescribirá los eventos afectados en la 1.21.2 y Paradox cambiará su proceso de revisión, aunque seguirá explorando la IA en otras tareas. Los jugadores también critican que Steam no avisara del uso de IA."
+        ],
+        "en": [
+          "Alexander Oltner, Crusader Kings III director at Paradox Interactive, confirmed he used generative AI to help write some of the event texts in Silk & Silver, November's trade expansion. Per Vandal, he mostly used it for ideas and phrasing and accepted more suggestions than he should have.",
+          "Oltner says the bigger failure was that nobody reviewed his texts, since as director he can approve them himself. The rest of the team will rewrite the affected events in 1.21.2 and Paradox will change its review process, though it will keep exploring AI for other tasks. Players also object that Steam carried no AI disclosure."
+        ]
+      }
+    },
+    {
+      "id": "xbox-cuenta-apple-google-inicio-sesion",
+      "category": "xbox",
+      "title": {
+        "es": "Xbox permite crear cuenta e iniciar sesión con Apple o Google",
+        "en": "Xbox lets you create an account and sign in with Apple or Google"
+      },
+      "dek": {
+        "es": "El despliegue es gradual y empieza esta semana para adultos; Xbox dice que el registro es el doble de rápido.",
+        "en": "The rollout is gradual and starts this week for adults; Xbox says sign-up is twice as fast."
+      },
+      "why": {
+        "es": "Reduce la fricción de entrar en el ecosistema desde consola, PC, web y móvil.",
+        "en": "It lowers the friction of entering the ecosystem across console, PC, web and mobile."
+      },
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/07/xbox-sign-in-faster-simpler-apple-google/"
+        },
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/xbox-announces-two-new-ways-to-create-and-sign-into-accounts"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/microsoft-ahora-permite-usar-cuentas-de-apple-o-google-para-crear-una-cuenta-xbox"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Xbox Wire, las nuevas cuentas pueden crearse con «Continuar con Apple» o «Continuar con Google»: el usuario inicia sesión en esa cuenta, revisa qué datos se comparten y termina el proceso. Los usuarios que regresan entran del mismo modo y los métodos anteriores siguen disponibles.",
+          "El despliegue empieza esta semana y es gradual, por lo que algunos usuarios no lo verán de inmediato. De momento solo para adultos elegibles; Xbox prevé ampliarlo a todas las cuentas nuevas a principios del año próximo. Funciona en consola, PC, web y móvil, incluido Minecraft, y la compañía promete más mejoras en 2027."
+        ],
+        "en": [
+          "Per Xbox Wire, new accounts can be created with \"Continue with Apple\" or \"Continue with Google\": users sign in to that account, review what is shared and finish setup. Returning users sign in the same way and the older methods remain available.",
+          "The rollout starts this week and is gradual, so some users won't see it right away. For now it is for eligible adults only; Xbox plans to extend it to all new accounts early next year. It works on console, PC, web and mobile, including Minecraft, and the company promises more improvements in 2027."
+        ]
+      }
+    },
+    {
+      "id": "ananta-ps5-15-enero-2027-gameplay",
+      "category": "playstation",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/372a7277b44fbcd1697d048b9630f57e6fa1a22b/ss_372a7277b44fbcd1697d048b9630f57e6fa1a22b.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/72a93e44443ca5a6178cad227d4889de6d84c160/header.jpg",
+        "credit": "NetEase Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4814120/"
+      },
+      "title": {
+        "es": "Ananta llegará a PS5 el 15 de enero de 2027 con ocho minutos de jugabilidad",
+        "en": "Ananta launches on PS5 on January 15, 2027 with eight minutes of gameplay"
+      },
+      "dek": {
+        "es": "El RPG urbano de mundo abierto presenta a Zhaozhao, su sistema de artes marciales y las reservas ya están abiertas.",
+        "en": "The urban open-world RPG introduces Zhaozhao and its martial arts system, and pre-orders are open."
+      },
+      "why": {
+        "es": "Es la primera gran apuesta de mundo abierto del año nuevo en PS5, poco después de GTA 6.",
+        "en": "It is the first big open-world bet of the new year on PS5, shortly after GTA 6."
+      },
+      "sources": [
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/after-gta-6-ananta-reveals-enormous-open-world-in-8-minutes-of-ps5-gameplay"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/ananta-game-overview-trailer-ps5-pre-orders-now-available"
+        }
+      ],
+      "body": {
+        "es": [
+          "PlayStation Blog confirma que Ananta, un RPG de mundo abierto urbano para un jugador, sale en PS5 el 15 de enero de 2027. Las reservas están abiertas desde el 8 de diciembre en PlayStation Store; la publicación no menciona precio ni otras plataformas.",
+          "El nuevo tráiler presenta a Zhaozhao, la protagonista, que lidera la Dirección Anticaos en Nova City. Muestra un sistema de combate de artes marciales con estilos intercambiables, misiones con varios personajes jugables y dos ciudades, Nova City y Chongxiao, esta última inspirada en Shanghái y Hangzhou. El desarrollo corre a cargo de Naked Rain Studio."
+        ],
+        "en": [
+          "PlayStation Blog confirms that Ananta, a single-player urban open-world RPG, launches on PS5 on January 15, 2027. Pre-orders have been open since December 8 on PlayStation Store; the post mentions neither price nor other platforms.",
+          "The new trailer introduces Zhaozhao, the female lead, who is a captain of the Anti-Chaos Directorate in Nova City. It shows a martial arts combat system with switchable styles, multi-character missions and two cities, Nova City and Chongxiao, the latter inspired by Shanghai and Hangzhou. It is developed by Naked Rain Studio."
+        ]
+      }
+    },
+    {
+      "id": "onimusha-way-of-the-sword-dos-millones-ventas",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg",
+        "credit": "CAPCOM Co., Ltd. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2638890/"
+      },
+      "title": {
+        "es": "Onimusha: Way of the Sword supera los dos millones de copias vendidas",
+        "en": "Onimusha: Way of the Sword passes two million copies sold"
+      },
+      "dek": {
+        "es": "Capcom lo logra unos tres meses después de su lanzamiento, el 4 de septiembre.",
+        "en": "Capcom hit the mark about three months after the September 4 launch."
+      },
+      "why": {
+        "es": "Suma otro éxito a un 2026 muy fuerte para Capcom, que ya trajo Resident Evil Requiem y Pragmata.",
+        "en": "It adds to a very strong 2026 for Capcom, which also brought Resident Evil Requiem and Pragmata."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/the-outstanding-onimusha-way-of-the-sword-surpasses-2-million-sales-milestone"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/onimusha-way-of-the-sword-sales-top-two-million"
+        }
+      ],
+      "body": {
+        "es": [
+          "Capcom anunció que Onimusha: Way of the Sword ha vendido dos millones de unidades en todo el mundo. El juego salió el 4 de septiembre en Switch 2, PS5, Xbox Series y PC, y superó el millón de copias en su primer día, según Nintendo Life y Push Square.",
+          "Nintendo Life añade que la saga Onimusha acumula más de 10 millones de copias a lo largo de su historia."
+        ],
+        "en": [
+          "Capcom announced that Onimusha: Way of the Sword has sold two million units worldwide. The game launched on September 4 on Switch 2, PS5, Xbox Series and PC, and passed one million copies on day one, per Nintendo Life and Push Square.",
+          "Nintendo Life adds that the Onimusha series has sold more than 10 million copies over its lifetime."
+        ]
+      }
+    },
+    {
+      "id": "playstation-portal-actualizacion-streaming-cuentas-infantiles",
+      "category": "playstation",
+      "title": {
+        "es": "PlayStation Portal recibe streaming en la nube para cuentas infantiles y un menú rápido rediseñado",
+        "en": "PlayStation Portal gets cloud streaming for child accounts and a redesigned quick menu"
+      },
+      "dek": {
+        "es": "Los padres controlan el tiempo de juego desde la app PlayStation Family.",
+        "en": "Parents manage playtime from the PlayStation Family app."
+      },
+      "why": {
+        "es": "Hace más fácil que los menores usen la Portal bajo control parental.",
+        "en": "It makes it easier for kids to use the Portal under parental controls."
+      },
+      "sources": [
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/playstation-portal-system-update-now-available-adds-cloud-streaming-for-child-accounts-redesigned-quick-menu-and-more"
+        }
+      ],
+      "body": {
+        "es": [
+          "La actualización, que se despliega a nivel global, permite que las cuentas infantiles con PS Plus Premium transmitan juegos compatibles de PS5 desde la nube. Los padres fijan cuándo y cuánto puede jugar cada día el menor, que ve el tiempo restante en el menú rápido y puede pedir más con «Pedir tiempo de juego»; los juegos que superan la edad permitida se ocultan.",
+          "También rediseña el menú rápido que se abre con el botón PS, amplía el texto grande y el lector de pantalla a más pantallas y reúne la accesibilidad en una sección de Ajustes. El botón del panel táctil ahora se activa manteniéndolo pulsado, aunque puede volver al doble toque."
+        ],
+        "en": [
+          "The update, rolling out globally, lets child accounts with PS Plus Premium stream supported PS5 games from the cloud. Parents set when and for how long the child can play each day; kids see remaining time in the quick menu and can request more with \"Ask for Playtime\", and games above the permitted age rating are hidden.",
+          "It also redesigns the quick menu opened with the PS button, extends Large Text and Screen Reader to more screens and groups accessibility in one Settings section. The touch pad button is now activated by press-and-hold, though double-tap can be restored."
+        ]
+      }
+    },
+    {
+      "id": "overwatch-temporada-6-fallout-teaser",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/capsule_616x353.jpg",
+        "credit": "Blizzard Entertainment, Inc. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2357570/"
+      },
+      "title": {
+        "es": "Overwatch prepara una colaboración con Fallout tras la Temporada 6",
+        "en": "Overwatch teases a Fallout collaboration around Season 6"
+      },
+      "dek": {
+        "es": "El tráiler de «Chasing Shadows» cierra con guiños a Vault Boy y a la Hermandad del Acero.",
+        "en": "The \"Chasing Shadows\" trailer ends with nods to Vault Boy and the Brotherhood of Steel."
+      },
+      "why": {
+        "es": "Blizzard ya confirma la colaboración, pero no detalla contenido ni fechas.",
+        "en": "Blizzard now confirms the collaboration but gives no content or dates."
+      },
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/fallout-overwatch-season-6/"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/overwatch-tendra-una-colaboracion-con-fallout"
+        }
+      ],
+      "body": {
+        "es": [
+          "La Temporada 6, «Chasing Shadows», arranca el 8 de diciembre. Según Insider Gaming, su tráiler termina con una pantalla en blanco y negro que reza «Por favor, esperen algo… especial», con Vault Boy y la palabra «special» estilizada como el sistema S.P.E.C.I.A.L., y el reflejo de un miembro de la Hermandad del Acero.",
+          "Eurogamer.es recoge que Blizzard ha confirmado que Overwatch tendrá próximamente una colaboración con Fallout. Insider Gaming apunta que el blog de la temporada no la menciona y que no está claro si llegará desde el primer día."
+        ],
+        "en": [
+          "Season 6, \"Chasing Shadows\", starts on December 8. According to Insider Gaming, its trailer ends with a black-and-white screen reading \"Please stand by for something… special\", with Vault Boy, the word \"special\" styled after the S.P.E.C.I.A.L. system, and a Brotherhood of Steel member reflected in a helmet.",
+          "Eurogamer.es reports that Blizzard has confirmed Overwatch will soon have a Fallout collaboration. Insider Gaming notes the season blog doesn't mention it and that it is unclear whether it arrives on day one."
+        ]
+      }
+    },
+    {
+      "id": "fable-duracion-historia-principal-15-20-horas",
+      "category": "xbox",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/capsule_616x353.jpg",
+        "credit": "Xbox Game Studios / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2769570/"
+      },
+      "title": {
+        "es": "Fable: la historia principal durará entre 15 y 20 horas, según la cuenta oficial",
+        "en": "Fable's main story will take 15-20 hours, per the official account"
+      },
+      "dek": {
+        "es": "A eso se suman otras 15-20 horas de contenido secundario; el juego sale en febrero de 2027.",
+        "en": "Another 15-20 hours of side content comes on top; the game launches in February 2027."
+      },
+      "why": {
+        "es": "Sería la historia más larga de la saga, aunque corta para un RPG actual, según Kotaku.",
+        "en": "It would be the longest story in the series, though short for a modern RPG, per Kotaku."
+      },
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/fable-developer-elaborates-on-how-long-itll-take-to-complete-the-game"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/fable-will-have-the-longest-main-story-in-the-series-but-a-short-one-by-modern-rpg-standards-2001005632"
+        }
+      ],
+      "body": {
+        "es": [
+          "La cuenta oficial de Fable respondió el 7 de diciembre a un usuario en X que la historia principal ronda las 15-20 horas, más otras 15-20 de contenido secundario. Pure Xbox recuerda que el total puede acercarse a 50 horas o más si se exploran actividades como comprar casas o hablar con más de 1.000 PNJ.",
+          "Playground Games dio estimaciones similares a Polygon en agosto. Según Kotaku, sería la historia principal más larga de la serie, aunque breve según los estándares actuales del género. El juego llega en febrero de 2027."
+        ],
+        "en": [
+          "The official Fable account told a user on X on December 7 that the main story runs around 15-20 hours, plus another 15-20 of side content. Pure Xbox notes the total can approach 50 hours or more if you explore activities like buying homes or talking to over 1,000 NPCs.",
+          "Playground Games gave similar estimates to Polygon in August. Per Kotaku, it would be the longest main story in the series, though short by current genre standards. The game launches in February 2027."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Valve ha desactivado la búsqueda de compañero del cooperativo de Portal 2 sin dar explicaciones; la comunidad apunta a un posible exploit, sin confirmar.",
+        "en": "Valve has disabled Portal 2's co-op \"Find a Partner\" feature without explanation; the community points to a possible exploit, unconfirmed."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/valve-has-shut-down-portal-2-co-op-matchmaking-2001005522"
+      }
+    },
+    {
+      "text": {
+        "es": "Ocarina of Time recupera el primer puesto de Metacritic con un 99, por delante de GTA 6, que también tiene 99; Metacritic desempata con decimales que no muestra.",
+        "en": "Ocarina of Time regains Metacritic's top spot with a 99, ahead of GTA 6, also at 99; Metacritic breaks the tie with decimals it doesn't display."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026341023/zelda-ocarina-of-time-vuelve-a-superar-a-gta-6-y-recupera-su-trono-como-el-mejor-juego-de-metacritic/"
+      }
+    },
+    {
+      "text": {
+        "es": "Sega celebrará un Special Show de Stranger Than Heaven el 17 de diciembre con un «anuncio importante»; se especula con una demo para PS5.",
+        "en": "Sega will hold a Stranger Than Heaven Special Show on December 17 with a \"major announcement\"; a PS5 demo is speculated."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heaven-ps5-demo-seemingly-incoming-major-announcement-planned-for-17th-december"
+      }
+    },
+    {
+      "text": {
+        "es": "Starfinder: Afterlight entrará en acceso anticipado en Steam el 21 de enero de 2027.",
+        "en": "Starfinder: Afterlight enters Steam Early Access on January 21, 2027."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/starfinder-afterlight-launches-in-early-access-on-january-21-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "Valor Mortis recibirá el modo Nueva Partida + el 10 de diciembre.",
+        "en": "Valor Mortis gets a New Game+ mode on December 10."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/valor-mortis-new-game-update-launches-december-10"
+      }
+    },
+    {
+      "text": {
+        "es": "Inazuma Eleven: Victory Road tendrá una demo completa el 14 de diciembre, más de un año después de su lanzamiento.",
+        "en": "Inazuma Eleven: Victory Road gets a content-packed demo on December 14, over a year after release."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/inazuma-eleven-victory-road-content-packed-demo-launches-december-14"
+      }
+    },
+    {
+      "text": {
+        "es": "Nitro Kid saldrá en PS5, Xbox Series y Switch el 19 de enero de 2027.",
+        "en": "Nitro Kid launches on PS5, Xbox Series and Switch on January 19, 2027."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/nitro-kid-coming-to-ps5-xbox-series-and-switch-on-january-19-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "El DLC gratuito «Coliseum» de Duskfade ya está disponible en PC y llegará pronto a consolas.",
+        "en": "Duskfade's free \"Coliseum\" DLC is out on PC, with consoles coming soon."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/duskfade-free-dlc-coliseum-now-available-for-pc-coming-soon-for-consoles"
+      }
+    },
+    {
+      "text": {
+        "es": "Según Vandal, el remake de Resident Evil Code: Veronica estará en The Game Awards, que se celebran el jueves 10 de diciembre.",
+        "en": "Per Vandal, the Resident Evil Code: Veronica remake will appear at The Game Awards, held Thursday, December 10."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026341002/el-remake-de-resident-evil-code-veronica-estara-en-the-game-awards-2026-tras-seis-meses-de-silencio/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Overwatch: Temporada 6 «Chasing Shadows»",
+      "platforms": "PC, PS5, Xbox Series, Switch 2",
+      "note": {
+        "es": "8 de diciembre",
+        "en": "December 8"
+      },
+      "url": "https://insider-gaming.com/fallout-overwatch-season-6/"
+    },
+    {
+      "title": "Valor Mortis: Nueva Partida +",
+      "platforms": "PC, consolas",
+      "note": {
+        "es": "10 de diciembre (actualización)",
+        "en": "December 10 (update)"
+      },
+      "url": "https://www.gematsu.com/2026/12/valor-mortis-new-game-update-launches-december-10"
+    },
+    {
+      "title": "Silver Palace",
+      "platforms": "PS5",
+      "note": {
+        "es": "14 de diciembre (gratis)",
+        "en": "December 14 (free)"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/this-is-your-next-free-ps5-rpg-obsession"
+    },
+    {
+      "title": "Inazuma Eleven: Victory Road (demo)",
+      "platforms": "Varias",
+      "note": {
+        "es": "14 de diciembre",
+        "en": "December 14"
+      },
+      "url": "https://www.gematsu.com/2026/12/inazuma-eleven-victory-road-content-packed-demo-launches-december-14"
+    },
+    {
+      "title": "Fire Emblem: Fortune's Weave – Godly Aid",
+      "platforms": "Switch 2",
+      "note": {
+        "es": "16 de diciembre",
+        "en": "December 16"
+      },
+      "url": "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16"
+    },
+    {
+      "title": "Ananta",
+      "platforms": "PS5",
+      "note": {
+        "es": "15 de enero de 2027",
+        "en": "January 15, 2027"
+      },
+      "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "El mensaje oculto contra la IA en Rayman Legends Retold se difunde entre los jugadores.",
+        "en": "The hidden anti-AI message in Rayman Legends Retold is spreading among players."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/someone-hid-an-anti-ai-speech-in-ubisofts-new-rayman-game-devs-are-people-and-without-devs-there-are-no-games-2001005663"
+      }
+    },
+    {
+      "text": {
+        "es": "Los jugadores de Fortnite sospechan de IA en las skins del pase de batalla y critican a Epic.",
+        "en": "Fortnite players suspect AI in the Battle Pass skins and criticise Epic."
+      },
+      "source": {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/"
+      }
+    },
+    {
+      "text": {
+        "es": "Reseñas mayoritariamente negativas para Silk & Silver en Steam, ahora con la admisión del uso de IA.",
+        "en": "Mostly negative Steam reviews for Silk & Silver, now with the admission of AI use."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026341018/el-director-de-crusader-kings-3-admite-haber-usado-ia-para-escribir-su-ultimo-dlc-y-promete-rehacer-los-textos/"
+      }
+    },
+    {
+      "text": {
+        "es": "Rumor: crece la expectativa de que Persona 6 reaparezca en The Game Awards tras anunciarse un show musical por los 30 años de la saga.",
+        "en": "Rumour: expectation grows that Persona 6 will resurface at The Game Awards after a music show for the series' 30th anniversary was announced."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/persona-6-reveal-rumour-gains-momentum-as-special-music-show-is-confirmed-for-the-game-awards"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",
+      "url": "https://store.steampowered.com/app/5026150/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "Queen's Domain",
+      "url": "https://store.steampowered.com/app/1799840/"
+    },
+    {
+      "name": "Red Dead Redemption",
+      "url": "https://store.steampowered.com/app/2668510/"
+    },
+    {
+      "name": "Warhammer 40,000: Darktide - Sisters Novitiate Class",
+      "url": "https://store.steampowered.com/app/5026140/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "url": "https://store.steampowered.com/app/2272360/"
+    }
+  ]
+}
