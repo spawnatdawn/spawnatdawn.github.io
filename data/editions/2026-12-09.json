@@ -1,0 +1,820 @@
+{
+  "date": "2026-12-09",
+  "headline": {
+    "es": "Sony pone fecha al final de los discos de PS5 y GTA 6 llega a los BAFTA con 12 nominaciones",
+    "en": "Sony sets the end of PS5 discs while GTA 6 leads the BAFTA longlist with 12 nominations"
+  },
+  "intro": {
+    "es": "Los editores tendrán hasta el 1 de diciembre de 2027 para encargar discos de PS5, según un aviso a socios citado por Game File. Mientras, GTA 6 encabeza la lista larga de los BAFTA y ya se puede jugar en televisores Samsung.",
+    "en": "Publishers will have until December 1, 2027 to order PS5 discs, according to a partner notice cited by Game File. Meanwhile GTA 6 tops the BAFTA longlist and can now be played on Samsung TVs."
+  },
+  "stories": [
+    {
+      "id": "sony-discos-ps5-fecha-limite-1-diciembre-2027",
+      "category": "playstation",
+      "title": {
+        "es": "Sony da hasta el 1 de diciembre de 2027 para encargar discos de juegos de PS5",
+        "en": "Sony gives publishers until December 1, 2027 to order PS5 game discs"
+      },
+      "dek": {
+        "es": "Según Game File, la producción de discos para juegos nuevos terminaría en enero de 2028.",
+        "en": "Game File reports that disc production for new games would end in January 2028."
+      },
+      "why": {
+        "es": "Marca el calendario del fin del formato físico en PlayStation y condiciona a juegos que puedan retrasarse a 2028.",
+        "en": "It sets a timeline for the end of physical on PlayStation and affects games that may slip into 2028."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/sony-marches-forward-with-killing-playstation-discs-giving-companies-less-than-a-year-to-put-new-orders-in-2001006234"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/rumour-sony-sets-final-deadline-for-physical-ps5-game-production"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/playstation-gives-publishers-until-december-1-2027-to-submit-orders-for-physical-game-discs"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/sonys-all-digital-playstation-future-appears-irreversible-now-report/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Kotaku, que cita un reportaje de Game File, el 1 de diciembre de 2027 será el último día para que los editores encarguen discos de juegos nuevos, incluso de los que salgan después. Sony recomendaría entregar código y material gráfico antes del 22 de noviembre de 2027, y el fin de los discos se sitúa en enero de 2028.",
+          "La noticia circuló primero a través de la cuenta Does It Play, y Push Square la trata como rumor porque no consta una declaración pública de Sony; Game File apoya la cifra con un aviso enviado a socios. Los juegos ya lanzados podrán seguir reponiendo discos, y Kotaku añade que Sony estudia una opción física tipo «código en caja», como la usada con GTA 6."
+        ],
+        "en": [
+          "According to Kotaku, citing a Game File report, December 1, 2027 will be the last day for publishers to order discs for new games, even ones releasing later. Sony reportedly recommends submitting code and artwork by November 22, 2027, with the end of discs set for January 2028.",
+          "The claim first spread via the account Does It Play, and Push Square treats it as a rumour since there is no public Sony statement; Game File backs the date with a notice sent to partners. Already released games can still get disc reorders, and Kotaku adds that Sony is exploring a code-in-a-box physical option like the one used for GTA 6."
+        ]
+      }
+    },
+    {
+      "id": "gta-6-lidera-bafta-2027-12-nominaciones",
+      "category": "juegos",
+      "title": {
+        "es": "GTA 6 encabeza la lista larga de los BAFTA Games 2027 con 12 nominaciones",
+        "en": "GTA 6 leads the 2027 BAFTA Games longlist with 12 nominations"
+      },
+      "dek": {
+        "es": "Ningún juego de Nintendo está en Mejor Juego; Ocarina of Time queda fuera por ser un remake.",
+        "en": "No Nintendo game is in Best Game; Ocarina of Time is out as a remake."
+      },
+      "why": {
+        "es": "Los premios se entregan el 14 de abril de 2027 y la lista larga aún se reducirá a una selección final.",
+        "en": "Winners are announced on April 14, 2027, and the longlist will still be cut down to a shortlist."
+      },
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/grand-theft-auto-vi-lidera-las-nominaciones-a-los-premios-bafta-2027"
+        },
+        {
+          "name": "VGC (IA)",
+          "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/"
+        }
+      ],
+      "body": {
+        "es": [
+          "La lista larga de los BAFTA Games Awards 2027 abarca 17 categorías y 252 juegos considerados, lanzados entre el 15 de noviembre de 2025 y el 19 de noviembre de 2026. GTA 6 lidera con 12 nominaciones, según VGC. PlayStation suma seis, con Saros y Marvel's Wolverine entre ellas, y los editores de Microsoft acumulan 12, sobre todo por Forza Horizon 6 y Call of Duty: Modern Warfare 4.",
+          "Nintendo Life señala que ningún título de Nintendo está en Mejor Juego. The Legend of Zelda: Ocarina of Time figura en categorías como Familia, Música y Logro técnico, pero BAFTA excluye los remakes de los grandes premios. Pokémon Pokopia aparece en Familia, Juegos más allá del entretenimiento y Multijugador. La votación de Mejor Juego empieza en febrero de 2027."
+        ],
+        "en": [
+          "The longlist for the 2027 BAFTA Games Awards spans 17 categories and 252 games considered, released between November 15, 2025 and November 19, 2026. GTA 6 leads with 12 nominations, according to VGC. PlayStation has six, including Saros and Marvel's Wolverine, and Microsoft's publishers have 12, mostly for Forza Horizon 6 and Call of Duty: Modern Warfare 4.",
+          "Nintendo Life notes that no Nintendo title is in Best Game. The Legend of Zelda: Ocarina of Time appears in categories such as Family, Music and Technical Achievement, but BAFTA excludes remakes from its biggest awards. Pokémon Pokopia is in Family, Games Beyond Entertainment and Multiplayer. Best Game voting starts in February 2027."
+        ]
+      }
+    },
+    {
+      "id": "gta-6-samsung-smart-tv-xbox-cloud-sin-consola",
+      "category": "xbox",
+      "title": {
+        "es": "GTA 6 ya se puede jugar sin consola en televisores Samsung mediante Xbox Cloud Gaming",
+        "en": "GTA 6 can now be played without a console on Samsung TVs via Xbox Cloud Gaming"
+      },
+      "dek": {
+        "es": "Hace falta un Smart TV Samsung de 2021 en adelante, un mando Bluetooth y una cuenta Xbox.",
+        "en": "It requires a 2021-or-later Samsung Smart TV, a Bluetooth controller and an Xbox account."
+      },
+      "why": {
+        "es": "Amplía el acceso al juego más vendido en su lanzamiento en Xbox a quien no tiene consola ni PC.",
+        "en": "It widens access to the best-selling launch in Xbox history for players without a console or PC."
+      },
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/theres-now-a-way-to-play-gta-6-without-a-game-console-2001006292"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/xbox-acaba-eliminar-otra-barrera-para-jugar-a-gta-6-no-necesitas-consola"
+        }
+      ],
+      "body": {
+        "es": [
+          "Xbox Wire anuncia que GTA VI se puede jugar desde hoy en determinados Smart TV Samsung de 2021 en adelante a través de la app de Xbox, sin consola ni descargas. Se recomiendan 20 Mbps o más, preferiblemente por cable o Wi-Fi de 5 GHz, además de un mando Bluetooth compatible.",
+          "Hay tres vías de acceso: con Game Pass, que incluye tiempo de nube mensual; comprando tiempo de nube; o con una modalidad gratuita con anuncios. Quien ya tenga la versión de Xbox no necesita comprarlo de nuevo. Grand Theft Auto V y Red Dead Redemption 2 también llegan al catálogo en la nube. La disponibilidad puede variar según el mercado."
+        ],
+        "en": [
+          "Xbox Wire announces that GTA VI is playable from today on select Samsung Smart TVs from 2021 onward through the Xbox app, with no console or downloads. It recommends 20 Mbps or more, ideally wired or 5 GHz Wi-Fi, plus a compatible Bluetooth controller.",
+          "There are three ways in: Game Pass, which includes monthly cloud playtime; buying cloud playtime; or a free ad-supported option. Owners of the Xbox version do not need to buy it again. Grand Theft Auto V and Red Dead Redemption 2 also join the cloud catalogue. Availability may vary by market."
+        ]
+      }
+    },
+    {
+      "id": "south-of-midnight-serie-tv-higher-ground",
+      "category": "adaptaciones",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934570/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934570/capsule_616x353.jpg",
+        "credit": "Compulsion Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1934570/"
+      },
+      "title": {
+        "es": "South of Midnight tendrá serie de televisión con Higher Ground como productora",
+        "en": "South of Midnight is getting a TV series with Higher Ground producing"
+      },
+      "dek": {
+        "es": "Gina Prince-Bythewood y Greg Rucka figuran como productores ejecutivos.",
+        "en": "Gina Prince-Bythewood and Greg Rucka are listed as executive producers."
+      },
+      "why": {
+        "es": "Llega meses después de que Xbox se desvinculara de Compulsion Games; aún no hay plataforma ni fecha.",
+        "en": "It comes months after Xbox cut ties with Compulsion Games; no platform or date has been given."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/everybody-shut-up-and-look-south-of-midnight-is-getting-a-tv-show-2001006210"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/south-of-midnight-tv-show-announced-obamas-producing-via-higher-ground/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Compulsion Games anunció el 8 de diciembre una adaptación televisiva de South of Midnight, su aventura de folclore y gótico sureño. Según Kotaku, los productores ejecutivos son Gina Prince-Bythewood y Greg Rucka, con Higher Ground y Undisputed Cinema como socios de producción; GameSpot recoge que Higher Ground es la productora vinculada a los Obama.",
+          "Kotaku apunta que la serie adaptará la historia de Hazel. Las fuentes consultadas no mencionan cadena, plataforma ni fecha de estreno."
+        ],
+        "en": [
+          "Compulsion Games announced on December 8 a TV adaptation of South of Midnight, its Southern Gothic folklore adventure. According to Kotaku, the executive producers are Gina Prince-Bythewood and Greg Rucka, with Higher Ground and Undisputed Cinema as production partners; GameSpot notes Higher Ground is the company tied to the Obamas.",
+          "Kotaku says the series will adapt Hazel's story. The sources do not mention a network, platform or premiere date."
+        ]
+      }
+    },
+    {
+      "id": "fallout-shelter-the-experiment-reality-amazon",
+      "category": "adaptaciones",
+      "title": {
+        "es": "Amazon presenta el primer tráiler de Fallout Shelter: The Experiment, un reality con 30 concursantes",
+        "en": "Amazon unveils the first trailer for Fallout Shelter: The Experiment, a 30-contestant reality show"
+      },
+      "dek": {
+        "es": "El premio es de un millón de dólares y los participantes se reparten en dos refugios.",
+        "en": "The prize is $1 million and contestants are split into two vaults."
+      },
+      "why": {
+        "es": "Es otra expansión de la marca Fallout hacia la televisión, ahora con formato de concurso.",
+        "en": "It is another expansion of the Fallout brand onto TV, now as a competition format."
+      },
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/first-trailer-for-fallout-reality-show-has-30-people-competing-to-win-1-million/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/amazons-new-fallout-show-is-the-most-un-fallout-the-franchise-has-ever-been"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/fallout-shelter-reality-tv-competition-amazon-fallout-bethesda-2001006266"
+        }
+      ],
+      "body": {
+        "es": [
+          "Prime Video publicó el primer tráiler de Fallout Shelter: The Experiment, un concurso en el que 30 personas afrontan pruebas de ambientación postapocalíptica hasta que queda una, que gana un millón de dólares, según GameSpot. Los participantes se dividen en dos refugios.",
+          "PC Gamer lo describe como un formato al estilo The Traitors ambientado en un Vault. Push Square y Kotaku opinan en sus textos sobre el tono del programa; las fuentes consultadas no confirman aquí la fecha de estreno."
+        ],
+        "en": [
+          "Prime Video released the first trailer for Fallout Shelter: The Experiment, a competition in which 30 people take on post-apocalyptic challenges until one remains and wins $1 million, according to GameSpot. Contestants are divided into two vaults.",
+          "PC Gamer describes it as a Traitors-style format set in a Vault. Push Square and Kotaku offer opinion pieces on the show's tone; the sources consulted do not confirm a premiere date."
+        ]
+      }
+    },
+    {
+      "id": "bonfire-studios-cierre-arkheron-rob-pardo",
+      "category": "industria",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg",
+        "credit": "Bonfire Studios / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3333850/"
+      },
+      "title": {
+        "es": "Bonfire Studios, el estudio de Rob Pardo, cierra tras el acceso anticipado de Arkheron",
+        "en": "Rob Pardo's Bonfire Studios closes after Arkheron's early access"
+      },
+      "dek": {
+        "es": "Las fuentes difieren en el plazo: once días según Eurogamer.es y Game Developer, 35 según GameSpot.",
+        "en": "Sources differ on timing: eleven days per Eurogamer.es and Game Developer, 35 per GameSpot."
+      },
+      "why": {
+        "es": "Otro ejemplo del riesgo de los juegos de servicio nuevos en un mercado saturado.",
+        "en": "Another example of the risk facing new live-service games in a crowded market."
+      },
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/former-blizzard-executives-new-game-arkheron-is-shutting-down-after-just-35-days/"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/bonfire-studios-anuncia-su-cierre-once-dias-despues-de-publicar-su-primer-juego"
+        },
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Bonfire Studios, fundado por el exdirectivo de Blizzard Rob Pardo, ha anunciado su cierre tras el acceso anticipado de su primer juego, Arkheron, un título de acción isométrica y PvP. Arkheron dejará de funcionar con él.",
+          "Eurogamer.es y Game Developer sitúan el anuncio once días después de la salida del juego, mientras que GameSpot habla de 35 días; las fuentes difieren en ese dato. Según el titular de PC Gamer, el estudio admite que es «mucho mejor haciendo juegos que marketing». Las cifras de financiación también varían entre medios, por lo que no se detallan aquí."
+        ],
+        "en": [
+          "Bonfire Studios, founded by former Blizzard executive Rob Pardo, has announced it is closing after the early access launch of its first game, Arkheron, an isometric action PvP title. Arkheron will go offline with it.",
+          "Eurogamer.es and Game Developer place the announcement eleven days after the game's release, while GameSpot says 35 days; the sources differ on that point. PC Gamer's headline quotes the studio admitting it is \"much better at making games than at marketing them\". Funding figures also vary between outlets, so they are not detailed here."
+        ]
+      }
+    },
+    {
+      "id": "ghost-of-tsushima-legends-anime-primer-trailer-2028",
+      "category": "adaptaciones",
+      "title": {
+        "es": "Crunchyroll y Aniplex muestran el primer tráiler del anime de Ghost of Tsushima: Legends",
+        "en": "Crunchyroll and Aniplex show the first trailer for the Ghost of Tsushima: Legends anime"
+      },
+      "dek": {
+        "es": "El estreno está previsto para 2028 y la animación en 3D divide opiniones.",
+        "en": "The premiere is planned for 2028 and the 3D animation is dividing opinion."
+      },
+      "why": {
+        "es": "Es la apuesta de Sony por ampliar la franquicia de Sucker Punch más allá de los videojuegos.",
+        "en": "It is Sony's push to expand Sucker Punch's franchise beyond games."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/ghost-of-tsushima-legends-anime-first-look-trailer"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ghost-of-tsushima-anime-gets-first-sneak-peek-3d-animation-wont-be-for-everyone"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/ghost-of-tsushima-anime-gets-first-trailer-and-it-looks-gruesome/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Aniplex y Crunchyroll han publicado el tráiler «first look» de Ghost of Tsushima: Legends, la serie anime basada en el juego de Sucker Punch Productions, según Gematsu. Está previsto que se estrene en 2028.",
+          "Push Square recuerda que el estreno se había anunciado antes para 2027 y señala que el tráiler parece usar modelos 3D, algo que no gustará a todos. GameSpot lo califica de breve y violento. Las fuentes consultadas no detallan estudio de animación ni plataforma de emisión."
+        ],
+        "en": [
+          "Aniplex and Crunchyroll have released the \"first look\" trailer for Ghost of Tsushima: Legends, the anime series based on Sucker Punch Productions' game, according to Gematsu. It is set to premiere in 2028.",
+          "Push Square notes the premiere had previously been slated for 2027 and says the trailer seems to use 3D models, which may not suit everyone. GameSpot calls it short and brutal. The sources do not name an animation studio or streaming platform."
+        ]
+      }
+    },
+    {
+      "id": "square-enix-collective-relanzamiento-juegos-externos",
+      "category": "industria",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Square_Enix_building_Los_Angeles_%289029481517%29.jpg/1280px-Square_Enix_building_Los_Angeles_%289029481517%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Square_Enix_building_Los_Angeles_%289029481517%29.jpg/960px-Square_Enix_building_Los_Angeles_%289029481517%29.jpg",
+        "credit": "Tarcil Tarcil / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Square_Enix_building_Los_Angeles_(9029481517).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "title": {
+        "es": "Square Enix relanza Collective para financiar y publicar juegos de fuera de Japón",
+        "en": "Square Enix relaunches Collective to fund and publish non-Japanese games"
+      },
+      "dek": {
+        "es": "Hideaki Uehara dirige el sello, que dice no querer imponer procesos AAA a equipos pequeños.",
+        "en": "Hideaki Uehara heads the label, saying it will not impose AAA processes on small teams."
+      },
+      "why": {
+        "es": "Muestra el interés de la compañía por ampliar su catálogo con proyectos externos e independientes.",
+        "en": "It shows the company's interest in broadening its catalogue with external and indie projects."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/square-enix-set-to-shake-up-its-business-by-funding-and-publishing-non-japanese-games"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/square-enix-relanza-su-sello-de-publicacion-square-enix-collective"
+        }
+      ],
+      "body": {
+        "es": [
+          "Square Enix ha reactivado Square Enix Collective, una iniciativa creada en 2014 para invertir en estudios fuera de Japón y publicar títulos pequeños. Según Push Square, el sello vuelve para financiar y publicar contenido creado fuera del país, sin restar apoyo a sus desarrolladores japoneses.",
+          "Su responsable, Hideaki Uehara, afirma que no quieren «imponer un proceso AAA» a equipos pequeños y que ofrecerán acceso a infraestructura de publicación manteniendo su independencia. Eurogamer.es lo describe como un sello centrado en títulos independientes. No se han divulgado cifras de inversión."
+        ],
+        "en": [
+          "Square Enix has reactivated Square Enix Collective, an initiative created in 2014 to invest in studios outside Japan and publish smaller titles. According to Push Square, the label returns to fund and publish content made outside the country, without reducing support for its Japanese developers.",
+          "Its head, Hideaki Uehara, says the company is \"not trying to impose a large AAA process\" on small teams and will offer publishing infrastructure while letting them stay independent. Eurogamer.es describes it as a label focused on indie titles. No investment figures have been disclosed."
+        ]
+      }
+    },
+    {
+      "id": "camouflaj-independiente-lumines-arise-quest-3",
+      "category": "industria",
+      "title": {
+        "es": "Camouflaj vuelve como estudio independiente tras su paso por Meta",
+        "en": "Camouflaj returns as an independent studio after its time at Meta"
+      },
+      "dek": {
+        "es": "Su primer proyecto es Lumines Arise para Quest 3, previsto para el 14 de diciembre.",
+        "en": "Its first project is Lumines Arise for Quest 3, due December 14."
+      },
+      "why": {
+        "es": "El estudio de Batman: Arkham Shadow e Iron Man VR sobrevive a los despidos de Meta de enero de 2026.",
+        "en": "The studio behind Batman: Arkham Shadow and Iron Man VR survives Meta's January 2026 layoffs."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/camouflaj-returns-as-independent-studio"
+        },
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/camouflaj-regresa-como-estudio-independiente-con-una-version-de-lumines-arise-para-quest-3"
+        }
+      ],
+      "body": {
+        "es": [
+          "Camouflaj, conocido por Batman: Arkham Shadow y Marvel's Iron Man VR, anunció el 8 de diciembre que se ha independizado de Meta, que lo adquirió en 2022. Según Gematsu, la mayor parte del equipo fue despedida en enero de 2026 y su fundador, Ryan Payton, negoció con Meta recuperar el nombre y tecnología clave.",
+          "El estudio opera como independiente desde abril de 2026 y tiene más de 30 empleados. Su primer trabajo es la versión de Lumines Arise para Quest 3, con Enhance, el 14 de diciembre. Payton promete «una o dos grandes sorpresas»."
+        ],
+        "en": [
+          "Camouflaj, known for Batman: Arkham Shadow and Marvel's Iron Man VR, announced on December 8 that it has split from Meta, which acquired it in 2022. According to Gematsu, most of the team was laid off in January 2026 and founder Ryan Payton worked with Meta to regain the name and key technology.",
+          "The studio has operated independently since April 2026 and has over 30 staff. Its first project is the Quest 3 version of Lumines Arise, with Enhance, on December 14. Payton promises \"a big surprise or two\"."
+        ]
+      }
+    },
+    {
+      "id": "magic-the-gathering-star-wars-universes-beyond-2027",
+      "category": "juegos",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Magic_The_Gathering_players.JPG/1280px-Magic_The_Gathering_players.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Magic_The_Gathering_players.JPG/960px-Magic_The_Gathering_players.JPG",
+        "credit": "U.S. Air Force photo by Airman 1st Class Kyle Gese / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Magic_The_Gathering_players.JPG",
+        "license": "Public domain"
+      },
+      "title": {
+        "es": "Magic: The Gathering confirma una expansión de Star Wars para 2027",
+        "en": "Magic: The Gathering confirms a Star Wars expansion for 2027"
+      },
+      "dek": {
+        "es": "Wizards of the Coast lo anunció con un teaser de 45 segundos y el hashtag #MTGxStarWars.",
+        "en": "Wizards of the Coast announced it with a 45-second teaser and the #MTGxStarWars hashtag."
+      },
+      "why": {
+        "es": "Suma otra gran licencia a Universes Beyond, la línea de colaboraciones de Magic.",
+        "en": "It adds another major licence to Universes Beyond, Magic's collaboration line."
+      },
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/star-wars-is-magic-the-gatherings-next-universes-beyond-expansion/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/magic-the-gathering-is-finally-going-to-a-galaxy-far-far-away-2001006213"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Wizards of the Coast anunció que Star Wars será la próxima colaboración Universes Beyond de Magic: The Gathering, según GameSpot, que cuenta que ya eran cuatro de las seis expansiones previstas para 2027 las reveladas. El anuncio llegó con un teaser de 45 segundos.",
+          "Kotaku explica que todavía no se han mostrado cartas ni mecánicas, y que el set ocupará previsiblemente uno de los tres huecos de Universes Beyond de 2027 (9 de abril, 6 de agosto y 19 de noviembre), sin confirmar cuál. PC Gamer titula que se anuncian varios sets de Star Wars."
+        ],
+        "en": [
+          "Wizards of the Coast announced that Star Wars will be Magic: The Gathering's next Universes Beyond collaboration, according to GameSpot, which says four of the six planned 2027 expansions had already been revealed. The announcement came with a 45-second teaser.",
+          "Kotaku explains that no cards or mechanics have been shown yet, and that the set will presumably take one of the three Universes Beyond slots in 2027 (April 9, August 6 and November 19), without confirming which. PC Gamer's headline says multiple Star Wars sets are coming."
+        ]
+      }
+    },
+    {
+      "id": "gta-6-parche-1-003-001-misiones-autoguardado",
+      "category": "juegos",
+      "title": {
+        "es": "Rockstar publica un parche de GTA 6 que corrige misiones rotas y mejora el autoguardado",
+        "en": "Rockstar releases a GTA 6 patch fixing broken missions and improving autosave"
+      },
+      "dek": {
+        "es": "En PS5 es la versión 1.003.001, de unos 600 MB.",
+        "en": "On PS5 it is version 1.003.001, around 600 MB."
+      },
+      "why": {
+        "es": "Es otra actualización posterior al lanzamiento, aunque los jugadores siguen reportando ausencia de lluvia y tormentas.",
+        "en": "It is another post-launch update, though players still report missing rain and storms."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026342013/rockstar-actualiza-gta-6-cuanto-ocupa-y-que-cambia-exactamente-en-el-nuevo-parche-930087001/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Push Square, el parche 1.003.001 de GTA 6 para PS5 pesa unos 600 MB y corrige errores de misiones: Fully Catered ya no aparece duplicada ni se cierra al completarse, los objetos de Power Play se pueden fotografiar y las bolsas de explosivos de The Cartel Heist no desaparecen de la furgoneta.",
+          "También hay mejoras del autoguardado y arreglos de modelos de jugador fusionados o invisibles, niveles de búsqueda y textos. Las notas no mencionan el clima: algunos usuarios dicen que la lluvia y las tormentas siguen sin aparecer."
+        ],
+        "en": [
+          "According to Push Square, GTA 6's PS5 patch 1.003.001 weighs around 600 MB and fixes mission bugs: Fully Catered no longer appears twice or crashes on completion, Power Play objectives can be photographed, and The Cartel Heist's explosive bags no longer vanish from the van.",
+          "It also improves autosave and fixes merged or invisible player models, wanted levels and text issues. The notes do not mention weather: some users say rain and storms still seem to be missing."
+        ]
+      }
+    },
+    {
+      "id": "cyberpunk-2077-parche-2-51-mods-consolas",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/capsule_616x353.jpg",
+        "credit": "CD PROJEKT RED / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1091500/"
+      },
+      "title": {
+        "es": "Cyberpunk 2077 recibe el parche 2.51 con más de 70 mods en consola",
+        "en": "Cyberpunk 2077 gets patch 2.51 with 70+ more console mods"
+      },
+      "dek": {
+        "es": "También baja la cadencia de disparo al empuñar dos armas y mejora el cuchillo Boar Carver.",
+        "en": "It also lowers fire rate when dual-wielding and makes the Boar Carver knife an Iconic weapon."
+      },
+      "why": {
+        "es": "Los jugadores de consola reciben mods y el ajuste de combate genera debate sobre el equilibrio.",
+        "en": "Console players get mods and the combat tweak is stirring debate over balance."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/cyberpunk-2077-ps5-update-2-51-out-now-adds-more-console-mods"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/cyberpunk-2077-update-patch-notes-dual-wielding-nerf-2001006166"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026342017/cd-projekt-actualiza-cyberpunk-2077-que-cambios-y-novedades-incluye-el-parche-251/"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/cyberpunk-2077-update-improves-switch-2-performance-here-are-the-full-patch-notes"
+        }
+      ],
+      "body": {
+        "es": [
+          "CD Projekt Red ha publicado la actualización 2.51 de Cyberpunk 2077, que según Push Square incorpora más de 70 mods en PS5 y el botón Clear Mod Data fuera de Switch 2. Incluye correcciones de misiones como Clampdown y Where Eagles Dare, además de arreglos de interfaz, imagen y fallos.",
+          "En jugabilidad, el cuchillo Boar Carver pasa a ser arma Icónica y las armas tienen menor cadencia al usarse una en cada mano; Kotaku lo describe como un recorte a un estilo de juego nuevo. Las notas cubren PC, Switch 2, Mac y Xbox, y Nintendo Life destaca mejoras de rendimiento en Switch 2."
+        ],
+        "en": [
+          "CD Projekt Red has released Cyberpunk 2077 update 2.51, which according to Push Square adds more than 70 mods on PS5 and the Clear Mod Data button beyond Switch 2. It includes quest fixes such as Clampdown and Where Eagles Dare, plus UI, visual and crash fixes.",
+          "On the gameplay side, the Boar Carver knife becomes an Iconic weapon and guns fire more slowly when dual-wielded; Kotaku describes it as a nerf to a new playstyle. The notes cover PC, Switch 2, Mac and Xbox, and Nintendo Life highlights Switch 2 performance improvements."
+        ]
+      }
+    },
+    {
+      "id": "back-4-blood-2-steamdb-beta-cerrada-rumor",
+      "category": "pc",
+      "title": {
+        "es": "Rumor: Back 4 Blood 2 aparece en SteamDB con una beta cerrada para PC",
+        "en": "Rumour: Back 4 Blood 2 appears on SteamDB with a closed beta for PC"
+      },
+      "dek": {
+        "es": "No hay confirmación oficial; se especula con una presentación en The Game Awards.",
+        "en": "There is no official confirmation; a reveal at The Game Awards is speculated."
+      },
+      "why": {
+        "es": "Si se confirma, supondría el regreso de la serie cooperativa de zombis tras el primer juego.",
+        "en": "If confirmed, it would mark the return of the co-op zombie series after the first game."
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/back-4-blood-2-seemingly-real-beta-test-for-pc-spotted"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026342010/steam-filtra-back-4-blood-2-y-todo-apunta-a-que-sera-presentado-en-the-game-awards-2026/"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/aparece-un-listado-en-steamdb-para-una-beta-cerrada-de-back-4-blood-2"
+        }
+      ],
+      "body": {
+        "es": [
+          "Un listado de SteamDB apareció durante la noche para «Back 4 Blood 2 Closed Beta Test», con arte promocional completo y solo para PC por ahora, según PC Gamer y Push Square.",
+          "Ni Turtle Rock Studios ni Warner Bros. han confirmado el juego. Los medios sugieren que podría mostrarse en The Game Awards, que se celebran en pocos días, pero no hay nada oficial. Hasta entonces, conviene tratarlo como una filtración."
+        ],
+        "en": [
+          "A SteamDB listing appeared overnight for \"Back 4 Blood 2 Closed Beta Test\", with full key art and for PC only so far, according to PC Gamer and Push Square.",
+          "Neither Turtle Rock Studios nor Warner Bros. has confirmed the game. Outlets suggest it could be shown at The Game Awards, a few days away, but nothing is official. Until then it should be treated as a leak."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "El tráiler completo de Sonic the Hedgehog 4 llega el 9 de diciembre, tras el primer clip publicado por Paramount.",
+        "en": "The full Sonic the Hedgehog 4 trailer arrives on December 9, after Paramount released a first clip."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/sonic-the-hedgehog-4-official-clip-released-full-trailer-coming-tomorrow"
+      }
+    },
+    {
+      "text": {
+        "es": "Sony emitirá por YouTube una presentación de gameplay de Until Dawn 2 más adelante esta semana, con preguntas al reparto.",
+        "en": "Sony will livestream an Until Dawn 2 gameplay reveal on YouTube later this week, with a cast Q&A."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2s-ps5-gameplay-reveal-will-be-livestreamed-later-this-week"
+      }
+    },
+    {
+      "text": {
+        "es": "Cairn, escalada de supervivencia de The Game Bakers, llegará a Xbox Series en primavera de 2027.",
+        "en": "Cairn, The Game Bakers' survival-climbing adventure, comes to Xbox Series in spring 2027."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/cairn-coming-to-xbox-series-in-spring-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "Helldivers 2 recibe la gran actualización Wings of Annihilation, con la invasión de los Autómatas, y un Warbond legendario de Dune.",
+        "en": "Helldivers 2 gets the Wings of Annihilation major update, with the Automaton invasion, and a Dune Legendary Warbond."
+      },
+      "source": {
+        "name": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now/"
+      }
+    },
+    {
+      "text": {
+        "es": "Talaka, roguelite de mitología afrobrasileña, saldrá el 21 de enero de 2027.",
+        "en": "Talaka, a roguelite based on Afro-Brazilian mythology, launches January 21, 2027."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/talaka-launches-january-21-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "Storyteller: Special Edition llegará a PS5, Xbox Series y Switch 2 el 20 de enero de 2027.",
+        "en": "Storyteller: Special Edition comes to PS5, Xbox Series and Switch 2 on January 20, 2027."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/storyteller-special-edition-coming-to-ps5-xbox-series-and-switch-2-on-january-20-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "La Metroidvania Xplorite saldrá el 18 de marzo de 2027 en PS5, Xbox Series, Switch y PC.",
+        "en": "Metroidvania Xplorite launches March 18, 2027 on PS5, Xbox Series, Switch and PC."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/action-adventure-metroidvania-game-xplorite-launches-march-18-2027-for-ps5-xbox-series-switch-and-pc"
+      }
+    },
+    {
+      "text": {
+        "es": "Gunny Ascend, roguelite de puzles, saldrá el 11 de febrero de 2027 en Xbox Series, Switch y PC.",
+        "en": "Puzzle roguelite Gunny Ascend launches February 11, 2027 on Xbox Series, Switch and PC."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/gunny-ascend-launches-february-11-2027-for-xbox-series-switch-and-pc"
+      }
+    },
+    {
+      "text": {
+        "es": "PAYDAY: Aces High llegará a PS VR2 a principios de 2027.",
+        "en": "PAYDAY: Aces High comes to PS VR2 in early 2027."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/payday-aces-high-coming-to-ps-vr2-in-early-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "CD Projekt Red dice que desarrolla herramientas de IA para ganar eficiencia, no para crear arte o activos, según su director financiero a Reuters.",
+        "en": "CD Projekt Red says it is building AI tools for efficiency, not for creating art or assets, its CFO told Reuters."
+      },
+      "source": {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/witcher-4-dev-is-embracing-ai-for-efficiency-not-creativity-studio-claims/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "The Precinct (Switch 2)",
+      "platforms": "Switch 2",
+      "note": {
+        "es": "17 de diciembre",
+        "en": "December 17"
+      },
+      "url": "https://www.gematsu.com/2026/12/the-precinct-coming-to-switch-2-on-december-17"
+    },
+    {
+      "title": "FlatOut 4: Total Insanity VR",
+      "platforms": "PS VR2",
+      "note": {
+        "es": "15 de diciembre",
+        "en": "December 15"
+      },
+      "url": "https://www.gematsu.com/2026/12/flatout-4-total-insanity-vr-for-ps-vr2-launches-december-15"
+    },
+    {
+      "title": "Lumines Arise (versión Quest 3)",
+      "platforms": "Quest 3",
+      "note": {
+        "es": "14 de diciembre",
+        "en": "December 14"
+      },
+      "url": "https://www.gematsu.com/2026/12/lumines-arise-coming-to-quest-3-on-december-14"
+    },
+    {
+      "title": "Talaka",
+      "platforms": "PS5, Xbox Series, Switch 2, PC",
+      "note": {
+        "es": "21 de enero de 2027",
+        "en": "January 21, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/talaka-launches-january-21-2027"
+    },
+    {
+      "title": "Storyteller: Special Edition",
+      "platforms": "PS5, Xbox Series, Switch 2",
+      "note": {
+        "es": "20 de enero de 2027",
+        "en": "January 20, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/storyteller-special-edition-coming-to-ps5-xbox-series-and-switch-2-on-january-20-2027"
+    },
+    {
+      "title": "Ananta",
+      "platforms": "PS5",
+      "note": {
+        "es": "15 de enero de 2027",
+        "en": "January 15, 2027"
+      },
+      "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Los jugadores debaten si el reality de Fallout Shelter parece guionizado; Kotaku y Push Square cuestionan su tono.",
+        "en": "Players debate whether the Fallout Shelter reality show looks scripted; Kotaku and Push Square question its tone."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/fallout-shelter-reality-tv-competition-amazon-fallout-bethesda-2001006266"
+      }
+    },
+    {
+      "text": {
+        "es": "Una teoría de conspiración de GTA 6 manda a los fans por todo el mapa para conectar pistas.",
+        "en": "A GTA 6 conspiracy theory is sending fans across the map to connect clues."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/gta-6-gliding-man-conspiracy-easter-egg-firewatch-towers"
+      }
+    },
+    {
+      "text": {
+        "es": "La tienda The Yetee responde a las quejas por IA en merchandising oficial de Rain World con un rotundo rechazo a la IA.",
+        "en": "The Yetee responds to complaints about AI in official Rain World merch with a blunt rejection of AI."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/rain-world-dev-addresses-complaints-about-ai-use-in-official-merch-2001006227"
+      }
+    },
+    {
+      "text": {
+        "es": "El plazo de Sony para los discos de PS5 reabre el debate sobre el futuro del formato físico.",
+        "en": "Sony's PS5 disc deadline reopens debate over the future of physical games."
+      },
+      "source": {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/sonys-all-digital-playstation-future-appears-irreversible-now-report/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "Project Zomboid",
+      "url": "https://store.steampowered.com/app/108600/"
+    },
+    {
+      "name": "Red Dead Redemption",
+      "url": "https://store.steampowered.com/app/2668510/"
+    },
+    {
+      "name": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200/"
+    },
+    {
+      "name": "El profesor Layton y el Nuevo Mundo a vapor",
+      "url": "https://store.steampowered.com/app/3384600/"
+    },
+    {
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "url": "https://store.steampowered.com/app/4150720/"
+    }
+  ]
+}
