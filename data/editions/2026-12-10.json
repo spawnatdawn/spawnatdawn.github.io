@@ -1,0 +1,710 @@
+{
+  "date": "2026-12-10",
+  "headline": {
+    "es": "Twin Peaks tendrá videojuego y GTA 6 Online podría no llegar hasta el verano de 2027",
+    "en": "Twin Peaks gets a video game and GTA 6 Online may not arrive until summer 2027"
+  },
+  "intro": {
+    "es": "Observer Interactive y PM Studios presentan Twin Peaks: The Game, mientras varias fuentes sitúan el online de GTA 6 en 2027. Tencent aporta 448 millones a Ubisoft y The Game Awards se celebra hoy.",
+    "en": "Observer Interactive and PM Studios reveal Twin Peaks: The Game, while several sources place GTA 6 online in 2027. Tencent puts €448 million into Ubisoft and The Game Awards takes place tonight."
+  },
+  "stories": [
+    {
+      "id": "twin-peaks-the-game-observer-interactive-anunciado",
+      "category": "juegos",
+      "title": {
+        "es": "Anunciado Twin Peaks: The Game, una aventura de detectives retro para PS5, Xbox, Switch 2 y PC",
+        "en": "Twin Peaks: The Game announced as a retro detective adventure for PS5, Xbox, Switch 2 and PC"
+      },
+      "dek": {
+        "es": "Lo desarrolla Observer Interactive con PM Studios y sin fecha de lanzamiento por ahora.",
+        "en": "Observer Interactive is developing it with PM Studios; no release date yet."
+      },
+      "why": {
+        "es": "Es solo el segundo juego oficial de la serie, tras Twin Peaks VR de 2019.",
+        "en": "It is only the second official Twin Peaks game, after 2019's Twin Peaks VR."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/twin-peaks-the-game-announced-for-ps5-xbox-series-switch-2-and-pc"
+        },
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/twin-peaks-is-getting-an-official-game-and-it-looks-like-a-long-lost-ps1-tie-in"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/twin-peaks-video-game-coming-to-ps5-xbox-switch-2-and-pc/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Observer Interactive, el estudio británico detrás del proyecto, y PM Studios han presentado Twin Peaks: The Game durante el Day of the Devs. Según Gematsu, se hizo junto a la herencia de David Lynch y Paramount. Llegará a PS5, Xbox Series, Switch 2 y PC (Steam y Epic Games Store), sin fecha anunciada.",
+          "Controlas al agente Dale Cooper, atrapado en la Logia Negra mientras intenta reconstruir cómo llegó a Twin Peaks. VGC lo sitúa entre las temporadas 2 y 3 de la serie y describe una mezcla de investigación en primera persona, exploración isométrica y secuencias en las Habitaciones Rojas, con un aspecto pixelado inspirado en los primeros Resident Evil y Dino Crisis."
+        ],
+        "en": [
+          "Observer Interactive, the UK studio behind it, and PM Studios revealed Twin Peaks: The Game during Day of the Devs. Gematsu says it was made with the Lynch estate and Paramount. It is coming to PS5, Xbox Series, Switch 2 and PC (Steam and Epic Games Store), with no release date.",
+          "You play Special Agent Dale Cooper, trapped in the Black Lodge and trying to piece together how he got to Twin Peaks. VGC places it between seasons 2 and 3 of the show and describes first-person detective work, isometric exploration and Red Room sequences, with a deliberately pixelated look inspired by early Resident Evil and Dino Crisis."
+        ]
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3886550/d290806a114a938c40e091bdc622e92408bdd71e/ss_d290806a114a938c40e091bdc622e92408bdd71e.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3886550/35f076edb997c68080197f2219a2d020ae491e78/header.jpg",
+        "credit": " PM Studios, Inc. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3886550/"
+      }
+    },
+    {
+      "id": "gta-6-online-verano-2027-informes-fuentes",
+      "category": "juegos",
+      "title": {
+        "es": "Rumor: el modo online de GTA 6 no llegaría hasta el verano de 2027 como pronto",
+        "en": "Rumor: GTA 6's online mode may not arrive before summer 2027"
+      },
+      "dek": {
+        "es": "Kotaku e IGN citan fuentes que descartan un lanzamiento a finales de año; Rockstar no ha dicho nada.",
+        "en": "Kotaku and IGN cite sources ruling out a year-end launch; Rockstar has said nothing."
+      },
+      "why": {
+        "es": "Si se confirma, los jugadores tendrán meses sin multijugador, algo que Rockstar no ha anunciado oficialmente.",
+        "en": "If confirmed, players face months without multiplayer, which Rockstar has not officially announced."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/gta-6-online-release-date-summer-2027-rumor"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Kotaku, que cita a varias fuentes sin nombre, la nueva versión de GTA Online sigue en desarrollo y no está lista para salir pronto. Los rumores de un estreno a finales de diciembre serían falsos. El plan original habría sido lanzarla unos seis meses después del juego base, posiblemente como una beta al estilo de Red Dead Online, pero algunas fuentes admiten que podría pasar del verano de 2027 y otras lo ven «probable».",
+          "Rockstar no ha anunciado oficialmente el multijugador ni respondió a la consulta de Kotaku. El medio recuerda que unos documentos judiciales apuntan a un modo para al menos 32 jugadores y que unos carteles del juego mencionan «Summer», aunque nada de esto está confirmado. Hay que tomarlo como rumor."
+        ],
+        "en": [
+          "According to Kotaku, citing several unnamed sources, the next version of GTA Online is still in development and not ready to launch soon. Rumours of a late-December release are reportedly wrong. The original plan was said to be a launch around six months after the base game, possibly as a beta like Red Dead Online, but some sources admit it could slip past summer 2027 while others call that date \"likely\".",
+          "Rockstar has not officially announced multiplayer and did not respond to Kotaku's request for comment. The outlet notes that court documents point to a mode for at least 32 players and that in-game banners mention \"Summer\", though none of this is confirmed. Treat it as a rumour."
+        ]
+      }
+    },
+    {
+      "id": "tencent-ubisoft-448-millones-vantage-studios",
+      "category": "industria",
+      "title": {
+        "es": "Tencent inyectará 448 millones de euros en Ubisoft y subirá al 29,56 % de Vantage Studios",
+        "en": "Tencent to invest €448 million in Ubisoft and take 29.56% of Vantage Studios"
+      },
+      "dek": {
+        "es": "El consejo de Ubisoft aprobó el 8 de diciembre el acuerdo vinculante, que aún necesita revisión regulatoria.",
+        "en": "Ubisoft's board approved the binding deal on December 8; regulatory review is still pending."
+      },
+      "why": {
+        "es": "Refuerza la posición de Tencent en el estudio de Assassin's Creed, Far Cry y Rainbow Six mientras Ubisoft se reestructura.",
+        "en": "It strengthens Tencent's position in the studio behind Assassin's Creed, Far Cry and Rainbow Six as Ubisoft restructures."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026343033/ubisoft-recibira-casi-450-millones-de-euros-de-tencent-para-asegurar-el-futuro-de-sagas-como-assassins-creed/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/chinese-mega-company-tencent-invests-another-massive-chunk-of-money-in-ubisoft"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/tencent-to-invest-nearly-500m-more-in-ubisofts-vantage-studios/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/assassins-creed-shadows/noticias/china-cada-vez-controla-parte-grande-ubisoft-nueva-inversion-le-da-poder-futuro-sus-videojuegos"
+        }
+      ],
+      "body": {
+        "es": [
+          "Ubisoft ha firmado un acuerdo vinculante para recibir 448 millones de euros de Tencent, según Vandal, en tres tramos: 175 millones en una ampliación de capital de Vantage Studios (valorada en 3.800 millones antes de la operación), otros 175 millones en bonos convertibles de Vantage a tres años y 98 millones en bonos convertibles de Ubisoft a diez años. Con la ampliación, Tencent tendría el 29,56 % de Vantage; si convierte los bonos, el 32,53 %.",
+          "Push Square cita al consejero delegado, Yves Guillemot, que habla de «flexibilidad financiera» para la reestructuración, y a Martin Lau, de Tencent, que vincula la inversión con los próximos lanzamientos de las grandes franquicias. El cierre llegará en los próximos meses, tras la revisión regulatoria, y Ubisoft aspira a recuperar flujo de caja libre en el ejercicio 2027-2028."
+        ],
+        "en": [
+          "Ubisoft has signed a binding agreement to receive €448 million from Tencent, according to Vandal, in three parts: €175 million in a capital increase at Vantage Studios (valued at €3.8 billion before the deal), another €175 million in three-year convertible bonds in Vantage, and €98 million in ten-year convertible bonds in Ubisoft. After the capital increase Tencent would hold 29.56% of Vantage, or 32.53% if it converts the bonds.",
+          "Push Square quotes CEO Yves Guillemot talking about \"financial flexibility\" for the restructuring, and Tencent's Martin Lau tying the investment to upcoming releases from the big franchises. Closing is expected in the coming months after regulatory review, and Ubisoft aims to return to free cash flow in fiscal 2027-28."
+        ]
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Gamescom_2009_-_Ubisoft_%285070%29.jpg/1280px-Gamescom_2009_-_Ubisoft_%285070%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Gamescom_2009_-_Ubisoft_%285070%29.jpg/960px-Gamescom_2009_-_Ubisoft_%285070%29.jpg",
+        "credit": "© Raimond Spekking / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Gamescom_2009_-_Ubisoft_(5070).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "switch-2-black-friday-45-por-ciento-circana",
+      "category": "nintendo",
+      "title": {
+        "es": "Switch 2 lidera el Black Friday en EE. UU. con el 45 % de las unidades; PS5 cae al 21 %",
+        "en": "Switch 2 tops US Black Friday with 45% of units while PS5 falls to 21%"
+      },
+      "dek": {
+        "es": "Circana atribuye parte del cambio a la falta de stock de PS5 y a que Sony no hizo descuentos oficiales.",
+        "en": "Circana points to PS5 stock shortages and Sony offering no official discounts."
+      },
+      "why": {
+        "es": "Es un giro claro frente a 2025, cuando PS5 tenía el 47 % y Switch 2 el 24 %.",
+        "en": "It is a sharp reversal from 2025, when PS5 held 47% and Switch 2 24%."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/switch-2-takes-the-black-friday-crown-from-ps5-2001006745"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/black-friday-2026-console-sales-which-platform-did-the-best/"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-switch-2-fue-la-consola-mas-vendida-y-represento-el-45-de-todas-las-unidades-de-hardware-en-el-black-friday-de-estados-unidos/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ps5-stock-shortages-kneecap-its-sales-on-black-friday"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según los datos de Circana difundidos por el analista Mat Piscatella, Switch 2 fue la consola más vendida en la semana del Black Friday que terminó el 28 de noviembre y acaparó el 45 % de las unidades de hardware en Estados Unidos, frente al 24 % del año anterior. PS5 se quedó en el 21 % (47 % en 2025) y NEX Playground fue tercera con el 13 %.",
+          "Piscatella señaló que las limitaciones de suministro pesaron mucho más este año. Kotaku añade que Sony no ofreció descuentos oficiales en PS5, tras rebajar 100 dólares el año pasado, y que hubo escasez tras el lanzamiento de GTA 6. Las cifras son cuota de unidades, no ventas absolutas."
+        ],
+        "en": [
+          "According to Circana data shared by analyst Mat Piscatella, Switch 2 was the best-selling console in the Black Friday week ending November 28, taking 45% of US hardware units, up from 24% a year earlier. PS5 fell to 21% (47% in 2025) and NEX Playground came third with 13%.",
+          "Piscatella said supply constraints were a much bigger factor this year. Kotaku adds that Sony offered no official PS5 discounts after cutting $100 last year, and that shortages followed the GTA 6 launch. The figures are unit share, not absolute sales."
+        ]
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/1280px-Nintendo_Switch_2_in_Docking_Console.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg",
+        "credit": "Crisco 1492 / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "ps-plus-diciembre-2026-astro-bot-mass-effect",
+      "category": "playstation",
+      "title": {
+        "es": "PS Plus de diciembre suma Astro Bot, Mass Effect Legendary Edition y Dynasty Warriors: Origins",
+        "en": "December PS Plus adds Astro Bot, Mass Effect Legendary Edition and Dynasty Warriors: Origins"
+      },
+      "dek": {
+        "es": "Nueve juegos entre Extra y Premium; la mayoría llega el 15 de diciembre.",
+        "en": "Nine games across Extra and Premium; most arrive December 15."
+      },
+      "why": {
+        "es": "Es la última actualización del catálogo de 2026.",
+        "en": "It is the final catalogue update of 2026."
+      },
+      "sources": [
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/9-ps-plus-extra-premium-games-for-december-2026-announced"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/playstation-plus-game-catalog-games-for-december-2026/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Sony ha confirmado el catálogo de PS Plus Extra y Premium de diciembre. El 15 de diciembre llegan Astro Bot, Dynasty Warriors: Origins y Mass Effect Legendary Edition en Extra, y Ratchet & Clank y Tetris Forever en Premium. The Alters ya está disponible desde el 9 de diciembre.",
+          "El 22 de diciembre se suman LEGO Party!, Marvel Cosmic Invasion y Tales of the Shire. Sony avisa de que el listado puede variar según la región, así que conviene revisar la PlayStation Store ese día."
+        ],
+        "en": [
+          "Sony has confirmed the December PS Plus Extra and Premium lineup. On December 15, Astro Bot, Dynasty Warriors: Origins and Mass Effect Legendary Edition arrive on Extra, with Ratchet & Clank and Tetris Forever on Premium. The Alters has been available since December 9.",
+          "LEGO Party!, Marvel Cosmic Invasion and Tales of the Shire follow on December 22. Sony warns that lineups can differ by region, so check the PlayStation Store on the day."
+        ]
+      }
+    },
+    {
+      "id": "the-game-awards-2026-od-kojima-persona-6-rumor",
+      "category": "industria",
+      "title": {
+        "es": "The Game Awards 2026 se celebra hoy con OD de Kojima casi confirmado y rumores de Persona 6",
+        "en": "The Game Awards 2026 is tonight, with Kojima's OD all but confirmed and Persona 6 rumours"
+      },
+      "dek": {
+        "es": "Hunter Schafer y Sophia Lillis, actrices de OD, presentarán la gala.",
+        "en": "Hunter Schafer and Sophia Lillis, actresses in OD, will present the show."
+      },
+      "why": {
+        "es": "Los anuncios de la noche mueven el calendario de 2027 y las filtraciones previas deben tratarse con cautela.",
+        "en": "Tonight's announcements shape 2027, and pre-show leaks should be treated with caution."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/hideo-kojimas-od-locked-for-the-game-awards-but-will-it-come-to-ps5"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026343027/sophia-lillis-una-de-las-actrices-de-od-knock-el-nuevo-juego-de-terror-de-kojima-estara-en-the-game-awards/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/"
+        },
+        {
+          "name": "Push Square (Persona 6)",
+          "url": "https://www.pushsquare.com/news/2026/12/rumour-yet-more-evidence-of-persona-6s-imminent-reveal-appears"
+        }
+      ],
+      "body": {
+        "es": [
+          "The Game Awards 2026 se emite este jueves, según PC Gamer. Aunque OD de Hideo Kojima no está anunciado oficialmente para la gala, Push Square lo da por «casi confirmado» porque Geoff Keighley ha avisado de que las actrices Hunter Schafer y Sophia Lillis, protagonistas del juego, presentarán. Xbox publicará OD; su llegada a PS5 no está confirmada.",
+          "Los rumores dicen que Persona 6 podría mostrarse, apoyados en supuestas pistas halladas por fans en Steam, pero es solo un rumor sin confirmación de Atlus ni de Sega. Gematsu también registra tráilers de juegos de propiedades de Disney en la base de datos EIDR. Nada de esto está confirmado."
+        ],
+        "en": [
+          "The Game Awards 2026 airs this Thursday, per PC Gamer. Although Hideo Kojima's OD has not been officially announced for the show, Push Square calls it \"all but confirmed\" because Geoff Keighley said actresses Hunter Schafer and Sophia Lillis, stars of the game, will present. Xbox will publish OD; a PS5 release is unconfirmed.",
+          "Rumours say Persona 6 could appear, based on alleged clues fans found on Steam, but this is only a rumour with no confirmation from Atlus or Sega. Gematsu also reports trailers for games based on Disney-owned IP registered in the EIDR database. None of this is confirmed."
+        ]
+      }
+    },
+    {
+      "id": "day-of-the-devs-2026-21-juegos-machinarium-2-cassette-beasts-2002",
+      "category": "indie",
+      "title": {
+        "es": "Day of the Devs: 21 juegos, con siete estrenos mundiales, Machinarium 2 y Cassette Beasts 2002",
+        "en": "Day of the Devs: 21 games, seven world premieres, Machinarium 2 and Cassette Beasts 2002"
+      },
+      "dek": {
+        "es": "Mr. Records saldrá el 25 de marzo de 2027 y hay demo temporal de PixelJunk Monsters 3.",
+        "en": "Mr. Records launches March 25, 2027, and PixelJunk Monsters 3 has a limited-time demo."
+      },
+      "why": {
+        "es": "El evento adelanta muchos de los indies que se mostrarán en torno a The Game Awards.",
+        "en": "The showcase previews many of the indies coming around The Game Awards."
+      },
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition/"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/machinarium-2-launches-in-2027"
+        }
+      ],
+      "body": {
+        "es": [
+          "VGC cuenta 21 juegos en el Day of the Devs de The Game Awards, siete de ellos estrenos mundiales, como Chums (pesca cooperativa de terror), Dogs vs Robots, Hoot, Quest Quest y Substrata, además de Twin Peaks: The Game y Salt and Sacrilege. También aparecieron secuelas como Machinarium 2 y Cassette Beasts 2002.",
+          "Pocos tienen fecha: Mr. Records llega el 25 de marzo a PS5, Xbox Series, Switch 2 y PC, y PixelJunk Monsters 3 tiene demo gratuita en Steam desde el 10 de diciembre durante un tiempo limitado. Gematsu añade que Machinarium 2 saldrá en 2027."
+        ],
+        "en": [
+          "VGC counts 21 games at The Game Awards' Day of the Devs, seven of them world premieres, including Chums (a co-op fishing horror), Dogs vs Robots, Hoot, Quest Quest and Substrata, plus Twin Peaks: The Game and Salt and Sacrilege. Sequels such as Machinarium 2 and Cassette Beasts 2002 also appeared.",
+          "Few have dates: Mr. Records launches March 25 on PS5, Xbox Series, Switch 2 and PC, and PixelJunk Monsters 3 has a free limited-time Steam demo from December 10. Gematsu adds that Machinarium 2 launches in 2027."
+        ]
+      }
+    },
+    {
+      "id": "salt-and-sacrilege-ska-studios-2027",
+      "category": "indie",
+      "title": {
+        "es": "Anunciado Salt and Sacrilege, tercer juego de la saga Salt and Sanctuary",
+        "en": "Salt and Sacrilege announced as the third Salt and Sanctuary game"
+      },
+      "dek": {
+        "es": "Ska Studios lo prepara para PS5, Xbox Series, Switch 2, Switch y PC; en PS5 llegará en 2027.",
+        "en": "Ska Studios is bringing it to PS5, Xbox Series, Switch 2, Switch and PC; PS5 launch is in 2027."
+      },
+      "why": {
+        "es": "Vuelve el soulslike 2D que popularizó la saga, ahora con cooperativo sin interrupciones.",
+        "en": "The 2D soulslike series returns, now with seamless co-op."
+      },
+      "sources": [
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/salt-and-sacrilege-announced-for-ps5-xbox-series-switch-2-switch-and-pc"
+        },
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Ska Studios, con Devoured Studios, ha presentado Salt and Sacrilege, el tercer título de la serie Salt and Sanctuary. Según el blog de PlayStation, es un soulslike 2D con combate centrado en parrys, un mundo abierto laberíntico y muchas combinaciones de personaje. Gematsu lo anuncia para PS5, Xbox Series, Switch 2, Switch y PC.",
+          "Incluye cooperativo con entrada y salida libres y un nuevo santuario, las Aguas Purificadoras, donde se invoca a los fantasmas de enemigos derrotados como ayudantes. En PS5 saldrá en 2027; no se ha dado fecha concreta."
+        ],
+        "en": [
+          "Ska Studios, with Devoured Studios, has revealed Salt and Sacrilege, the third entry in the Salt and Sanctuary series. According to the PlayStation Blog, it is a 2D soulslike with parry-focused combat, a labyrinthine open world and many character builds. Gematsu lists it for PS5, Xbox Series, Switch 2, Switch and PC.",
+          "It includes drop-in, drop-out co-op and a new sanctuary, the Cleansing Waters, where ghosts of defeated enemies can be summoned as helpers. It launches on PS5 in 2027; no specific date was given."
+        ]
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784900/94a976a4426c9a2a5e4557409403a858bad94c35/ss_94a976a4426c9a2a5e4557409403a858bad94c35.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784900/be7e5d4b592c38f5e4b3ae6c6972166957ebf790/header.jpg",
+        "credit": "Ska Studios LLC / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2784900/"
+      }
+    },
+    {
+      "id": "xbox-logros-morrowind-fuzion-frenzy-crimson-skies",
+      "category": "xbox",
+      "title": {
+        "es": "Morrowind, Fuzion Frenzy y Crimson Skies reciben logros de Xbox, y tres juegos más llegan a PC",
+        "en": "Morrowind, Fuzion Frenzy and Crimson Skies get Xbox achievements, three more games reach PC"
+      },
+      "dek": {
+        "es": "MX Unleashed, Gladius y Sphinx and the Cursed Mummy se suman a la retrocompatibilidad en PC.",
+        "en": "MX Unleashed, Gladius and Sphinx and the Cursed Mummy join PC backwards compatibility."
+      },
+      "why": {
+        "es": "Xbox sigue ampliando el catálogo clásico con extras como logros en títulos de la primera consola.",
+        "en": "Xbox keeps expanding its classic catalogue with extras like achievements on first-console titles."
+      },
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/three-original-xbox-games-get-achievements-plus-new-additions-to-pc-backwards-compatibility"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/the-elder-scrolls-3-morrowind-joins-several-other-original-xbox-games-in-getting-achievements"
+        }
+      ],
+      "body": {
+        "es": [
+          "Xbox ha anunciado listas de logros para tres juegos de la Xbox original: Fuzion Frenzy, Crimson Skies: High Road to Revenge y The Elder Scrolls III: Morrowind, según Pure Xbox.",
+          "Además, MX Unleashed, Gladius y Sphinx and the Cursed Mummy se incorporan a la retrocompatibilidad en PC. Quien tenga las versiones de Xbox recibe la de PC gratis y puede jugarla desde la app de Xbox para PC; al cierre de la noticia, Sphinx aún no aparecía en la aplicación."
+        ],
+        "en": [
+          "Xbox has announced achievement lists for three original Xbox games: Fuzion Frenzy, Crimson Skies: High Road to Revenge and The Elder Scrolls III: Morrowind, according to Pure Xbox.",
+          "In addition, MX Unleashed, Gladius and Sphinx and the Cursed Mummy join PC backwards compatibility. Owners of the Xbox versions get the PC version free through the Xbox PC app; at the time of the report, Sphinx had not yet appeared in the app."
+        ]
+      },
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/capsule_616x353.jpg",
+        "credit": "Bethesda Softworks / Steam",
+        "creditUrl": "https://store.steampowered.com/app/22320/"
+      }
+    },
+    {
+      "id": "a-wasteland-full-of-cats-bethesda-steam-dallas-pets-alive",
+      "category": "juegos",
+      "title": {
+        "es": "Bethesda lanza por sorpresa A Wasteland Full of Cats, una aventura de objetos ocultos de Fallout",
+        "en": "Bethesda surprise-releases A Wasteland Full of Cats, a Fallout hidden-object game"
+      },
+      "dek": {
+        "es": "Cuesta 8,69 € en Steam y Bethesda donará su parte de los ingresos netos a Dallas Pets Alive.",
+        "en": "It costs €8.69 on Steam and Bethesda will donate its share of net revenue to Dallas Pets Alive."
+      },
+      "why": {
+        "es": "Forma parte de World Pets, una celebración de las mascotas en Fallout 76 y Fallout Shelter.",
+        "en": "It is part of World Pets, a celebration of pets in Fallout 76 and Fallout Shelter."
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026343029/fallout-se-llena-de-gatos-bethesda-lanza-una-aventura-de-puzles-en-steam-con-fines-solidarios/"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/bethesda-publica-por-sorpresa-el-juego-cozy-a-wasteland-full-of-cats"
+        }
+      ],
+      "body": {
+        "es": [
+          "Bethesda Game Studios publicó el 9 de diciembre A Wasteland Full of Cats, un juego relajado de objetos ocultos ambientado en el universo Fallout. Está disponible en PC a través de Steam por 8,69 €, según Vandal.",
+          "Bethesda donará el 100 % de su parte de los ingresos netos a Dallas Pets Alive, organización de rescate y adopción con la que colabora desde 2015. El juego forma parte de World Pets, una iniciativa que celebra las mascotas en Fallout 76 y Fallout Shelter."
+        ],
+        "en": [
+          "Bethesda Game Studios released A Wasteland Full of Cats on December 9, a relaxed hidden-object game set in the Fallout universe. It is available on PC via Steam for €8.69, according to Vandal.",
+          "Bethesda will donate 100% of its share of net revenue to Dallas Pets Alive, a rescue and adoption group it has worked with since 2015. The game is part of World Pets, an initiative celebrating pets in Fallout 76 and Fallout Shelter."
+        ]
+      }
+    },
+    {
+      "id": "until-dawn-2-gameplay-12-diciembre-75-minutos",
+      "category": "playstation",
+      "title": {
+        "es": "Sony mostrará 75 minutos de Until Dawn 2 en directo la madrugada del 12 de diciembre",
+        "en": "Sony will show 75 minutes of Until Dawn 2 live in the early hours of December 12"
+      },
+      "dek": {
+        "es": "La emisión será en YouTube a las 4:00 hora peninsular; el juego sale solo en PS5 el 28 de enero de 2027.",
+        "en": "The YouTube stream starts at 4:00 CET; the game launches on PS5 only on January 28, 2027."
+      },
+      "why": {
+        "es": "Será la primera exhibición larga de su jugabilidad, a seis semanas del lanzamiento.",
+        "en": "It is the first extended look at its gameplay, about six weeks before launch."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2s-ps5-gameplay-reveal-will-be-livestreamed-later-this-week"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026343009/sony-dedicara-a-until-dawn-2-un-gran-evento-de-75-minutos-que-se-celebrara-esta-misma-semana/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Sony ha convocado un evento de unos 75 minutos dedicado a Until Dawn 2, con imágenes de juego inéditas y preguntas a miembros del reparto y del equipo. Empieza el viernes 11 a las 7 p. m. hora del Pacífico, es decir, a las 4:00 del sábado 12 en la España peninsular, y se emitirá por YouTube.",
+          "Según Push Square, el juego saldrá solo en PS5 el 28 de enero de 2027."
+        ],
+        "en": [
+          "Sony has scheduled a roughly 75-minute event dedicated to Until Dawn 2, with new gameplay footage and a Q&A with cast and crew. It starts Friday the 11th at 7pm Pacific, which is 4am CET on Saturday the 12th, and streams on YouTube.",
+          "According to Push Square, the game launches on PS5 only on January 28, 2027."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Street Fighter 6 supera los ocho millones de copias vendidas, según Capcom; la barrera de los siete se cruzó en junio.",
+        "en": "Street Fighter 6 has passed eight million copies sold, Capcom says; it crossed seven million in June."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/street-fighter-6-sales-top-eight-million"
+      }
+    },
+    {
+      "text": {
+        "es": "Informe: el fondo saudí PIF buscaría fusionar Electronic Arts con Savvy Games Group, según el Financial Times citado por Game Developer; no es definitivo.",
+        "en": "Report: Saudi PIF is reportedly seeking to merge Electronic Arts with Savvy Games Group, per the Financial Times via Game Developer; nothing is final."
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group"
+      }
+    },
+    {
+      "text": {
+        "es": "CD Projekt Red reitera que no habrá más expansiones de Cyberpunk 2077, aunque dijo lo mismo de The Witcher 3 antes de Songs of the Past.",
+        "en": "CD Projekt Red reiterates there will be no more Cyberpunk 2077 expansions, though it said the same about The Witcher 3 before Songs of the Past."
+      },
+      "source": {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3/"
+      }
+    },
+    {
+      "text": {
+        "es": "Fallece Hal Barwood, veterano de Lucasfilm Games que dirigió Indiana Jones and the Fate of Atlantis, a los 86 años.",
+        "en": "Hal Barwood, the Lucasfilm Games veteran who led Indiana Jones and the Fate of Atlantis, has died aged 86."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/"
+      }
+    },
+    {
+      "text": {
+        "es": "Los vales de juegos de Switch caducan a finales de enero de 2027 y no se añadirán más juegos al catálogo de vales.",
+        "en": "Switch Game Vouchers expire at the end of January 2027 and no more games will be added to the voucher catalogue."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/psa-switch-game-vouchers-expire-at-the-end-of-january-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "El DLC de Godzilla de Dave the Diver es gratis en PS Store hasta que se retire a final de mes.",
+        "en": "Dave the Diver's Godzilla DLC is free on PS Store until it is delisted at the end of the month."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/dave-the-divers-godzilla-dlc-free-before-ps5-delisting"
+      }
+    },
+    {
+      "text": {
+        "es": "Sony lanza en Japón un nuevo PS Portal con 128 GB de almacenamiento interno el 10 de diciembre.",
+        "en": "Sony launches a new PS Portal with 128GB of internal storage in Japan on December 10."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/sony-puts-128gb-of-storage-into-new-japanese-ps-portal"
+      }
+    },
+    {
+      "text": {
+        "es": "Pearl Abyss mostrará nuevo gameplay de DokeV el 16 de diciembre a las 15:00 (hora peninsular).",
+        "en": "Pearl Abyss will show new DokeV gameplay on December 16 at 15:00 CET."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026343024/el-proximo-rival-de-pokemon-de-los-creadores-de-crimson-desert-ya-tiene-fecha-para-su-proximo-gameplay/"
+      }
+    },
+    {
+      "text": {
+        "es": "The Duskbloods para Switch 2 ha sido clasificado en Brasil, tras retrasarse a 2027 en octubre.",
+        "en": "The Duskbloods for Switch 2 has been rated in Brazil after being delayed to 2027 in October."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil"
+      }
+    },
+    {
+      "text": {
+        "es": "GTA 6 es la búsqueda de videojuego en tendencia nº 1 de 2026 en Google, por delante de Pokémon Pokopia y Forza Horizon 6.",
+        "en": "GTA 6 is Google's No. 1 trending game search of 2026, ahead of Pokémon Pokopia and Forza Horizon 6."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026343012/google-revela-los-videojuegos-mas-buscados-de-2026-y-no-hay-ninguna-duda-gta-6-ostenta-el-primer-puesto-global/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Astro Bot (PS Plus Extra)",
+      "platforms": "PS5",
+      "note": {
+        "es": "15 de diciembre",
+        "en": "December 15"
+      },
+      "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+    },
+    {
+      "title": "Stranger Than Heaven",
+      "platforms": "PS5",
+      "note": {
+        "es": "15 de enero de 2027 (ya en fase gold)",
+        "en": "January 15, 2027 (now gold)"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/yakuza-devs-ambitious-stranger-than-heaven-goes-gold-ahead-of-next-months-ps5-release"
+    },
+    {
+      "title": "RollerCoaster Tycoon Wonderworks",
+      "platforms": "PC",
+      "note": {
+        "es": "21 de enero de 2027, acceso anticipado",
+        "en": "January 21, 2027, early access"
+      },
+      "url": "https://vandal.elespanol.com/noticia/2026343025/rollercoaster-tycoon-wonderworks-llegara-a-steam-como-juego-de-acceso-anticipado-en-enero/"
+    },
+    {
+      "title": "Until Dawn 2",
+      "platforms": "PS5",
+      "note": {
+        "es": "28 de enero de 2027",
+        "en": "January 28, 2027"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2s-ps5-gameplay-reveal-will-be-livestreamed-later-this-week"
+    },
+    {
+      "title": "Demi and the Fractured Dream",
+      "platforms": "Varias",
+      "note": {
+        "es": "11 de febrero de 2027",
+        "en": "February 11, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/demi-and-the-fractured-dream-launches-february-11-2027"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Rumor entre fans: aumentan los indicios, hallados en Steam, de que Persona 6 se mostraría en The Game Awards.",
+        "en": "Fan rumour: alleged clues found on Steam suggest Persona 6 may appear at The Game Awards."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/rumour-yet-more-evidence-of-persona-6s-imminent-reveal-appears"
+      }
+    },
+    {
+      "text": {
+        "es": "La comunidad especula con un problema de seguridad tras desactivar Valve el matchmaking cooperativo de Portal 2 sin dar motivo.",
+        "en": "The community suspects a security issue after Valve disabled Portal 2's co-op matchmaking without explanation."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026343022/valve-desactiva-el-matchmaking-de-portal-2-y-la-comunidad-sospecha-que-puede-deberse-a-un-problema-de-seguridad/"
+      }
+    },
+    {
+      "text": {
+        "es": "Polémica por Kill Democracy, el juego impulsado por el Gobierno de España: dudas sobre su coste y comparaciones con Plague Inc.",
+        "en": "Controversy over Kill Democracy, the game backed by Spain's government: questions over cost and comparisons to Plague Inc."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026343020/polemica-por-kill-democracy-el-videojuego-del-gobierno-de-espana-dudas-sobre-su-coste-y-acusaciones-de-plagio/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "url": "https://store.steampowered.com/app/4150720/"
+    },
+    {
+      "name": "El profesor Layton y el Nuevo Mundo a vapor",
+      "url": "https://store.steampowered.com/app/3384600/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Quadrillion Carrots",
+      "url": "https://store.steampowered.com/app/5152560/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Cyberpunk 2077: Ultimate Edition",
+      "url": "https://store.steampowered.com/app/32470/"
+    },
+    {
+      "name": "Cyberpunk 2077: Phantom Liberty",
+      "url": "https://store.steampowered.com/app/2138330/"
+    }
+  ]
+}
