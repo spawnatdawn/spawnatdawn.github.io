@@ -1,0 +1,703 @@
+{
+  "date": "2026-12-12",
+  "headline": {
+    "es": "Silksong regala su gran expansión mientras Microsoft responde al boicot de Big Walk",
+    "en": "Silksong gifts its big expansion as Microsoft answers the Big Walk boycott"
+  },
+  "intro": {
+    "es": "Sea of Sorrow supera los 250.000 jugadores simultáneos en Steam y Microsoft contesta al discurso de House House. GTA 6 pierde el 99 en Metacritic y The Duskbloods detalla sus ediciones.",
+    "en": "Sea of Sorrow tops 250,000 concurrent players on Steam and Microsoft replies to House House's speech. GTA 6 loses its 99 on Metacritic and The Duskbloods details its editions."
+  },
+  "stories": [
+    {
+      "id": "silksong-sea-of-sorrow-dlc-gratis-250000-jugadores",
+      "category": "indie",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/capsule_616x353.jpg",
+        "credit": "Team Cherry / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1030300/"
+      },
+      "title": {
+        "es": "Sea of Sorrow, la expansión gratuita de Silksong, llega con más de 250.000 jugadores simultáneos en Steam",
+        "en": "Silksong's free Sea of Sorrow expansion lands with over 250,000 concurrent players on Steam"
+      },
+      "dek": {
+        "es": "Team Cherry añade una nueva región oceánica, jefes y un nuevo emblema sin coste, en todas las plataformas.",
+        "en": "Team Cherry adds a new ocean region, bosses and a new crest at no cost, on every platform."
+      },
+      "why": {
+        "es": "Devuelve a Hollow Knight: Silksong a lo alto de las listas de Steam y llega sin coste para todos los jugadores.",
+        "en": "It sends Hollow Knight: Silksong back up the Steam charts and costs nothing for every player."
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026345058/ya-esta-disponible-sea-of-sorrow-la-gran-expansion-gratuita-de-hollow-knight-silksong-novedades-y-como-acceder/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/first-hollow-knight-silksong-dlc-sea-of-sorrow-out-now-on-ps5"
+        }
+      ],
+      "body": {
+        "es": [
+          "Team Cherry publicó el 11 de diciembre Sea of Sorrow, la primera gran expansión de Hollow Knight: Silksong, y es gratuita para todos los jugadores. Según Vandal, lleva a Hornet a Telalejana, un océano olvidado con islas, fortalezas y cuevas submarinas, e incluye un nuevo emblema, herramientas, misiones, personajes, enemigos y jefes finales, con música de Christopher Larkin.",
+          "No hace falta una descarga aparte: viene dentro de la última actualización del juego y se desbloquea a partir de la mitad del segundo acto. PC Gamer informa de que el día del parche se superaron los 250.000 jugadores simultáneos en Steam, y Push Square confirma su llegada a PS5 y PS4."
+        ],
+        "en": [
+          "Team Cherry released Sea of Sorrow, the first major expansion for Hollow Knight: Silksong, on December 11, and it is free for every player. According to Vandal, it takes Hornet to Telalejana, a forgotten ocean with islands, fortresses and underwater caves, and adds a new crest, tools, quests, characters, enemies and final bosses, with music by Christopher Larkin.",
+          "No separate download is needed: it ships inside the latest game update and unlocks past the midpoint of Act 2. PC Gamer reports more than 250,000 concurrent players on Steam on patch day, and Push Square confirms it is out on PS5 and PS4."
+        ]
+      }
+    },
+    {
+      "id": "microsoft-responde-big-walk-boicot-xbox-house-house",
+      "category": "industria",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/1280px-Building92microsoft.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/960px-Building92microsoft.jpg",
+        "credit": "Coolcaesar / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "title": {
+        "es": "Microsoft responde al boicot que Big Walk pidió en The Game Awards: «Nos tomamos en serio los derechos humanos»",
+        "en": "Microsoft answers the Xbox boycott call from Big Walk's developers: \"We take human rights seriously\""
+      },
+      "dek": {
+        "es": "La compañía dice respetar el derecho de creadores y jugadores a expresarse; House House ya retiró sus juegos de Xbox.",
+        "en": "The company says it respects creators' and players' right to express views; House House has already pulled its games from Xbox."
+      },
+      "why": {
+        "es": "La polémica llega a Microsoft en plena semana de rendición de cuentas: su directora financiera dijo que Xbox superó los 21.000 millones de dólares de ingresos en el ejercicio 2026.",
+        "en": "The row reaches Microsoft in the same week as its shareholder meeting, where its CFO put Xbox fiscal 2026 revenue above $21 billion."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/microsoft-responds-to-big-walk-devs-call-to-cancel-game-pass-and-boycott-xbox-we-take-human-rights-seriously-2001007531"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026345055/microsoft-responde-al-polemico-mensaje-del-estudio-de-big-walk-en-tga-2026-que-pidio-boicot-a-xbox-y-game-pass/"
+        },
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/microsoft-cfo-delivers-statement-on-the-future-of-xbox-at-annual-shareholders-meeting"
+        }
+      ],
+      "body": {
+        "es": [
+          "Tras el discurso de House House al recoger el premio Games for Impact por Big Walk, en el que pidió cancelar Game Pass y boicotear los juegos de Xbox, Microsoft ha respondido. Según Kotaku, que cita una declaración a Variety, un portavoz dijo: «Respetamos el derecho de creadores y jugadores a expresar sus opiniones» y «nos tomamos en serio los derechos humanos, incluido cómo se usa nuestra tecnología en todo el mundo».",
+          "La compañía añadió que, tras una investigación sobre el uso de su tecnología por el Ministerio de Defensa de Israel, detuvo algunos servicios de almacenamiento en la nube e IA y reforzó la supervisión. El estudio apoya el boicot del movimiento BDS, retiró Untitled Goose Game de Xbox y no publicará Big Walk en esa plataforma.",
+          "Por separado, en la junta de accionistas del 8 de diciembre la directora financiera, Amy Hood, habló de «afinar el enfoque» en juegos y valor para el jugador, y Satya Nadella defendió que Xbox tiene «la mejor propiedad intelectual de la industria», según Pure Xbox."
+        ],
+        "en": [
+          "After House House's Games for Impact acceptance speech for Big Walk, in which the studio urged viewers to cancel Game Pass and boycott Xbox games, Microsoft has responded. Kotaku, quoting a statement to Variety, reports a spokesperson said: \"We respect the right of creators and players to express their views\" and \"we take human rights seriously, including how our technology is used around the world.\"",
+          "The company added that, following a review of Israel's Ministry of Defense use of its technology, it stopped some cloud storage and AI services and strengthened oversight. The studio backs the BDS movement's boycott, pulled Untitled Goose Game from Xbox and will not publish Big Walk there.",
+          "Separately, at the December 8 shareholder meeting CFO Amy Hood spoke of \"sharpening our focus\" on games and player value and Satya Nadella said Xbox has \"the best IP in the industry,\" per Pure Xbox."
+        ]
+      }
+    },
+    {
+      "id": "gta-6-metacritic-98-estimacion-60-millones-copias",
+      "category": "juegos",
+      "title": {
+        "es": "GTA 6 baja a 98 en Metacritic y una analista estima 60 millones de copias vendidas",
+        "en": "GTA 6 slips to 98 on Metacritic as an analyst estimates 60 million copies sold"
+      },
+      "dek": {
+        "es": "Una crítica de 70 puntos rompe el 99 de media; la cifra de ventas no es oficial.",
+        "en": "A 70-point review breaks the 99 average; the sales figure is not official."
+      },
+      "why": {
+        "es": "Rockstar solo ha confirmado oficialmente 32,5 millones de copias el primer día, así que la cifra de 60 millones debe tomarse como una estimación externa.",
+        "en": "Rockstar has only officially confirmed 32.5 million copies on day one, so the 60 million figure should be treated as an outside estimate."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026345042/gta-6-baja-del-99-en-metacritic-y-deja-de-ser-el-juego-mejor-valorado-de-la-historia-por-un-nuevo-analisis/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-thats-fine-2001007945"
+        },
+        {
+          "name": "Vandal (ventas)",
+          "url": "https://vandal.elespanol.com/noticia/2026345057/gta-6-habria-vendido-60-millones-de-copias-y-acariciaria-el-top-10-de-los-juegos-mas-vendidos-de-la-historia/"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Grand Theft Auto VI ha bajado de 99 a 98 en Metacritic tras sumar una nueva crítica de 70 puntos (un 7 sobre 10, según Kotaku). Vandal la atribuye a Jimquisition y la sitúa como la crítica número 166 de la versión de PS5; con ello, Ocarina of Time vuelve a ser el juego mejor valorado de la historia en la web.",
+          "En el apartado comercial, Alinea Analytics estima unos 60 millones de copias desde el lanzamiento del 19 de noviembre en PS5 y Xbox Series X|S, a unos cinco millones de Skyrim y The Witcher 3. Es una estimación a partir de datos semanales de algunos mercados: la única cifra oficial de Rockstar son los 32,5 millones del primer día.",
+          "Mientras, GameSpot recuerda que el juego ya es el más premiado de la historia de The Game Awards si se suman los premios a Más Esperado de 2024 y 2025."
+        ],
+        "en": [
+          "Grand Theft Auto VI has dropped from 99 to 98 on Metacritic after picking up a new 70-point review (a 7 out of 10, per Kotaku). Vandal attributes it to Jimquisition and calls it the 166th review of the PS5 version; Ocarina of Time is once again the highest-rated game on the site.",
+          "On the commercial side, Alinea Analytics estimates roughly 60 million copies since the November 19 launch on PS5 and Xbox Series X|S, about five million short of Skyrim and The Witcher 3. It is an estimate based on weekly data from some markets: Rockstar's only official number is 32.5 million on day one.",
+          "Meanwhile GameSpot notes the game is now the most celebrated in The Game Awards history once its 2024 and 2025 Most Anticipated wins are counted."
+        ]
+      }
+    },
+    {
+      "id": "the-duskbloods-edicion-coleccionista-switch-2-limitada-189",
+      "category": "nintendo",
+      "title": {
+        "es": "The Duskbloods detalla su edición coleccionista, la Switch 2 limitada y el formato de tarjeta llave",
+        "en": "The Duskbloods details its collector's edition, limited Switch 2 and game-key card format"
+      },
+      "dek": {
+        "es": "Sale el 18 de marzo de 2027; la consola de edición limitada cuesta 519,99 dólares y no incluye el juego.",
+        "en": "It launches March 18, 2027; the limited-edition console costs $519.99 and does not include the game."
+      },
+      "why": {
+        "es": "Es otro juego publicado por Nintendo que opta por la tarjeta llave en su edición física, un formato que divide a parte del público coleccionista.",
+        "en": "It is another Nintendo-published game that uses a game-key card for its physical release, a format that divides some collectors."
+      },
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/the-duskbloods-will-be-a-game-key-card-but-at-least-the-special-edition-switch-2-looks-cool-2001007493"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026345038/confirmado-por-fromsoftware-y-nintendo-la-edicion-fisica-de-the-duskbloods-sera-una-tarjeta-llave/"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/nintendo-switch-2/the-duskbloods-detalla-los-precios-de-sus-diferentes-ediciones-en-nintendo-switch-2/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Nintendo y FromSoftware han fijado el 18 de marzo de 2027 para The Duskbloods en Switch 2. Según VGC, la Nintendo Switch 2 – The Duskbloods Limited Edition cuesta 519,99 dólares en la tienda de Nintendo de EE. UU., trae dos Joy-Con rojo sangre y no incluye el juego.",
+          "La edición coleccionista (189,99 dólares) incluye el juego en tarjeta llave, un vinilo de 12 pulgadas, un libro de arte, ocho cartas, una caja SteelBook, cuatro pins y una figura. También habrá un amiibo de Pteromus en 2027, sin fecha concreta.",
+          "Kotaku y Vandal subrayan que el formato físico será una tarjeta llave, es decir, que requiere descargar el juego. Nintenderos cita un precio de 69,99 dólares para la edición estándar."
+        ],
+        "en": [
+          "Nintendo and FromSoftware have set March 18, 2027 for The Duskbloods on Switch 2. VGC reports the Nintendo Switch 2 – The Duskbloods Limited Edition costs $519.99 on the US Nintendo Store, comes with two blood-red Joy-Con and does not include the game.",
+          "The $189.99 Collector's Edition contains the game on a game-key card, a 12-inch vinyl, an art book, eight art cards, a SteelBook case, four pins and a figurine. A Pteromus amiibo will follow in 2027, with no date yet.",
+          "Kotaku and Vandal stress that the physical release is a game-key card, meaning the game must be downloaded. Nintenderos cites $69.99 for the standard edition."
+        ]
+      }
+    },
+    {
+      "id": "final-fantasy-vii-revelation-8-abril-2027-250-gb-pc",
+      "category": "pc",
+      "title": {
+        "es": "Final Fantasy VII Revelation saldrá el 8 de abril de 2027 y pedirá 250 GB o más en PC",
+        "en": "Final Fantasy VII Revelation arrives April 8, 2027 and asks for 250 GB or more on PC"
+      },
+      "dek": {
+        "es": "Square Enix publica los requisitos oficiales: SSD obligatorio y más espacio que GTA 6.",
+        "en": "Square Enix publishes official requirements: an SSD is mandatory and it needs more space than GTA 6."
+      },
+      "why": {
+        "es": "El episodio final de la trilogía será de los juegos más pesados del mercado; conviene liberar espacio antes de la preventa.",
+        "en": "The trilogy's final chapter will be one of the heaviest games around, so plan your storage before pre-ordering."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/final-fantasy-7-revelation-will-demand-250-gb-or-more-of-your-ssd-2001007916"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026345045/cuanto-ocupa-final-fantasy-vii-revelation-su-enorme-tamano-supera-el-mundo-de-gta-6/"
+        },
+        {
+          "name": "Vandal (requisitos)",
+          "url": "https://vandal.elespanol.com/noticia/2026345036/podra-tu-pc-con-final-fantasy-vii-revelation-square-enix-confirma-sus-requisitos-oficiales/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Square Enix ha confirmado que Final Fantasy VII Revelation llegará el 8 de abril de 2027 a PS5, Xbox, Switch 2 y PC. Con el último tráiler de The Game Awards se publicaron los requisitos de PC, que indican «250 GB o más» de espacio libre y exigen SSD, según Kotaku.",
+          "Kotaku apunta que esa cifra supera los unos 215 GB que ocupa GTA 6 en PS5 y Xbox. Vandal recoge los requisitos mínimos, recomendados y «ultra» en su propia nota."
+        ],
+        "en": [
+          "Square Enix has confirmed Final Fantasy VII Revelation will launch April 8, 2027 on PS5, Xbox, Switch 2 and PC. Alongside the latest Game Awards trailer, the PC requirements were published, listing \"250 GB or more\" of free space and requiring an SSD, per Kotaku.",
+          "Kotaku notes that exceeds the roughly 215 GB GTA 6 takes on PS5 and Xbox. Vandal covers the minimum, recommended and \"ultra\" specs in its own piece."
+        ]
+      }
+    },
+    {
+      "id": "shinji-mikami-unbound-tres-juegos-project-sanguis",
+      "category": "juegos",
+      "title": {
+        "es": "Shinji Mikami presenta tres juegos de su estudio Unbound, respaldado por Shift Up",
+        "en": "Shinji Mikami unveils three games from his studio Unbound, backed by Shift Up"
+      },
+      "dek": {
+        "es": "Project Sanguis, Codename: Rain y Lufona: Lior's Nocturne; solo el último tiene año: 2027.",
+        "en": "Project Sanguis, Codename: Rain and Lufona: Lior's Nocturne; only the last has a year: 2027."
+      },
+      "why": {
+        "es": "Es el primer gran regreso de Mikami desde que dejó Tango Gameworks en 2023, ahora con el apoyo de los creadores de Stellar Blade.",
+        "en": "It is Mikami's first big comeback since leaving Tango Gameworks in 2023, now backed by the makers of Stellar Blade."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026345044/shinji-mikami-el-creador-de-resident-evil-vuelve-por-todo-lo-alto-y-presenta-tres-nuevos-videojuegos/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/project-sanguis/noticias/creador-resident-evil-presenta-su-nuevo-juego-terror-regalo-anuncia-dos-juegos-a-autores-stellar-blade"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/project-sanguis-es-el-nuevo-juego-de-shinji-mikami"
+        }
+      ],
+      "body": {
+        "es": [
+          "Shinji Mikami subió al escenario de The Game Awards 2026 para presentar los tres primeros proyectos de Unbound, su estudio, que Shift Up (Stellar Blade) adquirió en abril. Según Vandal, el primero es Project Sanguis, un juego de terror dirigido por él, en desarrollo temprano y sin plataformas ni fecha.",
+          "Les acompañan Codename: Rain, una aventura de terror y puzles dirigida por Alessandro Silvestri, y Lufona: Lior's Nocturne, una aventura de acción y puzles en 3D dirigida por Sosuke Honda, prevista para 2027 en PS5, Xbox Series, Switch 2 y PC."
+        ],
+        "en": [
+          "Shinji Mikami took the stage at The Game Awards 2026 to present the first three projects from Unbound, his studio, which Shift Up (Stellar Blade) acquired in April. Vandal reports the first is Project Sanguis, a horror game he directs, in early development with no platforms or date.",
+          "It is joined by Codename: Rain, a horror-puzzle adventure directed by Alessandro Silvestri, and Lufona: Lior's Nocturne, a 3D action-puzzle adventure directed by Sosuke Honda, slated for 2027 on PS5, Xbox Series, Switch 2 and PC."
+        ]
+      }
+    },
+    {
+      "id": "tales-of-the-abyss-reprise-remake-reaccion-fans",
+      "category": "juegos",
+      "title": {
+        "es": "Tales of the Abyss Reprise divide a los fans por su combate en solitario y el rediseño artístico",
+        "en": "Tales of the Abyss Reprise divides fans over solo combat and its art redesign"
+      },
+      "dek": {
+        "es": "El remake anunciado en The Game Awards llegará en 2027 e incluye cambios profundos respecto al original.",
+        "en": "The remake announced at The Game Awards arrives in 2027 and changes a lot from the original."
+      },
+      "why": {
+        "es": "Push Square recuerda que Abyss es una de las entregas más respetadas de la saga, sobre todo entre los fans veteranos.",
+        "en": "Push Square notes Abyss is one of the most respected Tales games, especially among hardcore fans."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026345041/lords-of-the-fallen-2-confirma-su-fecha-de-lanzamiento-con-un-nuevo-trailer-y-anuncia-su-primera-expansion/"
+        },
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/10/how-the-umbral-grapple-is-evolving-combat-for-lords-of-the-fallen-ii/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Bandai Namco anunció en The Game Awards Tales of the Abyss Reprise, un remake completo del clásico de rol. Push Square cuenta que, a partir de entrevistas del productor Yuki Ishikawa recogidas por Inven Global, el sistema de combate se ha sustituido por completo: se controla solo a Luke y los aliados entran uno a uno como apoyo.",
+          "Los personajes tienen un diseño más suave y moderno, la progresión pasa a árboles de habilidades y el mapamundi desaparece a favor de un recorrido más lineal. Según el medio, parte de las críticas es exagerada y otros fans prefieren esperar. Saldrá en 2027, con PS5 y Switch 2 listadas."
+        ],
+        "en": [
+          "Bandai Namco announced Tales of the Abyss Reprise, a full remake of the RPG classic, at The Game Awards. Push Square reports, citing producer Yuki Ishikawa interviews relayed by Inven Global, that the combat system has been replaced entirely: you control only Luke and allies join one at a time for support.",
+          "Characters get a softer, more modern look, progression moves to skill trees and the world map is replaced by a more linear journey. The outlet says some of the criticism is overblown and other fans are waiting to judge. It launches in 2027, with PS5 and Switch 2 listed."
+        ]
+      }
+    },
+    {
+      "id": "lords-of-the-fallen-ii-29-abril-2027-umbral-grapple",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/6e300b19df2d25ee2435c848dca5da277ce7ebff/ss_6e300b19df2d25ee2435c848dca5da277ce7ebff.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/a34e3c4d4088e71c7d2cdc5445dc950abd2521db/header.jpg",
+        "credit": "CI Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4767480/"
+      },
+      "title": {
+        "es": "Lords of the Fallen II ya tiene fecha: 29 de abril de 2027",
+        "en": "Lords of the Fallen II gets a date: April 29, 2027"
+      },
+      "dek": {
+        "es": "CI Games lo lanzará en PS5, Xbox Series, Switch 2 y PC, con una expansión en la edición Ultimate.",
+        "en": "CI Games will launch it on PS5, Xbox Series, Switch 2 and PC, with an expansion in the Ultimate edition."
+      },
+      "why": {
+        "es": "Es la primera fecha concreta de la secuela, con reservas ya abiertas en la tienda de Xbox.",
+        "en": "It is the first firm date for the sequel, with pre-orders already open on the Xbox Store."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/back-4-blood-2-is-official-with-a-ps5-release-in-may-2027"
+        },
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/app/2411680/"
+        }
+      ],
+      "body": {
+        "es": [
+          "CI Games aprovechó The Game Awards para fijar el 29 de abril de 2027 como fecha de Lords of the Fallen II, con un tráiler de jugabilidad. Vandal sitúa el lanzamiento en PS5, Xbox Series, Switch 2 y PC y cita una campaña de entre 35 y 40 horas; ya hay reserva en la tienda de Xbox.",
+          "Xbox Wire detalla el Umbral Grapple, una herramienta que acorta distancias, persigue a enemigos esquivos o arrastra a los pequeños, nacida de un fallo que el estudio decidió conservar. La edición Ultimate incluirá una expansión con nuevo bioma, misiones y jefes."
+        ],
+        "en": [
+          "CI Games used The Game Awards to set April 29, 2027 as the release date for Lords of the Fallen II, with a gameplay trailer. Vandal lists PS5, Xbox Series, Switch 2 and PC and cites a 35–40 hour campaign; pre-orders are open on the Xbox Store.",
+          "Xbox Wire details the Umbral Grapple, a tool that closes gaps, chases elusive foes or drags smaller enemies in, born from a bug the studio chose to keep. The Ultimate Edition includes an expansion with a new biome, quests and bosses."
+        ]
+      }
+    },
+    {
+      "id": "back-4-blood-2-27-mayo-2027-turtle-rock",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411680/70e4a511fa9487c50e94fe4c9bd1f86462ac7f80/ss_70e4a511fa9487c50e94fe4c9bd1f86462ac7f80.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411680/6ba12a972d1cba6c548321d53b4ca29acec4180b/header.jpg",
+        "credit": "Turtle Rock Studios / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2411680/"
+      },
+      "title": {
+        "es": "Back 4 Blood 2 es oficial: Turtle Rock lo lanzará el 27 de mayo de 2027",
+        "en": "Back 4 Blood 2 is official: Turtle Rock sets May 27, 2027"
+      },
+      "dek": {
+        "es": "La secuela del shooter cooperativo transcurre 15 años después y deja crear personaje propio.",
+        "en": "The co-op shooter sequel is set 15 years later and lets you build your own character."
+      },
+      "why": {
+        "es": "Turtle Rock replantea la fórmula con personajes personalizables tras las críticas a la primera entrega.",
+        "en": "Turtle Rock rethinks the formula with customizable characters after the first game's criticism."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/back-4-blood-2-is-official-with-a-ps5-release-in-may-2027"
+        },
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/app/2411680/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Push Square informa de que Back 4 Blood 2 saldrá el 27 de mayo de 2027, con PS5 mencionada en su cobertura. La historia se sitúa 15 años después del original y recorre las Tierras Baldías del Oeste, los Foreverglades y el Norte Helado.",
+          "En lugar de elegir personajes predefinidos, se crea el propio y se personaliza el equipo; se puede jugar en solitario o en cooperativo online de hasta cuatro. Habrá modificadores de misión y un medidor de corrupción, una beta cerrada con registro web y contenido posterior ya confirmado. El juego tiene ya ficha en Steam."
+        ],
+        "en": [
+          "Push Square reports Back 4 Blood 2 launches May 27, 2027, with PS5 named in its coverage. The story is set 15 years after the original and spans the Western Wastes, the Foreverglades and the Frozen North.",
+          "Instead of picking preset characters you create your own and customize your loadout; you can play solo or in up-to-four-player online co-op. Mission modifiers and a Corruption Meter add challenge, a closed beta has web sign-ups and post-launch content is already confirmed. The game already has a Steam page."
+        ]
+      }
+    },
+    {
+      "id": "cyberpunk-night-city-stories-netflix-2027-keanu-reeves",
+      "category": "adaptaciones",
+      "title": {
+        "es": "Cyberpunk: Night City Stories, la antología animada de Netflix, llegará en 2027 con Keanu Reeves",
+        "en": "Cyberpunk: Night City Stories, Netflix's animated anthology, arrives in 2027 with Keanu Reeves"
+      },
+      "dek": {
+        "es": "Ocho episodios de siete estudios; Reeves retoma a Johnny Silverhand en un episodio previo al juego.",
+        "en": "Eight episodes from seven studios; Reeves returns as Johnny Silverhand in an episode set before the game."
+      },
+      "why": {
+        "es": "CD Projekt amplía el universo de Cyberpunk en televisión mientras reitera que no habrá más expansiones del juego.",
+        "en": "CD Projekt keeps growing the Cyberpunk universe on TV while saying no more game expansions are planned."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/cyberpunk-night-city-stories-animated-anthology-series-announced"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix/"
+        }
+      ],
+      "body": {
+        "es": [
+          "CD Projekt RED anunció en The Game Awards Cyberpunk: Night City Stories, una serie antológica animada de ocho episodios para Netflix prevista para 2027, según Gematsu. Cada episodio se ambienta en el mundo de Cyberpunk 2077 y los realizan siete estudios, entre ellos Passion Pictures (dos episodios), The Line y Bobbypills.",
+          "Bartosz Sztybor, que ya estuvo en Cyberpunk: Edgerunners 2, es el showrunner. Keanu Reeves vuelve como Johnny Silverhand en «The Pen & The Sword», un episodio anterior al juego en el que recorre Night City con su banda SAMURAI."
+        ],
+        "en": [
+          "CD Projekt RED announced Cyberpunk: Night City Stories at The Game Awards, an eight-episode animated anthology for Netflix due in 2027, per Gematsu. Each episode is set in the Cyberpunk 2077 world and seven studios are involved, including Passion Pictures (two episodes), The Line and Bobbypills.",
+          "Bartosz Sztybor, previously on Cyberpunk: Edgerunners 2, is showrunner. Keanu Reeves returns as Johnny Silverhand in \"The Pen & The Sword,\" an episode set before the game in which he tours Night City with his band SAMURAI."
+        ]
+      }
+    },
+    {
+      "id": "kotor-remake-game-pass-dia-uno-error-saber-willits",
+      "category": "xbox",
+      "title": {
+        "es": "Saber: no hay acuerdo de Game Pass el primer día para el remake de KOTOR; la mención fue «un error»",
+        "en": "Saber: no day-one Game Pass deal for the KOTOR remake; the mention was \"a mistake\""
+      },
+      "dek": {
+        "es": "Tim Willits dice que no se ha firmado nada y que el juego no tiene fecha de lanzamiento.",
+        "en": "Tim Willits says nothing has been signed and the game has no release date."
+      },
+      "why": {
+        "es": "Aclara el rumor de ayer: la presencia de Game Pass en un tráiler de la Xbox Store no era un anuncio.",
+        "en": "It settles yesterday's rumor: the Game Pass mention in a trailer on the Xbox Store was not an announcement."
+      },
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-dev-explains-why-xbox-game-pass-mention-was-removed"
+        },
+        {
+          "name": "Pure Xbox (reveal)",
+          "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-gets-re-revealed-but-xbox-game-pass-leak-was-a-mistake"
+        }
+      ],
+      "body": {
+        "es": [
+          "Un tráiler que apareció en la Xbox Store antes de la presentación terminaba diciendo que Star Wars: Knights of the Old Republic Remake llegaría a Xbox Game Pass. La versión mostrada en The Game Awards y la resubida a la tienda ya no incluían esa mención.",
+          "Tim Willits, director creativo de Saber Interactive, dijo según Pure Xbox que se trató de «probablemente un error honesto» y que «no hemos anunciado fecha de lanzamiento ni hemos firmado ningún acuerdo de Game Pass el primer día todavía»."
+        ],
+        "en": [
+          "A trailer that appeared on the Xbox Store ahead of the reveal ended by saying Star Wars: Knights of the Old Republic Remake would come to Xbox Game Pass. The version shown at The Game Awards and the re-uploaded store one dropped that mention.",
+          "Saber Interactive CCO Tim Willits said, per Pure Xbox, it was \"probably just an honest mistake\" and that \"we have not announced a release date, and we have not signed any Xbox Game Pass Day One deals yet.\""
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Sony PS Plus Premium recibe el 15 de diciembre el Ratchet & Clank de PS2 emulado para PS5 y PS4, con un ajuste de jugabilidad sorpresa.",
+        "en": "The PS2 Ratchet & Clank arrives on PS5 and PS4 via PS Plus Premium on December 15, with a surprise gameplay tweak."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/ps-plus-version-of-ratchet-and-clank-adding-suprise-gameplay-tweak-on-ps5-ps4"
+      }
+    },
+    {
+      "text": {
+        "es": "Capcom presentará el Mega Man Anniversary Special el 16 de diciembre; la fecha de Mega Man: Dual Override llegará en esa emisión.",
+        "en": "Capcom will host the Mega Man Anniversary Special on December 16; the Mega Man: Dual Override release date is due in that broadcast."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-release-date-coming-next-week-in-new-presentation"
+      }
+    },
+    {
+      "text": {
+        "es": "Witchfire, tras más de tres años en acceso anticipado, saldrá en febrero.",
+        "en": "Witchfire, after more than three years in early access, launches in February."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/"
+      }
+    },
+    {
+      "text": {
+        "es": "Unreal Engine 5.9 ya está disponible con herramientas de IA generativa experimentales y soporte para ejecutar juegos en navegadores.",
+        "en": "Unreal Engine 5.9 is out with experimental generative AI tools and support for running games in web browsers."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/"
+      }
+    },
+    {
+      "text": {
+        "es": "The Game Awards 2026 alcanzó un máximo de 5,4 millones de espectadores simultáneos, un nuevo récord, según Nintenderos.",
+        "en": "The Game Awards 2026 peaked at 5.4 million concurrent viewers, a new record, according to Nintenderos."
+      },
+      "source": {
+        "name": "Nintenderos",
+        "url": "https://www.nintenderos.com/2026/12/los-game-awards-2026-baten-record-de-audiencia/"
+      }
+    },
+    {
+      "text": {
+        "es": "Wandering Sword se retrasa al 18 de marzo de 2027 en PS5, Xbox Series, Switch 2 y Switch.",
+        "en": "Wandering Sword slips to March 18, 2027 on PS5, Xbox Series, Switch 2 and Switch."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/wandering-sword-for-ps5-xbox-series-switch-2-and-switch-delayed-to-march-18-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "Fnatic confirma que datos personales de fans fueron robados en un ciberataque reciente.",
+        "en": "Fnatic confirms fans' personal data was stolen in a recent cyberattack."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/fnatic-cyberattack-data-stolen-users/"
+      }
+    },
+    {
+      "text": {
+        "es": "Kronovi, campeón de la primera temporada de la RLCS, es el primer miembro del Salón de la Fama de Rocket League.",
+        "en": "Kronovi, RLCS Season 1 world champion, is the first inductee into the Rocket League Hall of Fame."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/kronovi-named-first-inductee-rocket-league-hall-of-fame/"
+      }
+    },
+    {
+      "text": {
+        "es": "Resident Evil Fragments será una antología anime de varios estudios y directores, con MAPPA entre los implicados.",
+        "en": "Resident Evil Fragments is an anime anthology from several studios and directors, with MAPPA among them."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/resident-evil-fragments-is-an-anthology-anime-from-different-studios-and-directors"
+      }
+    },
+    {
+      "text": {
+        "es": "Capcom anuncia Dead Rising: Wreckoning para 2028, el primer Dead Rising en diez años, según PC Gamer.",
+        "en": "Capcom announces Dead Rising: Wreckoning for 2028, the first Dead Rising in ten years, per PC Gamer."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Hollow Knight: Silksong – Sea of Sorrow",
+      "platforms": "PC, PS5, PS4, Xbox, Switch, Switch 2",
+      "note": {
+        "es": "Ya disponible (11 de diciembre)",
+        "en": "Out now (December 11)"
+      },
+      "url": "https://vandal.elespanol.com/noticia/2026345058/ya-esta-disponible-sea-of-sorrow-la-gran-expansion-gratuita-de-hollow-knight-silksong-novedades-y-como-acceder/"
+    },
+    {
+      "title": "Silver Palace",
+      "platforms": "PS5",
+      "note": {
+        "es": "14 de diciembre",
+        "en": "December 14"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/detective-rpg-silver-palace-can-be-pre-loaded-now-on-ps5-launches-next-week"
+    },
+    {
+      "title": "Ratchet & Clank (PS2, PS Plus Premium)",
+      "platforms": "PS5, PS4",
+      "note": {
+        "es": "15 de diciembre",
+        "en": "December 15"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/ps-plus-version-of-ratchet-and-clank-adding-suprise-gameplay-tweak-on-ps5-ps4"
+    },
+    {
+      "title": "Wuthering Waves 4.0",
+      "platforms": "Multiplataforma",
+      "note": {
+        "es": "22 de diciembre",
+        "en": "December 22"
+      },
+      "url": "https://www.gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22"
+    },
+    {
+      "title": "Honkai: Star Rail 4.8",
+      "platforms": "Multiplataforma",
+      "note": {
+        "es": "23 de diciembre",
+        "en": "December 23"
+      },
+      "url": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23"
+    },
+    {
+      "title": "Vivid World",
+      "platforms": "Switch 2, Switch",
+      "note": {
+        "es": "28 de diciembre (Occidente)",
+        "en": "December 28 (West)"
+      },
+      "url": "https://www.gematsu.com/2026/12/vivid-world-coming-to-switch-2-and-switch-on-december-24-in-japan-and-asia-december-28-in-the-west"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Microsoft responde al boicot pedido por House House: «Nos tomamos en serio los derechos humanos».",
+        "en": "Microsoft answers House House's boycott call: \"We take human rights seriously.\""
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/microsoft-responds-to-big-walk-devs-call-to-cancel-game-pass-and-boycott-xbox-we-take-human-rights-seriously-2001007531"
+      }
+    },
+    {
+      "text": {
+        "es": "Los fans de Tales of the Abyss critican el combate en solitario y el rediseño del remake Reprise.",
+        "en": "Tales of the Abyss fans criticize the remake's solo combat and redesign."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/the-fan-reaction-to-tales-of-the-abyss-reprise-has-been-absolutely-brutal"
+      }
+    },
+    {
+      "text": {
+        "es": "GTA 6 pierde el 99 en Metacritic por una crítica de 70 y reabre el debate sobre las notas.",
+        "en": "GTA 6 loses its 99 on Metacritic over a 70 review, reopening the debate over scores."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-thats-fine-2001007945"
+      }
+    },
+    {
+      "text": {
+        "es": "La edición física de The Duskbloods en tarjeta llave decepciona a parte de los coleccionistas.",
+        "en": "The Duskbloods' game-key card physical edition disappoints some collectors."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/the-duskbloods-will-be-a-game-key-card-but-at-least-the-special-edition-switch-2-looks-cool-2001007493"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890/"
+    },
+    {
+      "name": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200/"
+    },
+    {
+      "name": "BioShock: Legacy Collection",
+      "url": "https://store.steampowered.com/app/1417/"
+    },
+    {
+      "name": "Spyro™ Reignited Trilogy",
+      "url": "https://store.steampowered.com/app/996580/"
+    },
+    {
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "url": "https://store.steampowered.com/app/4150720/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "BioShock Infinite: Legacy Edition",
+      "url": "https://store.steampowered.com/app/8870/"
+    }
+  ]
+}
