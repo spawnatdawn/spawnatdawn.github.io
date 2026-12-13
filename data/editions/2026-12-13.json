@@ -1,0 +1,602 @@
+{
+  "date": "2026-12-13",
+  "headline": {
+    "es": "Witcher 4 llega al millón de deseados mientras Xbox mide el ánimo de su plantilla",
+    "en": "Witcher 4 hits a million wishlists as Xbox's staff morale gets measured"
+  },
+  "intro": {
+    "es": "The Witcher 4 supera el millón de deseados tras el tráiler con Lady Gaga, Halo recupera Firefight y una encuesta filtrada apunta a menor confianza en la dirección de Xbox.",
+    "en": "The Witcher 4 passes a million wishlists after the Lady Gaga trailer, Halo brings back Firefight and a leaked survey points to lower confidence in Xbox leadership."
+  },
+  "stories": [
+    {
+      "id": "witcher-4-un-millon-wishlists-lady-gaga-aurelia",
+      "category": "juegos",
+      "title": {
+        "es": "The Witcher 4 supera el millón de deseados en menos de 24 horas tras el tráiler con Lady Gaga",
+        "en": "The Witcher 4 passes 1 million wishlists in under 24 hours after the Lady Gaga trailer"
+      },
+      "dek": {
+        "es": "CD Projekt Red confirma la cifra y Gaga dará voz y rostro a Aurelia, una reina vampira.",
+        "en": "CD Projekt Red confirms the figure, and Gaga will lend her voice and likeness to Aurelia, a Vampire Queen."
+      },
+      "why": {
+        "es": "Es una señal temprana de interés para un juego del que aún no se ha confirmado plataformas ni fecha en las fuentes consultadas.",
+        "en": "It is an early sign of interest for a game whose platforms and date the sources we checked do not confirm."
+      },
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/"
+        }
+      ],
+      "body": {
+        "es": [
+          "CD Projekt Red anunció que The Witcher 4 ha superado el millón de deseados «en menos de 24 horas», un hito alcanzado tras el tráiler de The Game Awards 2026, según Insider Gaming. Al final de ese tráiler apareció Lady Gaga, que interpretará a una reina vampira llamada Aurelia con su voz y su imagen.",
+          "PC Gamer recoge que el equipo se inspira en Cyberpunk 2077 en la creación de personaje y las escenas interactivas, y que se podrá jugar a Ciri de formas bastante distintas. Insider Gaming añade que Variety publicará más detalles el lunes 14 de diciembre."
+        ],
+        "en": [
+          "CD Projekt Red announced The Witcher 4 has passed 1 million wishlists \"in under 24 hours,\" a milestone reached after its Game Awards 2026 trailer, per Insider Gaming. Lady Gaga appeared at the end of that trailer and will play a Vampire Queen named Aurelia, with her voice and likeness in the game.",
+          "PC Gamer reports the team is taking cues from Cyberpunk 2077 for character building and interactive cutscenes, and that players will be able to play Ciri in quite different ways. Insider Gaming adds that Variety will publish more details on Monday, December 14."
+        ]
+      }
+    },
+    {
+      "id": "halo-campaign-evolved-firefight-actualizacion-gratuita-15-diciembre",
+      "category": "xbox",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/header.jpg",
+        "credit": "Xbox Game Studios / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2806050/"
+      },
+      "title": {
+        "es": "Halo: Campaign Evolved recupera Firefight con una gran actualización gratuita el 15 de diciembre",
+        "en": "Halo: Campaign Evolved brings back Firefight in a big free update on December 15"
+      },
+      "dek": {
+        "es": "Diez mapas cooperativos, variantes de modo, desafíos, progresión y cosmética, en PS5 y el resto de plataformas.",
+        "en": "Ten co-op maps, mode variants, challenges, progression and cosmetics, on PS5 and the other platforms."
+      },
+      "why": {
+        "es": "Push Square la presenta como el último gran añadido de Halo Studios antes de que la saga pase a otro estudio de Activision.",
+        "en": "Push Square frames it as Halo Studios' last big addition before the franchise moves to another Activision-umbrella studio."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update"
+        },
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Halo Studios añadirá el modo Firefight a Halo: Campaign Evolved el 15 de diciembre en una actualización gratuita. Según Push Square incluye diez mapas cooperativos, varias variantes de modo, desafíos, progresión y cosméticos. El equipo lo explica en un episodio del podcast oficial de Xbox publicado en Xbox Wire.",
+          "Push Square recuerda que el remake se vendió con discreción en PS5 y que la franquicia ha pasado a manos de un nuevo estudio bajo el paraguas de Activision, por lo que lo presenta como un último gran añadido."
+        ],
+        "en": [
+          "Halo Studios will add Firefight to Halo: Campaign Evolved on December 15 in a free update. Push Square says it includes ten co-op maps, several mode variants, challenges, progression and cosmetics. The team discusses it in an Official XBOX Podcast episode posted on Xbox Wire.",
+          "Push Square notes the remake sold quietly on PS5 and that the franchise has moved to a new studio under the Activision umbrella, so it frames this as a last big addition."
+        ]
+      }
+    },
+    {
+      "id": "encuesta-interna-xbox-confianza-liderazgo-53-filtrada",
+      "category": "xbox",
+      "title": {
+        "es": "Una encuesta interna filtrada refleja que los empleados de Xbox confían menos en la dirección",
+        "en": "A leaked internal survey suggests Xbox employees are losing confidence in leadership"
+      },
+      "dek": {
+        "es": "La confianza en el liderazgo se queda en 53 sobre 100 y el sentimiento de pertenencia en 47.",
+        "en": "Confidence in leadership sits at 53 out of 100 and sense of belonging at 47."
+      },
+      "why": {
+        "es": "Se suma a un año de despidos y de cambios en la cúpula de Xbox; los datos proceden de una filtración y Microsoft no los ha comentado, según Kotaku.",
+        "en": "It follows a year of layoffs and leadership changes at Xbox; the data comes from a leak and Microsoft has not commented, per Kotaku."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/leaked-internal-survey-suggests-xbox-staff-are-losing-confidence-with-leadership-2001008168"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Kotaku informa de que Vertical Slice ha obtenido los últimos resultados de la encuesta semestral de Microsoft a la plantilla de Xbox, con puntuaciones de 0 a 100. El indicador «Xbox está prosperando» es 72 (tres puntos menos), la confianza en el liderazgo 53, con descenso continuado, y la pertenencia 47. La participación fue del 69 %, frente al 74 % anterior.",
+          "La confianza en la marca sigue siendo alta. Kotaku sitúa el contexto en Asha Sharma como CEO de Xbox y Matt Booty como director creativo desde febrero, y en unos despidos en 2026 que califica de los más duros en años. Los datos son una filtración sin confirmar por Microsoft."
+        ],
+        "en": [
+          "Kotaku reports that Vertical Slice obtained the latest results of Microsoft's twice-yearly Xbox staff survey, scored 0 to 100. \"Thriving at Xbox\" is 72 (down three points), confidence in leadership is 53 and still declining, and belonging is 47. Participation was 69%, down from 74%.",
+          "Confidence in the brand remains strong. Kotaku sets the context as Asha Sharma becoming Xbox CEO and Matt Booty CCO in February, and 2026 layoffs it calls the most severe in years. The figures are a leak not confirmed by Microsoft."
+        ]
+      }
+    },
+    {
+      "id": "007-first-light-dlc-gratis-you-only-live-once-cinco-millones",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg",
+        "credit": "IO Interactive A/S / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3768760/"
+      },
+      "title": {
+        "es": "007 First Light supera los cinco millones de copias y recibe el DLC gratuito «You Only Live Once»",
+        "en": "007 First Light passes five million copies and gets the free \"You Only Live Once\" DLC"
+      },
+      "dek": {
+        "es": "IO Interactive suma dos modos, un gadget y aspectos; la misión «00» de Doja Cat llega en febrero de 2027.",
+        "en": "IO Interactive adds two modes, a gadget and skins; the Doja Cat \"00\" mission follows in February 2027."
+      },
+      "why": {
+        "es": "Confirma que el juego sigue recibiendo contenido meses después de salir, y Switch 2 recibirá su versión el 18 de marzo de 2027.",
+        "en": "It shows the game is still getting content months after launch, and the Switch 2 version arrives on March 18, 2027."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
+        }
+      ],
+      "body": {
+        "es": [
+          "IO Interactive anunció que 007 First Light ha vendido más de cinco millones de copias en todo el mundo. Según Nintendo Life, la actualización gratuita «You Only Live Once» ya está disponible y añade dos modos de juego, el gadget G2 Glasses y aspectos de armas y trajes en TacSim.",
+          "La primera misión «00», «Crown of the Aleph», con la artista Doja Cat, llegará en febrero de 2027. La versión de Switch 2 saldrá el 18 de marzo de 2027 a 69,99 dólares en EE. UU. y 59,99 libras en Europa."
+        ],
+        "en": [
+          "IO Interactive announced 007 First Light has sold more than five million copies worldwide. Per Nintendo Life, the free \"You Only Live Once\" update is out now and adds two game modes, the G2 Glasses gadget and weapon and outfit skins in TacSim.",
+          "The first \"00\" mission, \"Crown of the Aleph,\" featuring musician Doja Cat, arrives in February 2027. The Switch 2 version launches March 18, 2027 at $69.99 in the US and £59.99 in Europe."
+        ]
+      }
+    },
+    {
+      "id": "injustice-3-27-abril-2027-plantilla-confirmada",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4266320/27ed8ef8e5dd1aca73fd737a9f7f3a73d7d6b5b1/header.jpg",
+        "credit": "Warner Bros. Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4266320/"
+      },
+      "title": {
+        "es": "Injustice 3 sale el 27 de abril de 2027 con once luchadores confirmados",
+        "en": "Injustice 3 launches April 27, 2027 with eleven confirmed fighters"
+      },
+      "dek": {
+        "es": "NetherRealm confirma plantilla inicial y un pack de siete personajes de pago; el resto son filtraciones.",
+        "en": "NetherRealm confirms an initial roster and a seven-character paid pack; the rest is leaks."
+      },
+      "why": {
+        "es": "Llega tras una filtración y suma a Switch 2 y PS5 desde el primer día, a 69,99 dólares.",
+        "en": "It follows a leak and launches on Switch 2 and PS5 from day one, at $69.99."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed"
+        },
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/app/4266320/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Tras una filtración, Ed Boon y NetherRealm anunciaron Injustice 3 para abril de 2027. Nintendo Life da el 27 de abril, con Switch 2 y PS5 entre las plataformas y un precio de 69,99 dólares.",
+          "La plantilla confirmada son Batman, Batwoman, Beast Boy, Harley Quinn (bono de reserva), John Constantine, Linterna Verde, Killer Croc, Plastic Man, Static, Supergirl y Superman. Se prevé al menos un pack con siete luchadores de pago aún sin desvelar. Los nombres que circulan, como Wonder Woman o Flash, proceden de una supuesta filtración y no están confirmados."
+        ],
+        "en": [
+          "Following a leak, Ed Boon and NetherRealm announced Injustice 3 for April 2027. Nintendo Life lists April 27, with Switch 2 and PS5 among the platforms and a $69.99 price.",
+          "The confirmed roster is Batman, Batwoman, Beast Boy, Harley Quinn (pre-order bonus), John Constantine, Green Lantern, Killer Croc, Plastic Man, Static, Supergirl and Superman. At least one Fighter Pack with seven paid characters is planned, still unrevealed. Names going around, such as Wonder Woman or The Flash, come from a supposed leak and are unconfirmed."
+        ]
+      }
+    },
+    {
+      "id": "until-dawn-2-28-enero-2027-demo-alamo-drafthouse",
+      "category": "playstation",
+      "title": {
+        "es": "Until Dawn 2 enseña jugabilidad en directo y fija el 28 de enero de 2027 como fecha en PS5",
+        "en": "Until Dawn 2 shows live gameplay and is listed for January 28, 2027 on PS5"
+      },
+      "dek": {
+        "es": "Firesprite lo desarrolla y AdHoc, el estudio de Dispatch, ha coescrito el guion; el reparto participó en la demo.",
+        "en": "Firesprite develops it and Dispatch developer AdHoc co-wrote the script; the cast joined the demo."
+      },
+      "why": {
+        "es": "La secuela apuesta por las decisiones entre personajes y las relaciones, la seña de identidad del original de 2015.",
+        "en": "The sequel leans on choices and relationships between characters, the hallmark of the original."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-looks-like-an-absolutely-essential-ps5-exclusive-in-new-gameplay"
+        }
+      ],
+      "body": {
+        "es": [
+          "Sony mostró una demo en directo de Until Dawn 2 desde un cine Alamo Drafthouse, con comentarios y participación del reparto. Push Square sitúa el lanzamiento el 28 de enero de 2027 en exclusiva para PS5; Firesprite lo desarrolla y AdHoc, responsable de Dispatch, ha coescrito el guion.",
+          "La historia sigue a un grupo de influencers que cazan fantasmas y logran su gran oportunidad con una cadena de televisión. La demo se centró en las relaciones: la aventura de Cameron (Tanner Buchanan) con Anna (Janina Gavankar), que se descubre ante su marido Seb (Neil Newbon), con decisiones tensas."
+        ],
+        "en": [
+          "Sony showed a live Until Dawn 2 demo from an Alamo Drafthouse cinema, with commentary and input from the cast. Push Square lists a January 28, 2027 launch exclusively on PS5; Firesprite develops it and Dispatch developer AdHoc co-wrote the script.",
+          "The story follows a group of ghost-hunting social media influencers who get their big break with a TV network. The demo focused on relationships: Cameron's (Tanner Buchanan) affair with Anna (Janina Gavankar) being exposed to her husband Seb (Neil Newbon), with tense decisions along the way."
+        ]
+      }
+    },
+    {
+      "id": "spyro-a-realm-beyond-switch-2-tarjeta-llave-activision",
+      "category": "nintendo",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245560/a712693800c50a8a8a6671eceb50d3e14afbeb56/ss_a712693800c50a8a8a6671eceb50d3e14afbeb56.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245560/d2cee0772014e74c490a964cb2f22c1012adf9a2/header.jpg",
+        "credit": "Activision / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4245560/"
+      },
+      "title": {
+        "es": "Spyro: A Realm Beyond será tarjeta llave en Switch 2, según Activision",
+        "en": "Spyro: A Realm Beyond will be a game-key card on Switch 2, per Activision"
+      },
+      "dek": {
+        "es": "La edición física de Switch 2 requiere descarga; en Xbox Series y PS5 serán discos.",
+        "en": "The Switch 2 physical edition requires a download; Xbox Series and PS5 get discs."
+      },
+      "why": {
+        "es": "Se suma a otros casos de tarjeta llave en Switch 2 y reabre la queja de parte de los coleccionistas.",
+        "en": "It joins other Switch 2 game-key card releases and reopens some collectors' complaints."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision"
+        },
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/app/4245560/"
+        }
+      ],
+      "body": {
+        "es": [
+          "La página de soporte oficial de Activision indica que la edición física estándar de Spyro: A Realm Beyond en Switch 2 será una tarjeta llave, según Nintendo Life. El juego, de Toys for Bob, saldrá en 2027 también en Xbox Series X|S y PS5, donde habrá discos.",
+          "El distribuidor norteamericano VGP ya admite reservas de la versión en tarjeta llave y minoristas europeos la listan igual, según Nintendo Everything citado por el medio. El artículo no aclara cuánto contenido va en la tarjeta."
+        ],
+        "en": [
+          "Activision's official support page says the standard physical edition of Spyro: A Realm Beyond on Switch 2 will be a game-key card, per Nintendo Life. The Toys for Bob game launches in 2027 and also comes to Xbox Series X|S and PS5, where physical copies are discs.",
+          "North American distributor VGP has opened pre-orders for the game-key card version and European retailers list it the same way, per Nintendo Everything as cited by the outlet. The article does not say how much of the game is on the card."
+        ]
+      }
+    },
+    {
+      "id": "playstation-cto-juegos-200-millones-riesgo-industria-ia",
+      "category": "playstation",
+      "title": {
+        "es": "El CTO de PlayStation Studios avisa del riesgo de los juegos de 200 millones y propone juegos más cortos e IA",
+        "en": "PlayStation Studios' CTO warns of the risk of $200M games and proposes shorter games and AI"
+      },
+      "dek": {
+        "es": "Luis Villegas habló en Globant Converge 2026; PC Gamer tuvo acceso a la charla.",
+        "en": "Luis Villegas spoke at Globant Converge 2026; PC Gamer had access to the talk."
+      },
+      "why": {
+        "es": "La IA como «acelerador» sigue siendo un tema delicado en la industria, y Villegas dice que no genera contenido por sí sola.",
+        "en": "AI as an \"accelerator\" remains a delicate topic in the industry, and Villegas says it does not generate content on its own."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/ps5/noticias/playstation-advierte-que-juegos-200-millones-dolares-ponen-peligro-a-industria-tiene-dos-soluciones-para-evitar-su-colapso"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según 3DJuegos, Luis Villegas, director de tecnología de PlayStation Studios, advirtió de que, con presupuestos AAA de 200 millones de dólares o más, demasiados fracasos podrían hacer que la industria empiece a colapsar. El medio recuerda que The Last of Us Parte 2 y Horizon Forbidden West costaron cada uno más de 200 millones sin contar marketing.",
+          "Villegas planteó dos vías: juegos menos extensos, preguntándose si hacen falta 200 o 300 horas, y el uso de IA como acelerador. Citó un modelo de aprendizaje automático en Bungie que automatizó gran parte de la detección de tramposos en Destiny, y herramientas que resumen cambios entre compilaciones."
+        ],
+        "en": [
+          "Per 3DJuegos, Luis Villegas, CTO of PlayStation Studios, warned that with AAA budgets of $200 million or more, too many failures could make the industry start to collapse. The outlet recalls that The Last of Us Part 2 and Horizon Forbidden West each cost over $200 million, excluding marketing.",
+          "Villegas offered two routes: shorter games, questioning whether they need 200 to 300 hours, and AI as an accelerator. He cited a machine-learning model at Bungie that automated much of Destiny cheater detection, and tools that summarize changes between builds."
+        ]
+      }
+    },
+    {
+      "id": "bungie-destiny-frustracion-fans-justificada-destiny-legacy-febrero",
+      "category": "juegos",
+      "title": {
+        "es": "Bungie admite que la frustración de los fans de Destiny está justificada y dará detalles en febrero",
+        "en": "Bungie admits Destiny fans' frustration is justified and will share details in February"
+      },
+      "dek": {
+        "es": "Josh Deane, responsable de producto, dice que la recuperación llevará más tiempo del que querrían.",
+        "en": "Head of product Josh Deane says recovery will take longer than anyone would like."
+      },
+      "why": {
+        "es": "Los contenidos de Destiny 2 terminaron en junio y buena parte del equipo fue despedida, así que la confianza es el gran reto.",
+        "en": "Destiny 2 content ended in June and most of the team was laid off, so trust is the big challenge."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026346002/bungie-entona-el-mea-culpa-admite-que-la-frustracion-de-los-fans-por-el-futuro-de-destiny-esta-justificada/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Josh Deane, head of product de Bungie, comentó en una entrevista con el creador Jake Lucky, centrada sobre todo en Marathon, que comparte la frustración de los aficionados por cómo Destiny llegó a su situación actual, según Vandal. Añadió que hacer de Destiny una parte esencial del futuro del estudio es su «misión vital».",
+          "Deane avisó de que el proceso será lento. Bungie anunció en septiembre la reactivación de Destiny; las actualizaciones de Destiny 2 terminaron en junio y la mayor parte del equipo fue despedida. El plan, llamado Destiny Legacy, se detallará en febrero."
+        ],
+        "en": [
+          "Josh Deane, Bungie's head of product, said in an interview with creator Jake Lucky, mostly about Marathon, that he shares fans' frustration over how Destiny reached its current situation, per Vandal. He called making Destiny an essential part of the studio's future his \"vital mission.\"",
+          "Deane warned the process will be slow. Bungie announced Destiny's revival in September; Destiny 2 updates ended in June and most of the team was laid off. The plan, called Destiny Legacy, will be detailed in February."
+        ]
+      }
+    },
+    {
+      "id": "jun-maeda-fallece-51-anos-clannad-key",
+      "category": "indie",
+      "title": {
+        "es": "Muere Jun Maeda, creador de Clannad y cofundador de Key, a los 51 años",
+        "en": "Jun Maeda, creator of Clannad and Key co-founder, dies at 51"
+      },
+      "dek": {
+        "es": "Visual Arts anunció su fallecimiento en diciembre; murió el 28 de noviembre de un cáncer de garganta.",
+        "en": "Visual Arts announced his death in December; he died on November 28 of throat cancer."
+      },
+      "why": {
+        "es": "Maeda fue una figura clave de la novela visual japonesa y del género de los «juegos para llorar».",
+        "en": "Maeda was a key figure in Japanese visual novels and the \"crying game\" genre."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/jun-maeda-monumentally-influential-visual-novel-creator-behind-clannad-dies-at-51-2001008138"
+        }
+      ],
+      "body": {
+        "es": [
+          "Visual Arts, la matriz de Key, anunció la muerte de Jun Maeda a los 51 años. Según Kotaku, falleció el 28 de noviembre de 2026 de un cáncer de garganta; había entrado en cuidados paliativos en octubre y decidió dedicar sus fuerzas a su trabajo creativo en lugar de someterse a tratamiento.",
+          "Maeda cofundó Key en 1998 y trabajó en Kanon (1999) y Air (2000). Dirigió y compuso la música de Clannad (2004). Cuando murió trabajaba en material para el RPG móvil Heaven Burns Red."
+        ],
+        "en": [
+          "Visual Arts, Key's parent company, announced the death of Jun Maeda at 51. Per Kotaku, he died on November 28, 2026 of throat cancer; he had entered palliative care in October and chose to devote his strength to his creative work rather than undergo treatment.",
+          "Maeda co-founded Key in 1998 and worked on Kanon (1999) and Air (2000). He directed and composed the music for Clannad (2004). At the time of his death he was working on material for the mobile RPG Heaven Burns Red."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "CD Projekt dice que todo lo que se vive en sus juegos seguirá «creado por personas», aunque trabaja en herramientas de IA para el desarrollo y estudia opciones de adquisición.",
+        "en": "CD Projekt says everything players experience in its games will keep being \"created by people,\" though it is building AI tools for development and weighing acquisition options."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/"
+      }
+    },
+    {
+      "text": {
+        "es": "CD Projekt Red añade a los modders a los créditos de Cyberpunk 2077 por su aportación a la base, herramientas o documentación del modding.",
+        "en": "CD Projekt Red adds modders to Cyberpunk 2077's credits for contributions to the foundations, tooling or documentation of modding."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/"
+      }
+    },
+    {
+      "text": {
+        "es": "NAVI y FURIA jugarán la final del Major de CS2 de PGL Singapur 2026; NAVI venció a G2 y FURIA a 1win en semifinales.",
+        "en": "NAVI and FURIA will contest the PGL Singapore CS2 Major 2026 final; NAVI beat G2 and FURIA beat 1win in the semifinals."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/navi-furia-pgl-singapore-major-grand-final/"
+      }
+    },
+    {
+      "text": {
+        "es": "El director del remake de KOTOR, Ivan Zorkic, dice que la historia sigue el «principio de la hoguera»: la misma leyenda contada por otro narrador.",
+        "en": "KOTOR remake director Ivan Zorkic says the story follows \"the campfire principle\": the same legend retold by a different storyteller."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/kotor-remake-director-story-true-to-original/"
+      }
+    },
+    {
+      "text": {
+        "es": "Sega pide votar qué juegos volverán «al foco» dentro del «Sega Universe».",
+        "en": "Sega is asking fans to vote on which games will be brought \"back into the spotlight\" in the \"Sega Universe.\""
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/"
+      }
+    },
+    {
+      "text": {
+        "es": "Rumor: Capcom desarrollaría un nuevo Devil May Cry, según un conocido filtrador citado por Nintenderos; no hay confirmación oficial.",
+        "en": "Rumor: Capcom is reportedly developing a new Devil May Cry, per a known leaker cited by Nintenderos; there is no official confirmation."
+      },
+      "source": {
+        "name": "Nintenderos",
+        "url": "https://www.nintenderos.com/2026/12/un-nuevo-juego-de-devil-may-cry-estaria-en-desarrollo-en-capcom-segun-este-rumor/"
+      }
+    },
+    {
+      "text": {
+        "es": "NTE añadirá desplazamiento al estilo Spider-Man antes de Ananta y promete su mayor ampliación desde el lanzamiento, con cuatro zonas nuevas en la v2.0 del año que viene.",
+        "en": "NTE is adding Spider-Man-style traversal ahead of Ananta and teases its biggest expansion since launch, with four new locations in v2.0 next year."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch"
+      }
+    },
+    {
+      "text": {
+        "es": "Sony Pictures Animation, de Spider-Verse y KPop Demon Hunters, crea un corto original para el Winterfest de Fortnite, que empieza el 17 de diciembre.",
+        "en": "Sony Pictures Animation, the studio behind Spider-Verse and KPop Demon Hunters, made an original short for Fortnite's Winterfest, which starts December 17."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest"
+      }
+    },
+    {
+      "text": {
+        "es": "Koei Tecmo anuncia Romance of the Three Kingdoms XV, desarrollado con Kou Shibusawa.",
+        "en": "Koei Tecmo announces Romance of the Three Kingdoms XV, developed with Kou Shibusawa."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/romance-of-the-three-kingdoms-xv-announced"
+      }
+    },
+    {
+      "text": {
+        "es": "El responsable de Undead Labs compara la supervivencia del estudio tras la salida de Xbox este verano con «atrapar cuchillos que caen cada día».",
+        "en": "Undead Labs' studio head compares surviving the summer after Xbox's departure to \"catching falling knives every day.\""
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Silver Palace",
+      "platforms": "PS5",
+      "note": {
+        "es": "14 de diciembre",
+        "en": "December 14"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/detective-rpg-silver-palace-can-be-pre-loaded-now-on-ps5-launches-next-week"
+    },
+    {
+      "title": "Halo: Campaign Evolved – Firefight (gratis)",
+      "platforms": "PS5, Xbox Series, PC",
+      "note": {
+        "es": "15 de diciembre",
+        "en": "December 15"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update"
+    },
+    {
+      "title": "Ratchet & Clank (PS2, PS Plus Premium)",
+      "platforms": "PS5, PS4",
+      "note": {
+        "es": "15 de diciembre",
+        "en": "December 15"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/ps-plus-version-of-ratchet-and-clank-adding-suprise-gameplay-tweak-on-ps5-ps4"
+    },
+    {
+      "title": "Fortnite Winterfest 2026",
+      "platforms": "Multiplataforma",
+      "note": {
+        "es": "17 de diciembre",
+        "en": "December 17"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest"
+    },
+    {
+      "title": "Vivid World",
+      "platforms": "Switch 2, Switch",
+      "note": {
+        "es": "28 de diciembre (Occidente)",
+        "en": "December 28 (West)"
+      },
+      "url": "https://www.gematsu.com/2026/12/vivid-world-coming-to-switch-2-and-switch-on-december-24-in-japan-and-asia-december-28-in-the-west"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Una encuesta interna filtrada refleja menos confianza de la plantilla de Xbox en la dirección.",
+        "en": "A leaked internal survey suggests Xbox staff have less confidence in leadership."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/leaked-internal-survey-suggests-xbox-staff-are-losing-confidence-with-leadership-2001008168"
+      }
+    },
+    {
+      "text": {
+        "es": "Spyro: A Realm Beyond en tarjeta llave reabre el debate sobre las ediciones físicas de Switch 2.",
+        "en": "Spyro: A Realm Beyond as a game-key card reopens the debate over Switch 2 physical editions."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision"
+      }
+    },
+    {
+      "text": {
+        "es": "The Witcher 4 y Lady Gaga: un millón de deseados en menos de 24 horas.",
+        "en": "The Witcher 4 and Lady Gaga: one million wishlists in under 24 hours."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal/"
+      }
+    },
+    {
+      "text": {
+        "es": "Bungie reconoce la frustración de los fans de Destiny y promete detalles en febrero.",
+        "en": "Bungie acknowledges Destiny fans' frustration and promises details in February."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026346002/bungie-entona-el-mea-culpa-admite-que-la-frustracion-de-los-fans-por-el-futuro-de-destiny-esta-justificada/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "BioShock: Legacy Collection",
+      "url": "https://store.steampowered.com/app/1417/"
+    },
+    {
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "url": "https://store.steampowered.com/app/4150720/"
+    },
+    {
+      "name": "Spyro™ Reignited Trilogy",
+      "url": "https://store.steampowered.com/app/996580/"
+    },
+    {
+      "name": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "BioShock Infinite: Legacy Edition",
+      "url": "https://store.steampowered.com/app/8870/"
+    },
+    {
+      "name": "Hollow Knight: Silksong",
+      "url": "https://store.steampowered.com/app/1030300/"
+    },
+    {
+      "name": "ASTRONEER",
+      "url": "https://store.steampowered.com/app/361420/"
+    }
+  ]
+}
