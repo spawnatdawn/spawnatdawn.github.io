@@ -1,0 +1,676 @@
+{
+  "date": "2026-12-14",
+  "headline": {
+    "es": "Path of Exile 2 arrasa en Steam mientras la brecha de EVE Online y la caída de Tarkov inquietan a sus comunidades",
+    "en": "Path of Exile 2 storms Steam as EVE Online's breach and Tarkov's outage unsettle their communities"
+  },
+  "intro": {
+    "es": "PoE 2 estrena su 1.0 con más de 660.000 jugadores en Steam, FURIA gana el Major de CS2 y dos juegos de PC, EVE y Tarkov, afrontan problemas de seguridad y servidores.",
+    "en": "PoE 2 launches 1.0 with over 660,000 Steam players, FURIA wins the CS2 Major, and two PC games, EVE and Tarkov, face security and server problems."
+  },
+  "stories": [
+    {
+      "id": "eve-online-brecha-datos-identidades-fenris-creations",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/capsule_616x353.jpg",
+        "credit": "Fenris Creations / Steam",
+        "creditUrl": "https://store.steampowered.com/app/8500/"
+      },
+      "title": {
+        "es": "EVE Online sufre una brecha de datos que puede exponer identidades reales de jugadores",
+        "en": "EVE Online hit by a data breach that may expose players' real identities"
+      },
+      "dek": {
+        "es": "Fenris Creations dice que las contraseñas y los datos de pago no se vieron afectados, pero avisa de que las cuentas anteriores a 2019 son las más expuestas.",
+        "en": "Fenris Creations says passwords and payment data were not affected, but warns that accounts created before 2019 are the most exposed."
+      },
+      "why": {
+        "es": "En un juego donde la identidad detrás de cada personaje importa, el temor de la comunidad es que se desvelen redes de espionaje dentro del juego.",
+        "en": "In a game where who is behind a character matters, the community fears in-game spy networks could be unmasked."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/eve-online-suffers-major-data-breach-potentially-exposing-real-world-identities-of-players-2001008326"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Kotaku, un tercero obtuvo el 5 de diciembre una credencial interna del servicio de inicio de sesión a través de una web de Fenris Creations y la usó para recopilar datos de cuentas a gran escala. La compañía detectó el incidente el 9 de diciembre, cerró la vulnerabilidad y sustituyó la credencial ese mismo día.",
+          "Afecta a cuentas de EVE Online y EVE Vanguard: correos, nombres de usuario y perfiles de personaje, y en las cuentas creadas antes de 2019 podrían haberse expuesto datos personales como nombre real o fecha de nacimiento. Fenris cree que contraseñas y pagos están a salvo y recomienda desconfiar de correos fraudulentos, activar la verificación en dos pasos y cambiar contraseñas reutilizadas."
+        ],
+        "en": [
+          "According to Kotaku, a third party obtained an internal login-service credential through a Fenris Creations website on December 5 and used it to collect account data at scale. The company spotted the incident on December 9, closed the vulnerability and replaced the credential that same day.",
+          "It affects EVE Online and EVE Vanguard accounts: emails, usernames and character profiles, and for accounts created before 2019 personal details such as real names or birthdays may have been exposed. Fenris believes passwords and payments are safe and advises watching for fraudulent emails, enabling two-factor authentication and changing reused passwords."
+        ]
+      }
+    },
+    {
+      "id": "path-of-exile-2-1-0-gratis-pico-steam-680000",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/capsule_616x353.jpg",
+        "credit": "Grinding Gear Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2694490/"
+      },
+      "title": {
+        "es": "Path of Exile 2 estrena su versión 1.0 con un pico de más de 660.000 jugadores en Steam",
+        "en": "Path of Exile 2 launches 1.0 with a Steam peak above 660,000 players"
+      },
+      "dek": {
+        "es": "Las cifras exactas difieren entre medios, pero ambos lo sitúan como récord del juego y entre los 20 mayores picos de Steam.",
+        "en": "Exact figures differ between outlets, but both place it as the game's record and among Steam's top 20 peaks."
+      },
+      "why": {
+        "es": "Marca el salto de PoE 2 de acceso anticipado a lanzamiento completo, ahora también en PS5 y Xbox Series.",
+        "en": "It marks PoE 2's jump from early access to full release, now also on PS5 and Xbox Series."
+      },
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/path-of-exile-2-surpasses-682k-steam-players-with-1-0-launch/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/path-of-exile-2/noticias/gran-rival-diablo-4-esta-gratis-ha-hecho-historia-steam-su-lanzamiento-path-of-exile-2-arrasa"
+        }
+      ],
+      "body": {
+        "es": [
+          "La versión 1.0 de Path of Exile 2 salió el viernes 11 de diciembre. Insider Gaming cifra el pico en 682.105 jugadores simultáneos en Steam, por encima de Apex Legends y Hollow Knight: Silksong; 3DJuegos da 661.486 según SteamDB. Las fuentes difieren en la cifra, pero coinciden en que es el máximo del juego y el puesto 17 histórico de la plataforma.",
+          "El acceso anticipado había marcado unos 580.000 jugadores en diciembre de 2024. 3DJuegos añade que con la 1.0 el juego pasa a ser gratuito y está en PC, PS5 y Xbox Series X|S; las cifras de Steam no incluyen consolas ni Epic."
+        ],
+        "en": [
+          "Path of Exile 2 version 1.0 launched on Friday, December 11. Insider Gaming puts the peak at 682,105 concurrent Steam players, ahead of Apex Legends and Hollow Knight: Silksong; 3DJuegos gives 661,486 per SteamDB. The sources differ on the figure but agree it is the game's record and 17th on Steam's all-time list.",
+          "Early access peaked around 580,000 in December 2024. 3DJuegos adds that with 1.0 the game becomes free-to-play and is on PC, PS5 and Xbox Series X|S; Steam numbers exclude consoles and Epic."
+        ]
+      }
+    },
+    {
+      "id": "furia-campeon-pgl-major-singapore-2026-fallen",
+      "category": "esports",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/capsule_616x353.jpg",
+        "credit": "Valve / Steam",
+        "creditUrl": "https://store.steampowered.com/app/730/"
+      },
+      "title": {
+        "es": "FURIA gana su primer Major en Singapur y FalleN vuelve a ser campeón diez años después",
+        "en": "FURIA wins its first Major in Singapore as FalleN is champion again after ten years"
+      },
+      "dek": {
+        "es": "Derrotó 3-1 a NAVI en la final del PGL Major Singapore 2026 de Counter-Strike 2.",
+        "en": "It beat NAVI 3-1 in the final of the PGL Major Singapore 2026 for Counter-Strike 2."
+      },
+      "why": {
+        "es": "FalleN dijo que se retiraría a final de 2026, pero tras el título seguirá compitiendo en 2027, según Insider Gaming.",
+        "en": "FalleN had said he would retire at the end of 2026 but will keep competing in 2027 after the title, per Insider Gaming."
+      },
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/furia-fallen-win-cs2-pgl-major-singapore-2026/"
+        }
+      ],
+      "body": {
+        "es": [
+          "FURIA conquistó su primer Major al vencer 3-1 a Natus Vincere en la final del PGL Major Singapore 2026. Para Gabriel «FalleN» Toledo, capitán de 35 años, es su tercer Major y el primero desde ESL One Colonia 2016.",
+          "Insider Gaming señala que sus 3.808 días de espera son un récord entre títulos de Major, por encima de los 2.758 de apEX. Había anunciado que se retiraría a finales de 2026, pero tras ganar decidió seguir en 2027."
+        ],
+        "en": [
+          "FURIA won its first Major, beating Natus Vincere 3-1 in the final of PGL Major Singapore 2026. For 35-year-old captain Gabriel \"FalleN\" Toledo it is a third Major and the first since ESL One Cologne 2016.",
+          "Insider Gaming notes his 3,808-day wait is a record gap between Major titles, beating apEX's 2,758. He had said he would retire at the end of 2026 but decided to keep playing in 2027 after the win."
+        ]
+      }
+    },
+    {
+      "id": "escape-from-tarkov-servidores-caidos-indefinidamente-compensacion",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/capsule_616x353.jpg",
+        "credit": "Battlestate Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3932890/"
+      },
+      "title": {
+        "es": "Escape from Tarkov lleva horas caído y Battlestate prolonga el mantenimiento sin fecha",
+        "en": "Escape from Tarkov is down for hours as Battlestate extends maintenance indefinitely"
+      },
+      "dek": {
+        "es": "La compañía promete compensar a todos los jugadores, sin concretar forma ni cuantía.",
+        "en": "The company promises to compensate all players without specifying form or amount."
+      },
+      "why": {
+        "es": "Es la primera vez que Battlestate anuncia una extensión sin plazo, según Insider Gaming; los rumores de ciberataque no están confirmados.",
+        "en": "It is the first time Battlestate has announced an open-ended extension, per Insider Gaming; cyberattack rumours are unconfirmed."
+      },
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/"
+        },
+        {
+          "name": "Insider Gaming (esports)",
+          "url": "https://insider-gaming.com/tarkov-arena-esports-open-letter-battlestate-games/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Battlestate Games anunció el 13 de diciembre una ventana de mantenimiento de seis horas y después la amplió indefinidamente. Según Insider Gaming, los servidores llevaban más de cuatro horas caídos al publicarse la noticia y no se ha dado fecha de regreso.",
+          "El estudio dice que necesita medidas adicionales para que el juego funcione correctamente tras reabrir, se disculpa y asegura que compensará a todos. En redes se especuló con un ciberataque, algo que el medio presenta como conjetura sin confirmar. Aparte, un representante de la comunidad de Tarkov Arena publicó una carta abierta a la desarrolladora."
+        ],
+        "en": [
+          "Battlestate Games announced a six-hour maintenance window on December 13 and then extended it indefinitely. Per Insider Gaming, servers had been down more than four hours when it published and no return date has been given.",
+          "The studio says extra measures are needed so the game runs properly after relaunch, apologises and says it will compensate everyone. Social media speculated about a cyberattack, which the outlet presents as unconfirmed conjecture. Separately, a Tarkov Arena community representative published an open letter to the developer."
+        ]
+      }
+    },
+    {
+      "id": "simpsons-hit-and-run-remaster-verano-2027-primer-vistazo-19-abril",
+      "category": "juegos",
+      "title": {
+        "es": "Los Simpson: Hit & Run tendrá remaster en verano de 2027 y su primer gameplay llegará el 19 de abril",
+        "en": "The Simpsons Hit & Run remaster lands in summer 2027, with first gameplay on April 19"
+      },
+      "dek": {
+        "es": "Beenox y Activision confirman el regreso del clásico de 2003, con Switch 2 y otras plataformas.",
+        "en": "Beenox and Activision confirm the return of the 2003 classic, for Switch 2 and other platforms."
+      },
+      "why": {
+        "es": "Pasa de rumor a confirmación oficial con ventana y fecha para el primer vistazo.",
+        "en": "It moves from rumour to official confirmation with a window and a date for the first look."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/nintendo-switch-2/el-primer-gameplay-del-regreso-de-los-simpson-hit-run-ya-tiene-fecha-se-ofrecera-en-el-dia-de-los-simpson-el-19-de-abril-de-2027/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Nintendo Life informa de que The Simpsons Hit & Run recibirá un remaster en verano de 2027, desarrollado por Beenox y publicado por Activision, para Switch 2 y «otras plataformas» sin nombrar.",
+          "El primer gameplay se mostrará el 19 de abril de 2027, que Nintenderos vincula con el Día de Los Simpson. El original salió en 2003 en GameCube y otras consolas."
+        ],
+        "en": [
+          "Nintendo Life reports The Simpsons Hit & Run will get a remaster in summer 2027, developed by Beenox and published by Activision, for Switch 2 and unnamed \"other platforms.\"",
+          "The first gameplay will be shown on April 19, 2027, which Nintenderos ties to World Simpsons Day. The original launched in 2003 on GameCube and other consoles."
+        ]
+      }
+    },
+    {
+      "id": "gta-6-efecto-steam-red-dead-2-gta-4-picos-jugadores",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg",
+        "credit": "Rockstar Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1174180/"
+      },
+      "title": {
+        "es": "GTA 6 empuja a los GTA y Red Dead anteriores a nuevos picos de jugadores en Steam",
+        "en": "GTA 6 pushes earlier GTA and Red Dead games to new Steam player peaks"
+      },
+      "dek": {
+        "es": "Red Dead Redemption 2 marcó 105.033 simultáneos el 29 de noviembre, un récord.",
+        "en": "Red Dead Redemption 2 hit 105,033 concurrent players on November 29, a record."
+      },
+      "why": {
+        "es": "Muestra que el estreno de GTA 6 atrae también al catálogo antiguo de Rockstar.",
+        "en": "It shows GTA 6's launch is also lifting Rockstar's back catalogue."
+      },
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026347009/el-efecto-gta-6-en-la-vida-real-la-policia-registra-una-caida-en-las-llamadas-por-delitos-tras-su-estreno/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Insider Gaming recoge que Red Dead Redemption 2 llegó a 105.033 jugadores simultáneos en Steam el 29 de noviembre, diez días después del estreno de GTA 6, y que GTA 4 alcanzó 14.457 tres días tras el lanzamiento. San Andreas registró su mejor cifra desde 2022 y Vice City, la mejor en tres años.",
+          "GTA 3 llegó a un máximo de cuatro años y GTA 5 Enhanced rozó su mejor marca en seis meses. Hasta los dos primeros GTA subieron: GTA 1 tuvo nueve jugadores simultáneos, su mejor dato desde 2018. El medio no da la fecha de estreno de GTA 6; las fechas se deducen de sus referencias relativas."
+        ],
+        "en": [
+          "Insider Gaming reports Red Dead Redemption 2 reached 105,033 concurrent Steam players on November 29, ten days after GTA 6's release, and GTA 4 hit 14,457 three days after launch. San Andreas logged its best figure since 2022 and Vice City its best in three years.",
+          "GTA 3 hit a four-year high and GTA 5 Enhanced came close to a six-month best. Even the first two games rose: GTA 1 had nine concurrent players, its best since 2018. The outlet does not state GTA 6's release date; dates here follow its relative references."
+        ]
+      }
+    },
+    {
+      "id": "witcher-4-lady-gaga-aurelia-no-fue-fichaje-mediatico-weber",
+      "category": "juegos",
+      "title": {
+        "es": "El director narrativo de The Witcher 4 niega que Lady Gaga fuera un fichaje mediático",
+        "en": "The Witcher 4's narrative director denies Lady Gaga was stunt casting"
+      },
+      "dek": {
+        "es": "Philipp Weber asegura a IGN que Aurelia se escribió antes de elegir a la actriz.",
+        "en": "Philipp Weber tells IGN that Aurelia was written before the actress was chosen."
+      },
+      "why": {
+        "es": "Responde a las dudas sobre el tráiler de The Game Awards, tras el millón de deseados que anunció CD Projekt Red.",
+        "en": "It answers doubts over the Game Awards trailer, after the million wishlists CD Projekt Red announced."
+      },
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/cdpr-lady-gaga-witcher-4-character-comes-first/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Philipp Weber, director narrativo de CD Projekt Red, dijo a IGN, según Insider Gaming, que «el personaje y la historia van primero»: el estudio definió a Aurelia, la reina vampira, antes de buscar actriz y no sabía que sería Lady Gaga.",
+          "Weber añadió que un famoso solo debe fichar cuando encaja con un personaje «más grande que la vida», y citó a Keanu Reeves como Johnny Silverhand. PC Gamer recoge además que el equipo toma de Cyberpunk 2077 la creación de personaje y las escenas interactivas."
+        ],
+        "en": [
+          "Philipp Weber, CD Projekt Red's narrative director, told IGN, as reported by Insider Gaming, that \"the character and the story come first\": the studio defined Aurelia, the Vampire Queen, before casting and did not know it would be Lady Gaga.",
+          "Weber added that a star should be cast only when they fit a \"larger-than-life\" character, citing Keanu Reeves as Johnny Silverhand. PC Gamer also reports the team is borrowing character building and interactive cutscenes from Cyberpunk 2077."
+        ]
+      }
+    },
+    {
+      "id": "atomic-heart-the-cube-mundfish-rpg-multijugador-pruebas",
+      "category": "juegos",
+      "title": {
+        "es": "Mundfish prepara Atomic Heart: The Cube, un RPG de disparos multijugador en un cubo flotante",
+        "en": "Mundfish readies Atomic Heart: The Cube, a multiplayer shooter RPG set in a floating cube"
+      },
+      "dek": {
+        "es": "Su primer tráiler de gameplay llegó en The Game Awards 2026 y ya hay inscripciones para pruebas.",
+        "en": "Its first gameplay trailer came at The Game Awards 2026 and sign-ups for playtests are open."
+      },
+      "why": {
+        "es": "Sin fecha ni plataformas confirmadas en la fuente, es un giro hacia el multijugador para el estudio.",
+        "en": "With no date or platforms confirmed in the source, it is a multiplayer turn for the studio."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/the-cube/noticias/creadores-atomic-heart-quieren-llevar-ciencia-ficcion-a-otro-nivel-su-nuevo-rpg-multijugador-presume-graficos-combates-espectaculares"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según 3DJuegos, Atomic Heart: The CUBE es un RPG de disparos de ciencia ficción, jugable en solitario o en cooperativo, ambientado en un cubo flotante que altera la gravedad: al girar cambian biomas, caminos, enemigos y jefes.",
+          "Habrá equipamiento modular, fabricación de armas, habilidades y los poderes del guante tecnológico de la primera entrega, con una base en la ciudad flotante de Vine. No tiene fecha; las pruebas jugables, limitadas a PC, se abren por invitaciones escalonadas, y Mundfish planea actualizaciones periódicas."
+        ],
+        "en": [
+          "According to 3DJuegos, Atomic Heart: The CUBE is a sci-fi shooter RPG playable solo or in co-op, set in a floating cube that bends gravity: as it rotates, biomes, paths, enemies and bosses change.",
+          "It features modular gear, weapon crafting, skills and the first game's tech-glove powers, with a base in the floating city of Vine. It has no release date; playtests, limited to PC, open via staggered invitations, and Mundfish plans regular updates."
+        ]
+      }
+    },
+    {
+      "id": "spyro-a-realm-beyond-switch-2-tarjeta-llave-activision",
+      "category": "nintendo",
+      "title": {
+        "es": "Spyro: A Realm Beyond saldrá en Switch 2 con tarjeta llave, según Activision",
+        "en": "Spyro: A Realm Beyond will be a game-key card on Switch 2, per Activision"
+      },
+      "dek": {
+        "es": "La página de soporte oficial lo confirma; en Xbox Series X y PS5 habrá copias en disco.",
+        "en": "Activision's official support page confirms it; Xbox Series X and PS5 get disc copies."
+      },
+      "why": {
+        "es": "Muchos esperaban una edición física completa tras ver la caja en The Game Awards.",
+        "en": "Many had expected a full physical release after seeing the box art at The Game Awards."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision"
+        }
+      ],
+      "body": {
+        "es": [
+          "Nintendo Life informa de que Activision indica en su página de soporte que la edición física de Switch 2 de Spyro: A Realm Beyond es una tarjeta llave, es decir, sin el juego completo en el cartucho. Distribuidores como VGP ya aceptan reservas y minoristas europeos la describen igual.",
+          "La caja mostrada en The Game Awards no llevaba el distintivo de tarjeta llave, de ahí la sorpresa. En Xbox Series X y PS5 hay copias en disco en tiendas seleccionadas, aunque el medio no aclara si incluyen el juego completo. El título llega en abril de 2027."
+        ],
+        "en": [
+          "Nintendo Life reports Activision's support page lists the Switch 2 physical edition of Spyro: A Realm Beyond as a game-key card, meaning the full game is not on the cartridge. Distributors such as VGP are taking pre-orders and European retailers describe it the same way.",
+          "The box art shown at The Game Awards carried no game-key card banner, hence the surprise. Xbox Series X and PS5 get disc copies at select retailers, though the outlet does not say whether they hold the full game. The title arrives in April 2027."
+        ]
+      }
+    },
+    {
+      "id": "solitaire-microsoft-suscripcion-20-dolares-anuales",
+      "category": "industria",
+      "title": {
+        "es": "Microsoft Solitaire duplica su suscripción anual hasta los 20 dólares",
+        "en": "Microsoft Solitaire doubles its annual subscription to $20"
+      },
+      "dek": {
+        "es": "La versión gratuita sigue con anuncios, y la de pago aún los muestra a algunos usuarios.",
+        "en": "The free version keeps its ads, and the paid one reportedly still shows them to some users."
+      },
+      "why": {
+        "es": "Un clásico que venía de serie en Windows desde 1990 se convierte en un servicio de pago.",
+        "en": "A classic bundled with Windows since 1990 has become a paid service."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328"
+        }
+      ],
+      "body": {
+        "es": [
+          "Kotaku informa de que la suscripción anual de Microsoft Solitaire cuesta ahora 20 dólares, el doble que antes; también se cita una cuota de 3 al mes. Incluye juego sin anuncios, cosméticos de cartas y «puntos de desafío diario».",
+          "Según Windows Latest, citado por Kotaku, las ventajas solo valen en el dispositivo con el que se paga y algunos suscriptores dicen ver aún anuncios. La versión gratuita muestra anuncios emergentes, incluidos algunos generados con IA."
+        ],
+        "en": [
+          "Kotaku reports Microsoft Solitaire's annual subscription now costs $20, double the previous price; a $3 monthly fee is also cited. It includes ad-free play, card cosmetics and \"daily challenge points.\"",
+          "Per Windows Latest, cited by Kotaku, the perks only apply on the device used to pay and some subscribers reportedly still see ads. The free version shows pop-up ads, including some AI-generated ones."
+        ]
+      }
+    },
+    {
+      "id": "injustice-3-roger-craig-smith-batman-rumor-arkham-rocksteady",
+      "category": "industria",
+      "title": {
+        "es": "Roger Craig Smith será Batman en Injustice 3 y, según informes, también en el próximo Arkham",
+        "en": "Roger Craig Smith to voice Batman in Injustice 3 and reportedly in the next Arkham"
+      },
+      "dek": {
+        "es": "Lo segundo, el nuevo juego de Rocksteady, es un rumor: PC Gamer lo presenta como «según informes».",
+        "en": "The second, Rocksteady's next game, is a rumour: PC Gamer frames it as \"reportedly.\""
+      },
+      "why": {
+        "es": "Dos proyectos de Batman compartirían voz, aunque solo el de Injustice 3 consta como confirmado en la fuente.",
+        "en": "Two Batman projects would share a voice, though only Injustice 3 is confirmed in the source."
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/"
+        }
+      ],
+      "body": {
+        "es": [
+          "PC Gamer informa de que Roger Craig Smith, conocido por dar voz al joven Batman, a Sonic y a Ezio, interpretará a Batman en Injustice 3.",
+          "El medio añade que, según informes, también sería el Batman del próximo juego Arkham de Rocksteady. Es información sin confirmar; el artículo consultado no detalla las fuentes de ese dato ni da fechas de lanzamiento."
+        ],
+        "en": [
+          "PC Gamer reports Roger Craig Smith, known for voicing young Batman, Sonic and Ezio, will play Batman in Injustice 3.",
+          "The outlet adds that, reportedly, he will also be Batman in Rocksteady's next Arkham game. That is unconfirmed; the article we checked does not detail the sourcing or give release dates."
+        ]
+      }
+    },
+    {
+      "id": "jcc-pokemon-espanol-latino-prioridad-latinoamerica",
+      "category": "juegos",
+      "title": {
+        "es": "El JCC Pokémon priorizará el español latino en Latinoamérica y reducirá las cartas en inglés",
+        "en": "Pokémon TCG to prioritise Latin American Spanish in Latin America and cut English cards"
+      },
+      "dek": {
+        "es": "The Pokémon Company International habla de que no habrá cantidades suficientes de inglés para una distribución regular.",
+        "en": "The Pokémon Company International says there will not be enough English quantities for regular distribution."
+      },
+      "why": {
+        "es": "Nintenderos presenta el anuncio como confirmación de rumores previos; no se da fecha concreta.",
+        "en": "Nintenderos presents it as confirming earlier rumours; no exact date is given."
+      },
+      "sources": [
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/2026/12/jcc-pokemon-dara-prioridad-a-las-cartas-en-espanol-latino-en-latinoamerica-y-reducira-drasticamente-la-distribucion-en-ingles/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Nintenderos, The Pokémon Company International pondrá el español latinoamericano como idioma prioritario en la comercialización y el desarrollo del JCC Pokémon en Latinoamérica. Las cartas en inglés se reducirán mucho en la región.",
+          "El aviso, difundido en un mensaje de Centro Pokémon del 13 de diciembre, dice que las cartas en inglés «empezarán a desaparecer». El artículo no aporta cifras ni fecha de entrada en vigor y habla de confirmación de rumores."
+        ],
+        "en": [
+          "According to Nintenderos, The Pokémon Company International will make Latin American Spanish the priority language for marketing and developing the Pokémon TCG in Latin America. English cards will be sharply reduced in the region.",
+          "The notice, shared in a Centro Pokémon post dated December 13, says English cards will \"begin to disappear.\" The article gives no figures or effective date and describes it as confirming rumours."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "nWay, estudio de Power Rangers: Battle for the Grid (2019), anuncia su cierre.",
+        "en": "nWay, the studio behind 2019's Power Rangers: Battle for the Grid, has announced it is shutting down."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down"
+      }
+    },
+    {
+      "text": {
+        "es": "Epic Games calificó de «engañoso» un vídeo de Ali-A sobre un rumoreado Infinite Token de Fortnite y confirma que ya se retiró.",
+        "en": "Epic Games called an Ali-A video on a rumoured Fortnite Infinite Token \"misleading\" and confirmed it has been taken down."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down"
+      }
+    },
+    {
+      "text": {
+        "es": "Marathon recibirá a finales de mes Cryo Archive, contenido PvE, y un mapa nuevo en marzo de 2027.",
+        "en": "Marathon gets a PvE Cryo Archive later this month and a new map in March 2027."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/"
+      }
+    },
+    {
+      "text": {
+        "es": "El repositorio de GZDoom en GitHub queda archivado un año después de la división de la comunidad; PC Gamer dice que UZDoom lo ha ido sustituyendo.",
+        "en": "GZDoom's GitHub repository has been archived a year after the community split; PC Gamer says UZDoom has largely replaced it."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/"
+      }
+    },
+    {
+      "text": {
+        "es": "Sega abre una votación para elegir qué sagas clásicas volverán al foco en el «Sega Universe» en 2027.",
+        "en": "Sega has opened a fan vote on which classic franchises return to the spotlight in the \"Sega Universe\" in 2027."
+      },
+      "source": {
+        "name": "Nintenderos",
+        "url": "https://www.nintenderos.com/2026/12/sega-nos-permite-votar-por-las-sagas-clasicas-que-queremos-que-regresen-en-2027/"
+      }
+    },
+    {
+      "text": {
+        "es": "Koei Tecmo anuncia Romance of the Three Kingdoms XV, en el 40.º aniversario de la serie.",
+        "en": "Koei Tecmo announces Romance of the Three Kingdoms XV as the series celebrates its 40th anniversary."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv"
+      }
+    },
+    {
+      "text": {
+        "es": "Sony registra una patente para detectar cuándo un jugador está a punto de abandonar por frustración y ofrecerle ayudas.",
+        "en": "Sony has filed a patent to detect when a player may rage-quit and offer help."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026347002/sony-registra-una-curiosa-patente-centrada-en-los-jugadores-que-hacen-ragequit-en-plena-partida/"
+      }
+    },
+    {
+      "text": {
+        "es": "Honkai: Star Rail y Zenless Zone Zero cruzan personajes: Ellen Joe y Astra Yao encabezan la v4.8 el 23 de diciembre.",
+        "en": "Honkai: Star Rail and Zenless Zone Zero swap characters: Ellen Joe and Astra Yao headline v4.8 on December 23."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/honkai-star-rail-fills-time-before-major-ps5-update-with-zenless-zone-zero-crossover"
+      }
+    },
+    {
+      "text": {
+        "es": "El productor de Pragmata, Naoto Oyama, recuerda que el juego estuvo a punto de cancelarse durante su desarrollo.",
+        "en": "Pragmata producer Naoto Oyama recalls the game came close to being cancelled during development."
+      },
+      "source": {
+        "name": "Nintenderos",
+        "url": "https://www.nintenderos.com/nintendo-switch-2/el-productor-de-pragmata-recuerda-cuando-el-juego-estuvo-a-punto-de-cancelarse/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Path of Exile 2 1.0",
+      "platforms": "PC, PS5, Xbox Series",
+      "note": {
+        "es": "Ya disponible (11 de diciembre)",
+        "en": "Out now (December 11)"
+      },
+      "url": "https://insider-gaming.com/path-of-exile-2-surpasses-682k-steam-players-with-1-0-launch/"
+    },
+    {
+      "title": "Halo: Campaign Evolved – Firefight (gratis)",
+      "platforms": "PS5, Xbox Series, PC",
+      "note": {
+        "es": "15 de diciembre",
+        "en": "December 15"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update"
+    },
+    {
+      "title": "Marathon: Cryo Archive (PvE)",
+      "platforms": "PC, consolas",
+      "note": {
+        "es": "Finales de diciembre",
+        "en": "Late December"
+      },
+      "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/"
+    },
+    {
+      "title": "Honkai: Star Rail v4.8",
+      "platforms": "PS5, PC, móvil",
+      "note": {
+        "es": "23 de diciembre",
+        "en": "December 23"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/honkai-star-rail-fills-time-before-major-ps5-update-with-zenless-zone-zero-crossover"
+    },
+    {
+      "title": "25+ juegos de PS5 y PS Plus de la semana",
+      "platforms": "PS5",
+      "note": {
+        "es": "Del 14 al 20 de diciembre",
+        "en": "December 14–20"
+      },
+      "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-this-week-14th-20th-december"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "La comunidad de EVE Online teme que la brecha de datos delate a jugadores de sus redes de espionaje.",
+        "en": "EVE Online's community fears the data breach could unmask players in its spy networks."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/"
+      }
+    },
+    {
+      "text": {
+        "es": "Tarkov, caído sin fecha de regreso: los jugadores especulan con un ciberataque, sin confirmar.",
+        "en": "With Tarkov down and no return date, players speculate about a cyberattack, unconfirmed."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/"
+      }
+    },
+    {
+      "text": {
+        "es": "La polémica del vídeo de Ali-A sobre el Infinite Token de Fortnite llevó a retirarlo.",
+        "en": "Outcry over Ali-A's Fortnite Infinite Token video led to its removal."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down"
+      }
+    },
+    {
+      "text": {
+        "es": "Críticas por el precio de la suscripción de Microsoft Solitaire, que sube a 20 dólares al año.",
+        "en": "Backlash over Microsoft Solitaire's subscription rising to $20 a year."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328"
+      }
+    },
+    {
+      "text": {
+        "es": "Vandal recoge que una policía de EE. UU. registró menos llamadas por delitos tras el estreno de GTA 6.",
+        "en": "Vandal reports a US police department logged fewer crime calls after GTA 6 launched."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026347009/el-efecto-gta-6-en-la-vida-real-la-policia-registra-una-caida-en-las-llamadas-por-delitos-tras-su-estreno/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "BioShock: Legacy Collection",
+      "url": "https://store.steampowered.com/app/1417/"
+    },
+    {
+      "name": "Spyro™ Reignited Trilogy",
+      "url": "https://store.steampowered.com/app/996580/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "url": "https://store.steampowered.com/app/4150720/"
+    },
+    {
+      "name": "BioShock Infinite: Legacy Edition",
+      "url": "https://store.steampowered.com/app/8870/"
+    },
+    {
+      "name": "Quadrillion Carrots",
+      "url": "https://store.steampowered.com/app/5152560/"
+    }
+  ]
+}
