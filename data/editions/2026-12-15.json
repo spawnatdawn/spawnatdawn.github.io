@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-15",
+  "headline": {
+    "es": "El remake de KOTOR se declara libre de IA mientras Larian fija el gameplay de Divinity y Xbox se disculpa por sus bloqueos con GTA 6",
+    "en": "The KOTOR remake goes on record as AI-free as Larian dates Divinity's gameplay and Xbox backtracks on its GTA 6 suspensions"
+  },
+  "intro": {
+    "es": "Saber detalla su Knights of the Old Republic y descarta la IA, Larian enseñará 90 minutos de Divinity el 22 de abril y Nintendo endurece las normas de la eShop contra el «slop».",
+    "en": "Saber details its Knights of the Old Republic and rules out AI, Larian will show 90 minutes of Divinity on April 22 and Nintendo tightens eShop rules against slop."
+  },
+  "stories": [
+    {
+      "id": "kotor-remake-sin-dnd-sin-ia-bastila-jennifer-hale",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/fa411a23deec184b78aaed02276b5c480f1ec013/header.jpg",
+        "credit": "Saber Interactive Inc. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2715540/"
+      },
+      "title": {
+        "es": "El remake de Star Wars: KOTOR deja atrás las reglas de D&D, no usa IA y recupera a Jennifer Hale como Bastila",
+        "en": "Star Wars: KOTOR remake drops D&D rules, uses no AI and brings back Jennifer Hale as Bastila"
+      },
+      "dek": {
+        "es": "Saber Interactive detalla cambios de combate, protagonista con voz y más opciones, y aclara que no hay acuerdo con Game Pass.",
+        "en": "Saber Interactive details combat changes, a voiced protagonist and more choices, and clarifies there is no Game Pass deal."
+      },
+      "why": {
+        "es": "El estudio promete fidelidad a la historia original, pero con un sistema y una narrativa claramente renovados y sin fecha de lanzamiento.",
+        "en": "The studio promises fidelity to the original story, but with clearly renewed systems and narrative, and still no release date."
+      },
+      "sources": [
+        { "name": "Xbox Wire", "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/" },
+        { "name": "Kotaku", "url": "https://kotaku.com/kotor-remake-new-choices-romance-dark-side-2001008535" },
+        { "name": "Kotaku (IA)", "url": "https://kotaku.com/star-wars-knights-of-the-old-republic-dev-on-genai-we-love-droids-but-we-dont-use-ai-2001008523" },
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026348008/star-wars-kotor-remake-no-esta-confirmado-en-xbox-game-pass-pese-a-lo-indicado-por-un-trailer-filtrado/" },
+        { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/" }
+      ],
+      "body": {
+        "es": [
+          "Xbox Wire confirma que Jennifer Hale volverá a dar voz a Bastila Shan, a la que el equipo quiere resaltar como deuteragonista. El remake, de Saber Interactive con Lucasfilm Games, apuesta por combate en tiempo real con pausa táctica, habilidades de la Fuerza en grupo y, por primera vez, un protagonista con voz. Según Kotaku, los directores Ivan Zorkić y Uroš Banješević prometen más caminos del lado oscuro y luminoso, romances «ampliados» y algunos detalles distintos respecto al original, sin quitar nada.",
+          "Los directores también dijeron a Kotaku que no se usa IA generativa en ninguna parte del desarrollo, ni siquiera en el código: «Amamos a los droides, pero no usamos IA». PC Gamer titula que el juego ya no se basa en las mecánicas de D&D, aunque sigue siendo táctico y por grupos. Por último, Vandal recoge que Tim Willits, de Saber, atribuyó a un error la mención a Game Pass en un tráiler filtrado: no hay acuerdo firmado ni fecha anunciada."
+        ],
+        "en": [
+          "Xbox Wire confirms Jennifer Hale will again voice Bastila Shan, whom the team wants to highlight as a deuteragonist. The remake, from Saber Interactive with Lucasfilm Games, features real-time combat with tactical pause, party-based Force abilities and, for the first time, a voiced protagonist. According to Kotaku, directors Ivan Zorkić and Uroš Banješević promise fuller dark and light side paths, \"expanded\" romances and some details that differ from the original, without removing anything.",
+          "The directors also told Kotaku no generative AI is used anywhere in development, including code: \"We love droids, but we don't use AI.\" PC Gamer's headline says the game is no longer based on D&D mechanics, though it stays tactical and party-based. Finally, Vandal reports Saber's Tim Willits blamed a mistake for the Game Pass mention in a leaked trailer: no deal is signed and no date announced."
+        ]
+      }
+    },
+    {
+      "id": "divinity-gameplay-pax-east-22-abril-90-minutos-larian",
+      "category": "juegos",
+      "title": {
+        "es": "Larian enseñará 90 minutos de Divinity en la PAX East el 22 de abril de 2027",
+        "en": "Larian will show 90 minutes of Divinity at PAX East on April 22, 2027"
+      },
+      "dek": {
+        "es": "Swen Vincke promete juego «en directo y sin editar» y asegura que su elección y consecuencia dejan a Baldur's Gate 3 «como un juego lineal».",
+        "en": "Swen Vincke promises live, unedited gameplay and says its choice and consequence make Baldur's Gate 3 \"look linear.\""
+      },
+      "why": {
+        "es": "Es el primer vistazo de juego real a un RPG anunciado en The Game Awards 2025, aún sin fecha ni plataformas confirmadas.",
+        "en": "It is the first real gameplay look at an RPG revealed at The Game Awards 2025, still without a confirmed date or platforms."
+      },
+      "sources": [
+        { "name": "VGC", "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/" },
+        { "name": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/baldurs-gate-3-dev-announces-90-minute-divinity-gameplay-blowout-for-2027" },
+        { "name": "Eurogamer.es", "url": "https://www.eurogamer.es/el-primer-gameplay-de-divinity-se-mostrara-en-la-pax-east-el-22-de-abril-de-2027" },
+        { "name": "Gematsu", "url": "https://www.gematsu.com/2026/12/divinity-gameplay-reveal-set-for-pax-east-2027" }
+      ],
+      "body": {
+        "es": [
+          "Larian Studios mostrará por primera vez 90 minutos de gameplay de Divinity el jueves 22 de abril de 2027 en la PAX East de Boston. Swen Vincke comentará las imágenes en directo desde el escenario y, según VGC, el vídeo también se emitirá en línea. Los asistentes podrán además ver alternativas de la misma partida a puerta cerrada.",
+          "Vincke asegura que el juego está pensado para «empequeñecer» a Baldur's Gate 3 y que la cantidad de decisiones y consecuencias hace que aquel «parezca lineal». Promete «sin tráileres ni trucos, solo gameplay puro y sin editar». Los medios consultados no dan fecha de lanzamiento ni plataformas para este RPG por turnos ambientado en Rivellon."
+        ],
+        "en": [
+          "Larian Studios will show 90 minutes of Divinity gameplay for the first time on Thursday, April 22, 2027 at PAX East in Boston. Swen Vincke will provide live commentary on stage and, per VGC, the footage will also stream online. Attendees can also see alternate permutations of the same playthrough behind closed doors.",
+          "Vincke says the game is meant to \"dwarf\" Baldur's Gate 3 and that the sheer amount of choice and consequence makes that game \"look linear.\" He promises \"no trailers, no trickery, just pure, unedited live gameplay.\" The outlets checked give no release date or platforms for the turn-based RPG set in Rivellon."
+        ]
+      }
+    },
+    {
+      "id": "xbox-suspensiones-erroneas-logro-gta-6-palabrota",
+      "category": "xbox",
+      "title": {
+        "es": "Xbox admite que suspendió cuentas por error tras un logro de GTA 6 con una palabrota en el título",
+        "en": "Xbox admits it wrongly suspended accounts over a GTA 6 achievement with profanity in its name"
+      },
+      "dek": {
+        "es": "La compañía dice que ya aplicó una corrección y que retira las sanciones impuestas por este motivo.",
+        "en": "The company says it has issued a fix and is removing suspensions given for this reason."
+      },
+      "why": {
+        "es": "Deja en evidencia cómo la moderación automática puede castigar a jugadores por lo que muestra un juego, no por lo que hacen.",
+        "en": "It shows how automated moderation can punish players for what a game displays, not for what they do."
+      },
+      "sources": [
+        { "name": "VGC", "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/" },
+        { "name": "Pure Xbox", "url": "https://www.purexbox.com/news/2026/12/xbox-is-reversing-player-bans-for-earning-a-gta-6-achievement" },
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026348020/un-logro-de-gta-6-provoco-que-xbox-suspendiera-a-jugadores-por-una-automatizacion-de-ia/" }
+      ],
+      "body": {
+        "es": [
+          "Según VGC, GTA 6 premia la compleción del Capítulo 2 con un logro cuyo título contiene una palabrota. Al compartirse automáticamente en el feed de actividad, otros jugadores lo reportaron y el sistema automático impuso suspensiones de dos días por infringir las normas de la comunidad, que bloqueaban el multijugador, la comunicación y la subida de contenido.",
+          "Xbox Support reconoció que algunas cuentas fueron «suspendidas incorrectamente» y que ha aplicado una corrección y está retirando esas sanciones. No ha precisado cuántos jugadores se vieron afectados. Quien no quiera que sus logros se compartan puede desactivar el feed de actividad en los ajustes."
+        ],
+        "en": [
+          "According to VGC, GTA 6 rewards completing Chapter 2 with an achievement whose title contains profanity. Once automatically shared to the activity feed, other players reported it and the automated system issued two-day suspensions for Community Standards violations, blocking multiplayer, communication and media uploads.",
+          "Xbox Support acknowledged some accounts were \"incorrectly suspended\" and says it has issued a fix and is removing those suspensions. It has not said how many players were affected. Anyone who does not want achievements shared can turn off the activity feed in settings."
+        ]
+      }
+    },
+    {
+      "id": "nintendo-eshop-nuevas-normas-copias-slop-6-enero-2027",
+      "category": "nintendo",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nintendo-Switch-Console-Docked-wJoyConRB.jpg/1280px-Nintendo-Switch-Console-Docked-wJoyConRB.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nintendo-Switch-Console-Docked-wJoyConRB.jpg/960px-Nintendo-Switch-Console-Docked-wJoyConRB.jpg",
+        "credit": "Evan-Amos / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Console-Docked-wJoyConRB.jpg",
+        "license": "Public domain"
+      },
+      "title": {
+        "es": "Nintendo endurece las normas de la eShop contra copias y juegos de baja calidad",
+        "en": "Nintendo tightens eShop rules against copycats and low-effort games"
+      },
+      "dek": {
+        "es": "Las nuevas pautas, que según medios entrarían en vigor el 6 de enero de 2027, permiten limitar juegos o expulsar a editores.",
+        "en": "The new guidelines, reported to take effect January 6, 2027, allow limiting games or removing publishers."
+      },
+      "why": {
+        "es": "Nintendo Life pide ver si de verdad reducen el «eSlop», que sigue apareciendo casi a diario en la tienda.",
+        "en": "Nintendo Life wants to see whether they truly cut \"eSlop,\" which still appears almost daily in the store."
+      },
+      "sources": [
+        { "name": "Game Developer", "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games" },
+        { "name": "Nintendo Life", "url": "https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop" },
+        { "name": "3DJuegos", "url": "https://www.3djuegos.com/nintendo-switch/noticias/juegos-basura-tienen-nuevo-enemigo-nintendo-compania-fin-se-ha-puesto-seria-ha-tomado-medidas-slop" }
+      ],
+      "body": {
+        "es": [
+          "Game Developer cuenta que Nintendo ha actualizado sus pautas de contenido para Switch y Switch 2 y que verificó la autenticidad de la captura difundida por Simon Carless, de GameDiscoverCo. Se prohíben, entre otros, la reutilización masiva de assets, imitar a otro juego o franquicia sin permiso, engañar con la ficha de la tienda, los bugs graves sin resolver y la producción en serie de títulos casi idénticos.",
+          "Nintendo podrá limitar la visibilidad de un juego de forma temporal o permanente y, según Nintendo Life y 3DJuegos, incluso suspender o eliminar cuentas de desarrollador. Las dos fuentes sitúan la entrada en vigor el 6 de enero de 2027; Game Developer no da fecha y esperaba respuesta de Nintendo. No está claro si afecta a juegos ya publicados."
+        ],
+        "en": [
+          "Game Developer reports Nintendo has updated its content guidelines for Switch and Switch 2 and says it verified the authenticity of the screenshot shared by GameDiscoverCo's Simon Carless. Among other things they bar heavy asset reuse, imitating another game or franchise without permission, misleading store pages, significant unresolved bugs and mass-produced near-identical titles.",
+          "Nintendo may limit a game's visibility temporarily or permanently and, per Nintendo Life and 3DJuegos, even suspend or delete developer accounts. Both place the effective date at January 6, 2027; Game Developer gives no date and was awaiting Nintendo's comment. It is unclear whether published games are affected."
+        ]
+      }
+    },
+    {
+      "id": "rahul-kohli-saros-no-me-gusta-la-comunidad-actuar-videojuegos",
+      "category": "playstation",
+      "title": {
+        "es": "Rahul Kohli, protagonista de Saros, duda de volver a los videojuegos: «No me gusta la comunidad»",
+        "en": "Saros lead Rahul Kohli questions returning to games: \"I don't like the community\""
+      },
+      "dek": {
+        "es": "El actor lo dijo en el pódcast de Troy Baker, tras recibir críticas y mensajes hostiles tras el estreno del juego de Housemarque.",
+        "en": "The actor said it on Troy Baker's podcast after criticism and hostile messages following the Housemarque game's launch."
+      },
+      "why": {
+        "es": "Reabre el debate sobre el acoso a intérpretes y creadores, mientras Kohli opta por no comprometerse a más juegos.",
+        "en": "It reopens the debate on harassment of performers and creators, as Kohli declines to commit to more games."
+      },
+      "sources": [
+        { "name": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/i-dont-like-the-community-saros-star-says-he-may-not-act-in-games-anymore" },
+        { "name": "Kotaku", "url": "https://kotaku.com/saros-rahul-kohli-game-awards-best-performance-racist-controversy-2001008562" },
+        { "name": "GameSpot", "url": "https://www.gamespot.com/articles/saros-actor-reacts-to-backlash-and-how-gaming-is-a-battleground/" }
+      ],
+      "body": {
+        "es": [
+          "Según Push Square, Rahul Kohli, que da vida a Arjun en Saros (Housemarque, PS5, 30 de abril de 2026), dijo en el pódcast Point It Out de Polygon, con Troy Baker, que quizá no actúe en otro juego. Calificó a la comunidad de «demasiado campo de batalla» y afirmó que, cuando sale un juego, «el público ya tiene los cuchillos fuera». Dijo que ama el medio y la captura de movimiento.",
+          "Kotaku añade que Saros fue blanco de una ola de desinformación en guerras culturales con mensajes hostiles, a menudo racistas, dirigidos a él. Kohli estuvo nominado a Mejor interpretación en The Game Awards; el premio fue para Manni L. Perez por GTA 6. Baker le aconsejó centrarse en quienes tienen la mente abierta."
+        ],
+        "en": [
+          "According to Push Square, Rahul Kohli, who plays Arjun in Saros (Housemarque, PS5, April 30, 2026), said on Polygon's Point It Out podcast with Troy Baker that he may not act in another game. He called the community \"too much of a battleground\" and said \"whenever you put out a game, the audience already has knives out.\" He said he loves the medium and motion capture.",
+          "Kotaku adds that Saros became the target of a culture-war misinformation cycle, with hostile, often racist messages aimed at him. Kohli was nominated for Best Performance at The Game Awards; the award went to Manni L. Perez for GTA 6. Baker advised him to focus on open-minded fans."
+        ]
+      }
+    },
+    {
+      "id": "halo-campaign-evolved-firefight-gratis-15-diciembre",
+      "category": "xbox",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/30d8542d35d7919b34e5f5dbe955d04c3f99e6da/header.jpg",
+        "credit": "Xbox Game Studios / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2806050/"
+      },
+      "title": {
+        "es": "Halo: Campaign Evolved recibe hoy Firefight, gratis y con juego cruzado",
+        "en": "Halo: Campaign Evolved gets Firefight today, free and with crossplay"
+      },
+      "dek": {
+        "es": "Nueve modos para hasta cuatro jugadores, diez mapas nuevos y puntuaciones en la campaña.",
+        "en": "Nine modes for up to four players, ten new maps and campaign scoring."
+      },
+      "why": {
+        "es": "Recupera uno de los modos cooperativos más queridos de la saga y lo lleva a Xbox, PS5 y PC.",
+        "en": "It revives one of the series' best-loved co-op modes and brings it to Xbox, PS5 and PC."
+      },
+      "sources": [
+        { "name": "Xbox Wire", "url": "https://news.xbox.com/en-us/2026/12/14/halo-campaign-evolved-firefight-release-date/" },
+        { "name": "VGC", "url": "https://www.videogameschronicle.com/news/halo-campaign-evolved-is-getting-a-free-co-op-pve-firefight-update-this-week/" },
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026348016/halo-campaing-evolved-recibe-el-modo-tiroteo-cooperativo-y-otras-novedades-de-peso-esta-semana/" }
+      ],
+      "body": {
+        "es": [
+          "La actualización gratuita llega el martes 15 de diciembre, según Xbox Wire. VGC detalla nueve modos de Firefight para hasta cuatro jugadores, con pantalla dividida para dos en local, entre ellos Clásico, Ilimitado y variantes temáticas como Rocketfight, Sniperfight y Floodfight, además de diez mapas inspirados en lugares de la campaña.",
+          "También incluye 33 personalizaciones de armadura y armas desbloqueables con desafíos, un modo Teatro para rever partidas, tres variantes de enemigos nuevas y puntuaciones, tiempos de referencia y puntuación de campaña para las diez misiones y la operación Meteorite. El emparejamiento tiene juego cruzado entre Xbox, PS5 y PC."
+        ],
+        "en": [
+          "The free update arrives Tuesday, December 15, per Xbox Wire. VGC details nine Firefight modes for up to four players, with two-player local split-screen, including Classic, Unlimited and themed variants such as Rocketfight, Sniperfight and Floodfight, plus ten maps inspired by campaign locations.",
+          "It also adds 33 armour and weapon customisations unlocked via challenges, a Theater mode for replaying sessions, three new enemy variants, and scoring, par times and campaign scoring for all ten missions and Operation: Meteorite. Matchmaking has crossplay across Xbox, PS5 and PC."
+        ]
+      }
+    },
+    {
+      "id": "forza-horizon-6-racers-paradise-okinawa-21-enero-2027",
+      "category": "xbox",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4439240/fd69a52967b4b86a36d3511db30d9f44c70cbe4f/ss_fd69a52967b4b86a36d3511db30d9f44c70cbe4f.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4439240/56c574c2654e77005735bfb4c7c642763e125243/header.jpg",
+        "credit": "Xbox Game Studios / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4439240/"
+      },
+      "title": {
+        "es": "Forza Horizon 6 enseña 15 minutos de Racers Paradise, su expansión en Okinawa, el 21 de enero",
+        "en": "Forza Horizon 6 shows 15 minutes of Racers Paradise, its Okinawa expansion, out January 21"
+      },
+      "dek": {
+        "es": "Playground Games lo describe como el mayor mapa que ha hecho para una expansión.",
+        "en": "Playground Games describes it as the biggest map it has made for an expansion."
+      },
+      "why": {
+        "es": "Es de pago y requiere el juego base, aunque las ediciones Premium y Ultimate lo incluyen.",
+        "en": "It is paid and needs the base game, though Premium and Ultimate editions include it."
+      },
+      "sources": [
+        { "name": "Pure Xbox", "url": "https://www.purexbox.com/news/2026/12/heres-your-first-look-at-gameplay-of-racers-paradise-forza-horizons-biggest-expansion-map-to-date" },
+        { "name": "Gematsu", "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-15-minutes-of-gameplay" },
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026348018/forza-horizon-6-presume-de-su-recreacion-de-japon-con-un-extenso-gameplay-de-racers-paradise-el-nuevo-dlc/" }
+      ],
+      "body": {
+        "es": [
+          "Pure Xbox informa de que Racers Paradise llegará el 21 de enero de 2027 y se ambienta en Okinawa, con biomas de islas tropicales, aguas poco profundas por las que se puede conducir y la nueva ciudad de Naha, la mayor que el estudio ha construido para una expansión. Playground Games publicó 15 minutos de gameplay nuevo.",
+          "Incluye carreras eliminatorias, cuatro escenas de competición, una campaña contra el invicto Tae-jun Kinjo («Leyenda del Sur»), una emisora nueva y diez coches, entre ellos el Ferrari SF90 XX Stradale de 2024. El juego base está en Xbox Series X|S y PC; la fuente no concreta las plataformas de la expansión."
+        ],
+        "en": [
+          "Pure Xbox reports Racers Paradise arrives January 21, 2027 and is set in Okinawa, with tropical island biomes, drivable shallow waters and the new city of Naha, the largest the studio has built for an expansion. Playground Games published 15 minutes of new gameplay.",
+          "It includes knockout races, four racing scenes, a campaign against the undefeated Tae-jun Kinjo (\"Legend of the South\"), a new radio station and ten cars, among them the 2024 Ferrari SF90 XX Stradale. The base game is on Xbox Series X|S and PC; the source does not specify the expansion's platforms."
+        ]
+      }
+    },
+    {
+      "id": "epic-games-coo-daniel-vogel-ia-gta-6-polemica",
+      "category": "industria",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Epic_Games_office.jpg/1280px-Epic_Games_office.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Epic_Games_office.jpg/960px-Epic_Games_office.jpg",
+        "credit": "Sergey Galyonkin / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Epic_Games_office.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "title": {
+        "es": "El COO de Epic dice que un juego como GTA 6 no está «fuera del alcance» de la IA",
+        "en": "Epic's COO says a game like GTA 6 is not \"out of reach\" for AI"
+      },
+      "dek": {
+        "es": "Daniel Vogel habló de «unos pocos meses» frente a la década que tardó Rockstar; muchos usuarios lo vieron irrespetuoso.",
+        "en": "Daniel Vogel spoke of \"a few months\" versus the decade Rockstar took; many users found it disrespectful."
+      },
+      "why": {
+        "es": "Llega justo cuando varios galardonados en The Game Awards defendían la creatividad humana.",
+        "en": "It comes just after Game Awards speakers stressed human creativity."
+      },
+      "sources": [
+        { "name": "Kotaku", "url": "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621" },
+        { "name": "IGN", "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai" }
+      ],
+      "body": {
+        "es": [
+          "Según Kotaku, Daniel Vogel, director de operaciones de Epic Games, escribió en X, tras la victoria de GTA 6 como Juego del Año, que un juego en el que Rockstar invirtió una década podría hacerse con IA en «unos pocos meses». Dijo que GTA es «una obra maestra de funciones descomponibles, pero ninguna está fuera del alcance de la IA».",
+          "Admitió que la parte que seguiría necesitando mucha gente sería la «validación humana de la diversión». Kotaku dice que muchas respuestas calificaron los comentarios de irrespetuosos hacia Rockstar y recuerda que en The Game Awards se subrayó el valor de la creatividad humana. IGN resume la declaración con un matiz de plazo similar."
+        ],
+        "en": [
+          "According to Kotaku, Epic Games COO Daniel Vogel wrote on X, after GTA 6 won Game of the Year, that a game Rockstar spent a decade on could be made with AI in \"a few months.\" He said GTA is \"a masterpiece of decomposable features, but none of them are out of reach of AI.\"",
+          "He conceded the part still needing many people would be \"human validation of fun.\" Kotaku says many replies called the comments disrespectful to Rockstar and notes speakers at The Game Awards stressed the value of human creativity. IGN summarises the statement with a similar timeframe."
+        ]
+      }
+    },
+    {
+      "id": "discovery-days-steam-next-fest-febrero-2027-cancelado-ia",
+      "category": "pc",
+      "title": {
+        "es": "Discovery Days, un evento de demos «curadas por humanos», cubre el hueco del Steam Next Fest de febrero",
+        "en": "\"Human-curated\" Discovery Days steps in for the cancelled February Steam Next Fest"
+      },
+      "dek": {
+        "es": "Se celebrará del 22 de febrero al 1 de marzo de 2027, después de que Valve cancelara el Next Fest por un exceso de entradas con IA.",
+        "en": "It runs February 22 to March 1, 2027, after Valve cancelled Next Fest over a flood of AI-driven submissions."
+      },
+      "why": {
+        "es": "Muestra que parte de la industria busca alternativas para destacar demos sin que se pierdan entre el volumen generado con IA.",
+        "en": "It shows part of the industry seeking ways to surface demos without losing them among AI-generated volume."
+      },
+      "sources": [
+        { "name": "Kotaku", "url": "https://kotaku.com/human-curated-discovery-days-event-wants-to-fill-the-void-left-by-the-february-2027-steam-next-fest-canceled-due-to-ai-2001008620" },
+        { "name": "GameSpot", "url": "https://www.gamespot.com/articles/tired-of-game-demo-slop-discovery-days-wants-to-help-you-find-the-good-stuff/" }
+      ],
+      "body": {
+        "es": [
+          "Kotaku cuenta que Valve canceló el Steam Next Fest de febrero de 2027 pocos meses antes de la fecha porque sus procesos de envío se vieron desbordados por entradas generadas con IA. Discovery Days pretende llenar ese hueco con una semana de juegos futuros, del 22 de febrero al 1 de marzo.",
+          "Lo presenta Lucy James, autora del boletín lookingfor.game, desde la plataforma Player.gg, de FirstLook.gg, con Twitch, TikTok, Discord y Medal.tv como socios. Dos emisiones en directo abrirán y cerrarán la semana, una de ellas desde San Francisco con Kinda Funny Games."
+        ],
+        "en": [
+          "Kotaku reports Valve cancelled the February 2027 Steam Next Fest only months ahead because its submission processes were overwhelmed by AI-driven entries. Discovery Days aims to fill the gap with a week showcasing upcoming games, February 22 to March 1.",
+          "It is hosted by Lucy James, author of the lookingfor.game newsletter, on FirstLook.gg's Player.gg platform, with Twitch, TikTok, Discord and Medal.tv as partners. Two live showcases bookend the week, one hosted in San Francisco by Kinda Funny Games."
+        ]
+      }
+    },
+    {
+      "id": "hollow-knight-silksong-sea-of-sorrow-pico-253000-steam",
+      "category": "indie",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/capsule_616x353.jpg",
+        "credit": "Team Cherry / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1030300/"
+      },
+      "title": {
+        "es": "Silksong: Sea of Sorrow, expansión gratuita, devuelve al juego a más de 253.000 jugadores en Steam",
+        "en": "Silksong's free Sea of Sorrow expansion brings it back above 253,000 Steam players"
+      },
+      "dek": {
+        "es": "Está lejos del máximo del lanzamiento, pero Vandal habla de cifras de récord para una expansión.",
+        "en": "Well short of launch peak, but Vandal calls the figures a record for the expansion."
+      },
+      "why": {
+        "es": "Vuelve a poner en la conversación al metroidvania de Team Cherry un año largo después de su estreno.",
+        "en": "It puts Team Cherry's metroidvania back in conversation over a year after launch."
+      },
+      "sources": [
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026348012/hollow-knight-silksong-alcanza-cifras-de-record-en-steam-gracias-a-la-expansion-sea-of-sorrow/" },
+        { "name": "Nintendo Life", "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hollow-knight-silksong-sea-of-sorrow" }
+      ],
+      "body": {
+        "es": [
+          "Team Cherry publicó Sea of Sorrow el viernes 11 de diciembre. Según Vandal, SteamDB registró ese día un pico de 253.276 jugadores simultáneos en Steam, frente a los 587.150 del lanzamiento del juego, el 1 de septiembre de 2025. La expansión es gratuita y llega a PC y consolas, entre ellas Switch 2, PS5 y Xbox Series.",
+          "Nintendo Life la valora en su mini-reseña de Switch 2 como una expansión «que merece la pena saquear»: tras un año sin jugar, el autor volvió rápido al ritmo del juego. La web también anunció una nueva actualización para Switch y Switch 2."
+        ],
+        "en": [
+          "Team Cherry released Sea of Sorrow on Friday, December 11. According to Vandal, SteamDB logged a peak of 253,276 concurrent Steam players that day, against the game's 587,150 launch peak on September 1, 2025. The expansion is free and available on PC and consoles, including Switch 2, PS5 and Xbox Series.",
+          "Nintendo Life's Switch 2 mini-review calls it a DLC \"worth plundering\": after a year away, the reviewer quickly got back into the game's rhythm. Nintendo Life also reported a new update for Switch and Switch 2."
+        ]
+      }
+    },
+    {
+      "id": "escape-from-tarkov-vuelve-tras-28-horas-caido-battlestate",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg",
+        "credit": "Battlestate Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3932890/"
+      },
+      "title": {
+        "es": "Escape from Tarkov vuelve en silencio tras 28 horas caído; Battlestate habla de fallos en el backend",
+        "en": "Escape from Tarkov returns quietly after 28 hours down; Battlestate cites backend faults"
+      },
+      "dek": {
+        "es": "El fundador asegura que no hubo brechas de seguridad; todos los jugadores han recibido cajas de botín.",
+        "en": "The founder says there was no security breach; all players received loot crates."
+      },
+      "why": {
+        "es": "Cierra la incertidumbre del fin de semana, aunque Battlestate no ha explicado del todo la causa.",
+        "en": "It ends the weekend's uncertainty, though Battlestate has not fully explained the cause."
+      },
+      "sources": [
+        { "name": "Insider Gaming", "url": "https://insider-gaming.com/tarkov-back-online-after-outage-maintenance/" },
+        { "name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/escape-from-tarkov/noticias/uno-shooters-jugados-mundo-lleva-24-horas-caido-sus-creadores-aseguran-que-todo-esta-bien" }
+      ],
+      "body": {
+        "es": [
+          "Según Insider Gaming, el juego volvió a estar en línea poco antes de las 21:00 UTC del 14 de diciembre, sin anuncio oficial, tras unas 28 horas de caída. Battlestate había hablado de seis horas de mantenimiento, luego ampliado sin plazo. Tarkov Arena se recuperó antes que el juego principal y todos los jugadores recibieron cajas de botín.",
+          "3DJuegos recoge que el fundador, Nikita Buyanov, atribuyó el problema a fallos inesperados en el backend, aseguró que no hubo brechas de seguridad y pidió perdón; antes de la caída algunos jugadores vieron errores extraños, como un mapa renderizado en el cielo de otro. La causa exacta sigue sin detallarse."
+        ],
+        "en": [
+          "According to Insider Gaming, the game came back online shortly before 21:00 UTC on December 14, without an official announcement, after about 28 hours down. Battlestate had spoken of six hours of maintenance, later extended indefinitely. Tarkov Arena recovered before the main game and all players received loot crates.",
+          "3DJuegos reports founder Nikita Buyanov blamed unexpected backend faults, said there was no security breach and apologised; before the outage some players saw odd bugs, such as one map rendering in another's sky. The exact cause remains unspecified."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Judas, lo nuevo de Ken Levine (Ghost Story Games), saldrá en Xbox Series X|S en 2027.",
+        "en": "Ken Levine's Judas, from Ghost Story Games, will launch on Xbox Series X|S in 2027."
+      },
+      "source": { "name": "Xbox Wire", "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/" }
+    },
+    {
+      "text": {
+        "es": "El parche 12.2 «Eclipse» de WoW: Midnight se retrasa a mediados de febrero (probablemente el 16) para pulirlo, dice Ion Hazzikostas.",
+        "en": "WoW: Midnight patch 12.2 \"Eclipse\" slips to mid-February (likely the 16th) for polish, says Ion Hazzikostas."
+      },
+      "source": { "name": "Kotaku", "url": "https://kotaku.com/world-of-warcrafts-next-major-patch-delayed-after-multiple-messy-releases-2001008609" }
+    },
+    {
+      "text": {
+        "es": "Final Fantasy 7 Revelation pedirá 250 GB de espacio en PC, según los requisitos oficiales de Square Enix.",
+        "en": "Final Fantasy 7 Revelation will need 250 GB of space on PC, per Square Enix's official requirements."
+      },
+      "source": { "name": "GameSpot", "url": "https://www.gamespot.com/articles/good-news-final-fantasy-7-revelation-wont-be-a-200gb-download-bad-news-its-much-bigger/" }
+    },
+    {
+      "text": {
+        "es": "MGM Studios e IO Interactive actualizan las ventas de 007 First Light: más de cinco millones de copias.",
+        "en": "MGM Studios and IO Interactive update 007 First Light sales: over five million copies."
+      },
+      "source": { "name": "Eurogamer.es", "url": "https://www.eurogamer.es/007-first-light-supera-los-cinco-millones-de-copias-vendidas" }
+    },
+    {
+      "text": {
+        "es": "Los trabajadores de Xbox confían menos en la dirección que a principios de año, según una encuesta interna de Microsoft.",
+        "en": "Xbox employees trust leadership less than earlier this year, per an internal Microsoft survey."
+      },
+      "source": { "name": "Eurogamer.es", "url": "https://www.eurogamer.es/los-trabajadores-de-xbox-estan-perdiendo-la-confianza-en-la-direccion-segun-una-encuesta-interna-de-microsoft" }
+    },
+    {
+      "text": {
+        "es": "Elden Ring se suma al programa «Disc to Digital» de Xbox, junto a otros títulos publicados por Bandai Namco.",
+        "en": "Elden Ring joins Xbox's Disc to Digital program, alongside other Bandai Namco-published games."
+      },
+      "source": { "name": "IGN", "url": "https://www.ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program" }
+    },
+    {
+      "text": {
+        "es": "Capcom anuncia un stream especial de Mega Man para el 16 de diciembre.",
+        "en": "Capcom announces a special Mega Man stream for December 16."
+      },
+      "source": { "name": "Eurogamer.es", "url": "https://www.eurogamer.es/capcom-anuncia-un-stream-especial-de-mega-man-para-el-16-de-diciembre" }
+    },
+    {
+      "text": {
+        "es": "Los responsables de Spyro: A Realm Beyond aseguran que el juego se hizo sin IA, igual que el remake de KOTOR.",
+        "en": "The team behind Spyro: A Realm Beyond says the game was made without AI, like the KOTOR remake."
+      },
+      "source": { "name": "Nintenderos", "url": "https://www.nintenderos.com/nintendo-switch-2/spyro-a-realm-beyond-y-star-wars-knights-of-the-old-republic-remake-no-han-usado-ia-en-sus-desarrollo-sus-responsables-lo-han-confirmado/" }
+    },
+    {
+      "text": {
+        "es": "Dusk, el clásico «boomer shooter», recibirá un modo cooperativo casi diez años después de su salida.",
+        "en": "Boomer shooter Dusk is getting a co-op mode almost ten years after release."
+      },
+      "source": { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/fps/foundational-boomer-shooter-dusk-is-about-to-get-a-co-op-mode-after-almost-10-years/" }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Halo: Campaign Evolved – Firefight (gratis)",
+      "platforms": "Xbox Series, PS5, PC",
+      "note": { "es": "Hoy, 15 de diciembre", "en": "Today, December 15" },
+      "url": "https://news.xbox.com/en-us/2026/12/14/halo-campaign-evolved-firefight-release-date/"
+    },
+    {
+      "title": "Hollow Knight: Silksong – Sea of Sorrow (gratis)",
+      "platforms": "PC, Switch, Switch 2, PS5, Xbox",
+      "note": { "es": "Ya disponible (11 de diciembre)", "en": "Out now (December 11)" },
+      "url": "https://vandal.elespanol.com/noticia/2026348012/hollow-knight-silksong-alcanza-cifras-de-record-en-steam-gracias-a-la-expansion-sea-of-sorrow/"
+    },
+    {
+      "title": "The Invincible",
+      "platforms": "Switch",
+      "note": { "es": "Llegó por sorpresa el 14 de diciembre", "en": "Shadow-dropped December 14" },
+      "url": "https://www.nintendolife.com/news/2026/12/sci-fi-mystery-the-invincible-shadow-drops-on-switch-today"
+    },
+    {
+      "title": "Honkai: Star Rail v4.8",
+      "platforms": "PS5, PC, móvil",
+      "note": { "es": "23 de diciembre", "en": "December 23" },
+      "url": "https://www.pushsquare.com/news/2026/12/honkai-star-rail-fills-time-before-major-ps5-update-with-zenless-zone-zero-crossover"
+    },
+    {
+      "title": "Forza Horizon 6: Racers Paradise",
+      "platforms": "Xbox Series, PC",
+      "note": { "es": "21 de enero de 2027", "en": "January 21, 2027" },
+      "url": "https://www.purexbox.com/news/2026/12/heres-your-first-look-at-gameplay-of-racers-paradise-forza-horizons-biggest-expansion-map-to-date"
+    },
+    {
+      "title": "They Are Here: Alien Abduction Horror",
+      "platforms": "—",
+      "note": { "es": "4 de febrero de 2027", "en": "February 4, 2027" },
+      "url": "https://www.gematsu.com/2026/12/they-are-here-alien-abduction-horror-launches-february-4-2027"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Debate sobre el comentario de Rahul Kohli («no me gusta la comunidad») y el acoso a intérpretes de juegos.",
+        "en": "Debate over Rahul Kohli's \"I don't like the community\" remark and harassment of game performers."
+      },
+      "source": { "name": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/i-dont-like-the-community-saros-star-says-he-may-not-act-in-games-anymore" }
+    },
+    {
+      "text": {
+        "es": "Críticas a Daniel Vogel, de Epic, por decir que GTA 6 «no está fuera del alcance de la IA».",
+        "en": "Backlash to Epic's Daniel Vogel saying GTA 6 is \"not out of reach\" for AI."
+      },
+      "source": { "name": "Kotaku", "url": "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621" }
+    },
+    {
+      "text": {
+        "es": "Los fans de The Witcher 4 discuten por el fichaje de Lady Gaga, según Kotaku.",
+        "en": "The Witcher 4 fandom argues over Lady Gaga's casting, per Kotaku."
+      },
+      "source": { "name": "Kotaku", "url": "https://kotaku.com/the-witcher-4-fandom-is-eating-itself-alive-over-lady-gagas-casting-2001008610" }
+    },
+    {
+      "text": {
+        "es": "Jugadores de Xbox se quejan de suspensiones automáticas por un logro de GTA 6.",
+        "en": "Xbox players complain about automated suspensions over a GTA 6 achievement."
+      },
+      "source": { "name": "VGC", "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/" }
+    }
+  ],
+  "steam": [
+    { "name": "Steam Frame", "url": "https://store.steampowered.com/app/4165890/" },
+    { "name": "Steam Machine", "url": "https://store.steampowered.com/app/4165910/" },
+    { "name": "BioShock: Legacy Collection", "url": "https://store.steampowered.com/app/1417/" },
+    { "name": "PUKEY GODDESS SHOT TRICK", "url": "https://store.steampowered.com/app/4150720/" },
+    { "name": "Spyro™ Reignited Trilogy", "url": "https://store.steampowered.com/app/996580/" },
+    { "name": "Quadrillion Carrots", "url": "https://store.steampowered.com/app/5152560/" },
+    { "name": "Resident Evil Requiem", "url": "https://store.steampowered.com/app/3764200/" },
+    { "name": "Steam Controller", "url": "https://store.steampowered.com/app/4165870/" }
+  ]
+}
