@@ -1,0 +1,759 @@
+{
+  "date": "2026-12-16",
+  "headline": {
+    "es": "The Witcher 4 enseña Cintra y Kovir mientras Xbox reescribe su app de PC en Rust y Nintendo fija el Direct de Metroid Ravenous",
+    "en": "The Witcher 4 shows Cintra and Kovir as Xbox rewrites its PC app in Rust and Nintendo dates the Metroid Ravenous Direct"
+  },
+  "intro": {
+    "es": "CD Projekt RED confirma dos mundos abiertos para 2028, Nintendo emitirá el 7 de enero y Xbox prueba una app de PC que arranca en menos de dos segundos.",
+    "en": "CD Projekt RED confirms two open worlds for 2028, Nintendo broadcasts on January 7 and Xbox tests a PC app that boots in under two seconds."
+  },
+  "stories": [
+    {
+      "id": "witcher-4-dos-mundos-abiertos-cintra-kovir-2028",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/30d8543ee18bd0f33dfa9271f0b79fe3ec4cfb9e/header_alt_assets_0_spanish.jpg",
+        "credit": "CD PROJEKT RED / Steam",
+        "creditUrl": "https://store.steampowered.com/app/5660540/"
+      },
+      "title": {
+        "es": "The Witcher 4 tendrá dos mundos abiertos, Cintra y Kovir, y llegará en 2028",
+        "en": "The Witcher 4 will have two open worlds, Cintra and Kovir, and arrives in 2028"
+      },
+      "dek": {
+        "es": "CD Projekt RED detalla las regiones del juego de Ciri y confirma doblaje completo al ucraniano, sin voces en ruso.",
+        "en": "CD Projekt RED details the regions of Ciri's game and confirms full Ukrainian voice acting, with no Russian voices."
+      },
+      "why": {
+        "es": "Con cada detalle se afianza la idea de un juego muy ambicioso, pero el estudio sigue sin dar fecha concreta más allá del año 2028.",
+        "en": "Each detail reinforces how ambitious the game is, though the studio still gives no date beyond 2028."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026349020/the-witcher-4-tendra-dos-regiones-de-mundo-abierto-anuncia-cd-projekt-red/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/10-things-we-know-about-the-witcher-4-2001009383"
+        },
+        {
+          "name": "Vandal (idiomas)",
+          "url": "https://vandal.elespanol.com/noticia/2026349011/the-witcher-4-descarta-las-voces-en-ruso-anade-ucraniano-y-reciben-criticas-de-rusofobia/"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/cd-projekt-red-says-its-too-early-to-talk-about-the-witcher-4-on-switch-2"
+        }
+      ],
+      "body": {
+        "es": [
+          "CD Projekt RED ha confirmado que The Witcher 4 tendrá dos mundos abiertos distintos: Cintra, la tierra natal de Ciri, una región costera dividida entre leales a Nilfgaard y patriotas cintrianos, y Kovir, una zona montañosa y gélida cuya capital, Lan Exeter, se levanta sobre canales y se organiza por clases sociales. Según Vandal, que cita una entrevista del director Sebastian Kalemba con IGN, Ciri recuerda Cintra con «oscuridad» porque debería haber sido suya por derecho de nacimiento.",
+          "Kotaku recopila además otros datos: Geralt no será jugable y actuará de mentor, Ciri pertenecerá a una nueva escuela del Lince, el juego abre una nueva trilogía y el estudio lo plantea para 2028, en PC, PS5 y Xbox Series. Lady Gaga da vida a Aurelia Vanderhoff, gobernadora de Cintra, y Matthew Lewis interpreta a un rey de Kovir.",
+          "Por otro lado, el juego incluirá doblaje completo al ucraniano y no tendrá voces en ruso, lo que ha generado críticas de jugadores rusos, según Vandal. Y sobre una versión para Switch 2, el director financiero Piotr Nielubowicz dijo a inversores que es «demasiado pronto» para hablar, sin descartarla, según Nintendo Life."
+        ],
+        "en": [
+          "CD Projekt RED has confirmed The Witcher 4 will feature two distinct open worlds: Cintra, Ciri's homeland, a coastal region split between Nilfgaard loyalists and Cintran patriots, and Kovir, a cold, mountainous area whose capital, Lan Exeter, is built on canals and organized by social class. Per Vandal, citing director Sebastian Kalemba's interview with IGN, Ciri remembers Cintra with \"darkness\" because it should have been hers by birthright.",
+          "Kotaku adds other details: Geralt is not playable and acts as a mentor, Ciri joins a new School of the Lynx, the game starts a new trilogy, and the studio is aiming for 2028 on PC, PS5 and Xbox Series. Lady Gaga plays Aurelia Vanderhoff, governor of Cintra, and Matthew Lewis plays a king of Kovir.",
+          "The game will also feature full Ukrainian voice acting and no Russian voices, which has drawn criticism from Russian players, according to Vandal. As for a Switch 2 version, CFO Piotr Nielubowicz told investors it is \"too early\" to talk about it without ruling it out, per Nintendo Life."
+        ]
+      }
+    },
+    {
+      "id": "metroid-ravenous-direct-7-enero-2027-switch-2-28-enero",
+      "category": "nintendo",
+      "title": {
+        "es": "Nintendo celebrará un Direct de Metroid Ravenous el 7 de enero de 2027",
+        "en": "Nintendo will hold a Metroid Ravenous Direct on January 7, 2027"
+      },
+      "dek": {
+        "es": "La emisión durará unos 15 minutos y llega tres semanas antes del lanzamiento del juego en Switch 2.",
+        "en": "The broadcast will run about 15 minutes and lands three weeks before the game's Switch 2 launch."
+      },
+      "why": {
+        "es": "Será la primera emisión de Nintendo en 2027 y se centra en un solo juego a pocas semanas de su salida.",
+        "en": "It is Nintendo's first broadcast of 2027 and focuses on a single game weeks before launch."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-nintendo-direct-january-2027-time-date-how-to-watch"
+        },
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month/"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/nintendo-anuncia-un-direct-dedicado-a-metroid-ravenous-para-enero"
+        }
+      ],
+      "body": {
+        "es": [
+          "Nintendo ha anunciado un Nintendo Direct dedicado a Metroid Ravenous para el 7 de enero de 2027 a las 6:00 hora del Pacífico (15:00 en España peninsular). Según Gematsu, durará unos 15 minutos y se emitirá en YouTube y en la web de Nintendo.",
+          "El juego, revelado en el Direct de septiembre, está previsto para Switch 2 el 28 de enero de 2027. Nintendo no ha detallado qué mostrará la emisión más allá de que se centrará en este título."
+        ],
+        "en": [
+          "Nintendo has announced a Nintendo Direct dedicated to Metroid Ravenous for January 7, 2027 at 6:00 a.m. PT (3:00 p.m. in mainland Spain). Per Gematsu, it will run about 15 minutes and stream on YouTube and Nintendo's website.",
+          "The game, revealed in September's Direct, is due on Switch 2 on January 28, 2027. Nintendo has not said what the broadcast will show beyond focusing on this title."
+        ]
+      }
+    },
+    {
+      "id": "xbox-app-pc-rust-arranca-dos-segundos-xbox-labs",
+      "category": "xbox",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/1280px-Xbox-console.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/960px-Xbox-console.jpg",
+        "credit": "Evan-Amos / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Xbox-console.jpg",
+        "license": "Public domain"
+      },
+      "title": {
+        "es": "Xbox prueba una app de PC reescrita en Rust que, según su consejera delegada, arranca en menos de dos segundos",
+        "en": "Xbox tests a PC app rewritten in Rust that its CEO says boots in under two seconds"
+      },
+      "dek": {
+        "es": "Es el primer proyecto de Xbox Labs; la compañía habla de un 70 % menos de memoria, aunque es una versión de prueba.",
+        "en": "It is the first Xbox Labs project; the company claims 70% less memory, though it is a test build."
+      },
+      "why": {
+        "es": "Mejora un punto débil histórico de Xbox en PC, pero sin fecha de lanzamiento y con dudas sobre su desarrollo asistido por IA.",
+        "en": "It tackles a long-standing Xbox weak spot on PC, but with no release date and questions over AI-assisted development."
+      },
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/it-boots-in-under-two-seconds-xbox-ceo-applauds-new-rust-powered-xbox-pc-app"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/xboxs-experimental-ai-division-unveils-its-first-big-project-oh-a-faster-xbox-pc-app-2001009299"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/pc/noticias/xbox-ha-rehecho-su-aplicacion-para-pc-resultados-bestiales-puedes-probar-gratis"
+        }
+      ],
+      "body": {
+        "es": [
+          "Asha Sharma, responsable de Xbox, presentó en X una versión de la app de Xbox para PC reconstruida en Rust que, según ella, «arranca en menos de dos segundos y usa un 70 % menos de memoria». Pure Xbox explica que un equipo pequeño hizo la reescritura apenas dos semanas después de otra actualización que aceleró la carga de la aplicación en torno a un 60 %.",
+          "Es una versión de prueba disponible a través de Xbox Labs para quienes estén en la vista previa de la app. El redactor de Pure Xbox la probó en una ROG Ally y dice que todo funcionó con fluidez, pero apunta que no está claro si el ahorro de memoria se mantiene con un juego en marcha.",
+          "Kotaku y PC Gamer recogen que parte de la comunidad sospecha que el desarrollo se apoyó en IA, algo que Microsoft no ha confirmado en las fuentes consultadas. No hay fecha para su llegada a todos los usuarios."
+        ],
+        "en": [
+          "Asha Sharma, head of Xbox, showed on X a version of the Xbox PC app rebuilt in Rust that she says \"boots in under two seconds and uses 70% less memory.\" Pure Xbox says a small team did the rewrite just two weeks after another update that sped up app loading by around 60%.",
+          "It is a test build available through Xbox Labs for people in the app's preview program. Pure Xbox's writer tried it on an ROG Ally and says everything worked smoothly, but notes it is unclear whether the memory savings hold while a game is running.",
+          "Kotaku and PC Gamer report that part of the community suspects AI was used in development, which Microsoft has not confirmed in the sources checked. There is no date for a wider rollout."
+        ]
+      }
+    },
+    {
+      "id": "xbox-escision-2027-prediccion-analista-encuesta-interna",
+      "category": "industria",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/1280px-Xbox-console.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Xbox-console.jpg/960px-Xbox-console.jpg",
+        "credit": "Evan-Amos / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Xbox-console.jpg",
+        "license": "Public domain"
+      },
+      "title": {
+        "es": "Un analista predice que Microsoft empezará a escindir Xbox en 2027, mientras una encuesta filtrada apunta a menos confianza interna",
+        "en": "An analyst predicts Microsoft will begin spinning off Xbox in 2027, as a leaked survey points to lower internal confidence"
+      },
+      "dek": {
+        "es": "Es una predicción de un analista, no un plan anunciado; la encuesta, filtrada, muestra caídas en confianza y sentido de pertenencia.",
+        "en": "It is an analyst's prediction, not an announced plan; the leaked survey shows drops in confidence and belonging."
+      },
+      "why": {
+        "es": "Ninguna de las dos informaciones está confirmada por Microsoft, pero dibujan un clima de incertidumbre en la división.",
+        "en": "Neither item is confirmed by Microsoft, but together they paint a climate of uncertainty in the division."
+      },
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/leaked-internal-survey-suggests-xbox-staff-are-losing-confidence-with-leadership-2001008168"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/los-trabajadores-de-xbox-estan-perdiendo-la-confianza-en-la-direccion-segun-una-encuesta-interna-de-microsoft"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según GameSpot, Rhys Elliott, de Alinea Analytics, cree que en 2027 Microsoft comenzará el proceso de escindir Xbox, un año en el que, en sus palabras, dejará de «fingir» que es un negocio de consolas para tratarlo como lo que ya es: una editora. Se trata de una opinión de analista; la compañía no ha anunciado nada en ese sentido.",
+          "Por su parte, Kotaku y Eurogamer.es se hacen eco de una encuesta interna filtrada (la «Signals» de Microsoft, publicada por Vertical Slice). Según Kotaku, la confianza en la dirección es de 53 sobre 100, el sentido de pertenencia cae a 47, el índice general de bienestar baja tres puntos hasta 72 y la participación pasa del 74 % al 69 %. Microsoft no ha confirmado las cifras."
+        ],
+        "en": [
+          "According to GameSpot, Rhys Elliott of Alinea Analytics believes Microsoft will begin spinning off Xbox in 2027, a year when, in his words, it stops \"pretending\" to be a console business and treats itself as what it already is: a publisher. This is an analyst's opinion; the company has announced nothing of the kind.",
+          "Meanwhile, Kotaku and Eurogamer.es report on a leaked internal survey (Microsoft's \"Signals,\" published by Vertical Slice). Per Kotaku, confidence in leadership stands at 53 out of 100, belonging falls to 47, the overall thriving index drops three points to 72, and participation slides from 74% to 69%. Microsoft has not confirmed the figures."
+        ]
+      }
+    },
+    {
+      "id": "steam-replay-2026-tiempo-juegos-nuevos-10-por-ciento",
+      "category": "pc",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Steam_Deck_%28front%29.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Steam_Deck_%28front%29.png",
+        "credit": "Liam Dawe/GamingOnLinux, PNG version by VulcanSphere / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Steam_Deck_(front).png",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "title": {
+        "es": "Steam Replay 2026: solo el 10 % del tiempo de juego fue a lanzamientos del año",
+        "en": "Steam Replay 2026: only 10% of playtime went to this year's releases"
+      },
+      "dek": {
+        "es": "El 88 % de las horas se fueron a juegos de al menos un año y el 46 % a títulos de ocho años o más.",
+        "en": "88% of hours went to games at least a year old, and 46% to titles eight years or older."
+      },
+      "why": {
+        "es": "Refuerza la dificultad de los lanzamientos nuevos para competir con catálogos veteranos en la plataforma.",
+        "en": "It underlines how hard it is for new releases to compete with veteran catalogs on the platform."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Los datos de Steam Replay que recoge Kotaku indican que en 2026 el 10 % del tiempo de juego se dedicó a juegos lanzados ese mismo año, frente al 14 % de 2025. El 88 % se repartió entre títulos con al menos un año: un 42 % entre uno y siete años de antigüedad y un 46 % en juegos de ocho años o más.",
+          "Kotaku titula que es el tercer año seguido de descenso, pero sus propias cifras (17 % en 2022, 9 % en 2023, 15 % en 2024) no muestran tres caídas consecutivas, así que conviene leer el dato como una tendencia a la baja, no como una racha exacta. PC Gamer, por su parte, destaca en su cobertura de Steam Replay las muchas horas que los jugadores pasan en juegos incrementales y de reposo."
+        ],
+        "en": [
+          "Steam Replay data reported by Kotaku shows that in 2026, 10% of playtime went to games released that same year, down from 14% in 2025. The other 88% went to games at least a year old: 42% to titles between one and seven years old and 46% to games eight years or older.",
+          "Kotaku's headline calls it a third straight yearly drop, but its own figures (17% in 2022, 9% in 2023, 15% in 2024) do not show three consecutive declines, so it is better read as a downward trend than an exact streak. PC Gamer, for its part, highlights in its Steam Replay coverage the many hours players spend in idle and incremental games."
+        ]
+      }
+    },
+    {
+      "id": "until-dawn-2-30-fps-ps5-pro-28-enero-2027",
+      "category": "playstation",
+      "title": {
+        "es": "Until Dawn 2 irá a 30 fps en PS5 y PS5 Pro, sin modos gráficos",
+        "en": "Until Dawn 2 will run at 30 fps on PS5 and PS5 Pro, with no graphics modes"
+      },
+      "dek": {
+        "es": "La ficha oficial en PlayStation lo confirma; el juego sale el 28 de enero de 2027.",
+        "en": "The official PlayStation page confirms it; the game launches January 28, 2027."
+      },
+      "why": {
+        "es": "El primer Until Dawn también salió a 30 fps y recibió un modo de rendimiento más tarde, pero Push Square duda de que aquí ocurra lo mismo.",
+        "en": "The Until Dawn remake also launched at 30 fps and got a performance mode later, but Push Square doubts the same will happen here."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-is-a-30fps-only-game-on-base-ps5-and-ps5-pro"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026349017/sony-confirma-que-until-dawn-2-no-tendra-modos-graficos-en-ps5-ni-en-ps5-pro/"
+        }
+      ],
+      "body": {
+        "es": [
+          "La página oficial de Until Dawn 2 en PlayStation destaca el uso de PSSR y el trazado de rayos avanzado, pero también indica que no hay opciones de modos gráficos y fija 30 fotogramas por segundo como objetivo en todas las PS5. Es decir, la PS5 Pro no ofrece modo de rendimiento.",
+          "Según Push Square, el juego lo desarrolla Firesprite, lo publica Sony, sale el 28 de enero de 2027 en PS5 y ocupa 66 GB. El medio recuerda que el remake del primer Until Dawn también salió a 30 fps y recibió un modo de rendimiento después, aunque duda de que la secuela, más exigente, siga el mismo camino."
+        ],
+        "en": [
+          "The official Until Dawn 2 page on PlayStation highlights PSSR and advanced ray tracing, but also states there are no graphics mode options and lists 30 frames per second as the target on all PS5 consoles. That means the PS5 Pro offers no performance mode.",
+          "According to Push Square, the game is developed by Firesprite, published by Sony, launches January 28, 2027 on PS5 and takes up 66 GB. The outlet notes the first Until Dawn remake also launched at 30 fps and later got a performance mode, though it doubts the more demanding sequel will follow suit."
+        ]
+      }
+    },
+    {
+      "id": "tainted-grail-a-king-foretold-anunciado-primavera-2027",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636180/0465e316cfe76baa2932f060ba0c1891d4045d81/ss_0465e316cfe76baa2932f060ba0c1891d4045d81.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636180/6695e1a41c45026f2ea828fc0e65931eeb9de7f3/header.jpg",
+        "credit": "Awaken Realms / Steam",
+        "creditUrl": "https://store.steampowered.com/app/5636180/"
+      },
+      "title": {
+        "es": "Tainted Grail: A King Foretold, el nuevo RPG de Questline, llegará en primavera de 2027",
+        "en": "Tainted Grail: A King Foretold, Questline's new RPG, arrives in spring 2027"
+      },
+      "dek": {
+        "es": "Es una historia independiente, con unas 20-25 horas de duración, para PS5, Xbox Series y PC.",
+        "en": "It is a standalone story of about 20-25 hours for PS5, Xbox Series and PC."
+      },
+      "why": {
+        "es": "Continúa la fórmula de The Fall of Avalon, que Vandal recuerda que se comparó con Oblivion en 2025.",
+        "en": "It continues the formula of The Fall of Avalon, which Vandal notes was compared to Oblivion in 2025."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/tainted-grail-a-king-foretold-announced-for-ps5-xbox-series-and-pc"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/tainted-grail-a-king-foretold-reveal-trailer-released/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026349019/se-comparo-con-oblivion-y-tendra-nueva-entrega-anunciado-tainted-grail-a-king-foretold/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Awaken Realms y el estudio Questline han anunciado Tainted Grail: A King Foretold, un RPG de fantasía oscura que saldrá en primavera de 2027 para PS5, Xbox Series y PC (Steam y Microsoft Store). Insider Gaming lo describe como el último juego de la serie.",
+          "Según Gematsu, es una aventura independiente que no exige haber jugado a los anteriores, de unas 20 a 25 horas, con mundo abierto y 50 mazmorras, exploración vertical con planeo, gancho y escalada, creación ampliada de armas, equipo y hechizos, y una narrativa con doblaje completo y decisiones con consecuencias."
+        ],
+        "en": [
+          "Awaken Realms and developer Questline have announced Tainted Grail: A King Foretold, a dark fantasy RPG launching in spring 2027 for PS5, Xbox Series and PC (Steam and Microsoft Store). Insider Gaming describes it as the final game in the series.",
+          "According to Gematsu, it is a standalone adventure that requires no prior play, lasting about 20 to 25 hours, with an open world and 50 dungeons, vertical exploration using gliding, grappling and climbing, expanded crafting of weapons, gear and spells, and a fully voiced narrative with meaningful choices."
+        ]
+      }
+    },
+    {
+      "id": "resident-evil-fragments-antologia-animada-19-marzo-2027",
+      "category": "adaptaciones",
+      "title": {
+        "es": "Resident Evil: Fragments, antología animada de nueve episodios, estrena los tres primeros el 19 de marzo de 2027",
+        "en": "Resident Evil: Fragments, a nine-episode animated anthology, premieres its first three episodes on March 19, 2027"
+      },
+      "dek": {
+        "es": "Participan MAPPA, Wit Studio y otros estudios; Capcom no ha anunciado dónde se verán los seis restantes.",
+        "en": "MAPPA, Wit Studio and other studios take part; Capcom has not said where the remaining six will air."
+      },
+      "why": {
+        "es": "Los primeros episodios llegan con la edición conmemorativa de Resident Evil Requiem y el DLC Echoes of Spencer.",
+        "en": "The first episodes arrive with the Resident Evil Requiem anniversary edition and the Echoes of Spencer DLC."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/manga-anime/noticias/30-anos-despues-resident-evil-contara-historia-su-zombi-emblematico-serie-animacion-creadores-jujutsu-kaisen"
+        },
+        {
+          "name": "Anime Corner",
+          "url": "https://animecorner.me/resident-evil-announces-animated-anthology-by-mappa-wit-studio-orange-and-six-other-studios-for-2027/"
+        },
+        {
+          "name": "Beebom",
+          "url": "https://beebom.com/resident-evil-fragments-anthology-series-announced/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Capcom ha presentado Resident Evil: Fragments, una antología de nueve episodios animados con historias inéditas ligadas a los juegos principales, realizados por distintos estudios, entre ellos MAPPA (Jujutsu Kaisen), Wit Studio, Orange, Platige Image y Quebico.",
+          "Según 3DJuegos, los tres primeros episodios llegarán el 19 de marzo de 2027 con la edición conmemorativa de Resident Evil Requiem, junto al DLC Echoes of Spencer. Para los otros seis solo se habla de 2027 y no hay plataforma de emisión anunciada. El primer episodio se ambienta en las instalaciones de Umbrella bajo la mansión Arklay y explora el origen del primer zombi de la saga."
+        ],
+        "en": [
+          "Capcom has unveiled Resident Evil: Fragments, a nine-episode animated anthology of new stories tied to the mainline games, made by different studios including MAPPA (Jujutsu Kaisen), Wit Studio, Orange, Platige Image and Quebico.",
+          "According to 3DJuegos, the first three episodes arrive on March 19, 2027 with the Resident Evil Requiem anniversary edition, alongside the Echoes of Spencer DLC. For the other six, only 2027 is mentioned and no streaming platform has been announced. The first episode is set in Umbrella's facility beneath the Arklay mansion and explores the origin of the series' first zombie."
+        ]
+      }
+    },
+    {
+      "id": "oblivion-remastered-mod-rendimiento-claude-digital-foundry",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2623190/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2623190/a7cee9165bb1bfc092c390c5cff215ce0e381dfc/header.jpg",
+        "credit": "Bethesda Softworks / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2623190/"
+      },
+      "title": {
+        "es": "Un mod hecho con ayuda de Claude mejora el rendimiento de Oblivion Remastered en PC, según Digital Foundry",
+        "en": "A mod made with Claude's help improves Oblivion Remastered's PC performance, per Digital Foundry"
+      },
+      "dek": {
+        "es": "El mod gratuito de LTSharpe logra hasta un 36 % más de rendimiento con trazado de rayos en las pruebas citadas.",
+        "en": "LTSharpe's free mod delivers up to 36% more performance with ray tracing in the tests cited."
+      },
+      "why": {
+        "es": "Reabre el debate sobre por qué Bethesda no ha resuelto los problemas técnicos del juego, lanzado en abril de 2025.",
+        "en": "It reopens the debate over why Bethesda has not fixed the game's technical problems since its April 2025 launch."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-iv-oblivion-remastered/noticias/mod-hecho-claude-ha-retratado-a-bethesda-que-lleva-600-dias-resolver-grandes-problemas-oblivion-remastered"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/an-ai-mod-fixed-oblivion-remastereds-pc-performance-why-didnt-bethesda"
+        }
+      ],
+      "body": {
+        "es": [
+          "Digital Foundry ha probado el «Oblivion Remastered Performance Fix», un mod gratuito y de código abierto de LTSharpe creado con ayuda de Claude. Según 3DJuegos, incorpora mejoras de versiones de Unreal Engine más recientes que la 5.3 usada en el juego, reparte entre varios hilos tareas gráficas que iban en uno solo y divide la carga de recursos del mundo abierto en varios fotogramas.",
+          "En la Ciudad Imperial con ajustes altos, el rendimiento pasó de 71 a 87 fps en un Ryzen 5 5600 con RX 9070 XT; con trazado de rayos, de 50 a 68 fps (un 36 % más). En un equipo de gama alta, la mejora fue de en torno al 20 %. Los tirones no desaparecen del todo, el uso de VRAM sube entre 500 MB y 1 GB y hay parpadeo de nubes en GPU Nvidia que el autor investiga. 3DJuegos no recoge respuesta de Bethesda al mod."
+        ],
+        "en": [
+          "Digital Foundry has tested the \"Oblivion Remastered Performance Fix,\" a free, open-source mod by LTSharpe made with Claude's help. Per 3DJuegos, it brings in improvements from Unreal Engine versions newer than the 5.3 used by the game, spreads graphics tasks that ran on a single thread across several, and splits open-world asset loading across multiple frames.",
+          "In the Imperial City on High settings, performance went from 71 to 87 fps on a Ryzen 5 5600 with an RX 9070 XT; with ray tracing, from 50 to 68 fps (36% more). On a high-end rig the gain was around 20%. Stutters do not vanish completely, VRAM use rises by 500 MB to 1 GB, and there is cloud flickering on Nvidia GPUs that the author is investigating. 3DJuegos reports no Bethesda response to the mod."
+        ]
+      }
+    },
+    {
+      "id": "pragmata-supera-tres-millones-copias-capcom",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg",
+        "credit": "CAPCOM Co., Ltd. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3357650/"
+      },
+      "title": {
+        "es": "Pragmata supera los tres millones de unidades vendidas",
+        "en": "Pragmata tops three million units sold"
+      },
+      "dek": {
+        "es": "Capcom indica que la nueva IP de ciencia ficción alcanzó el millón en dos días y los dos millones en 16.",
+        "en": "Capcom says the new sci-fi IP hit one million in two days and two million in 16."
+      },
+      "why": {
+        "es": "Confirma el buen año de Capcom con propiedades nuevas, además de sus sagas clásicas.",
+        "en": "It confirms a strong year for Capcom with new properties alongside its classic franchises."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone"
+        }
+      ],
+      "body": {
+        "es": [
+          "Capcom ha anunciado que Pragmata, su aventura de acción y hackeo de ciencia ficción, ha superado los tres millones de unidades vendidas en todo el mundo, según recoge Gematsu. El juego salió el 17 de abril en PS5, Xbox Series y PC, y en Switch 2 el 24 de abril en Japón.",
+          "La compañía indica que alcanzó el millón en sus dos primeros días y los dos millones en 16. También ha lanzado contenido gratuito de una colaboración con Mega Man, y el juego ha ganado dos premios en los Japan Game Awards 2026, entre otros reconocimientos."
+        ],
+        "en": [
+          "Capcom has announced that Pragmata, its sci-fi hacking action adventure, has passed three million units sold worldwide, per Gematsu. The game launched April 17 on PS5, Xbox Series and PC, and on Switch 2 on April 24 in Japan.",
+          "The company says it reached one million in its first two days and two million in 16. It has also released free content from a Mega Man collaboration, and the game has won two awards at the Japan Game Awards 2026, among other honors."
+        ]
+      }
+    },
+    {
+      "id": "007-first-light-amazon-luna-prime-gratis",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg",
+        "credit": "IO Interactive A/S / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3768760/"
+      },
+      "title": {
+        "es": "007 First Light llega a Amazon Luna sin coste extra para los suscriptores de Prime",
+        "en": "007 First Light arrives on Amazon Luna at no extra cost for Prime subscribers"
+      },
+      "dek": {
+        "es": "Se juega en streaming con mando en PC, Mac, Fire TV, Fire Tablet y algunos televisores compatibles.",
+        "en": "It streams with a controller on PC, Mac, Fire TV, Fire Tablet and select smart TVs."
+      },
+      "why": {
+        "es": "Llega tras superar los cinco millones de copias vendidas, una cifra anunciada por IO Interactive y MGM Studios.",
+        "en": "It arrives after passing five million copies sold, a figure announced by IO Interactive and MGM Studios."
+      },
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/007-first-light-is-free-to-stream-on-amazon-luna-for-all-prime-subscribers/"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/007-first-light-is-now-included-with-prime-and-you-dont-need-a-console-or-high-end-pc-to-play-it/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026349015/todos-los-suscriptores-de-amazon-pueden-jugar-gratis-a-007-first-light-con-luna/"
+        },
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold"
+        }
+      ],
+      "body": {
+        "es": [
+          "007 First Light, el juego de James Bond de IO Interactive, ya está en Amazon Luna dentro del nivel Standard, incluido en Amazon Prime. Según VGC, es el juego número 95 añadido al servicio y uno de los más de 90 títulos que se pueden jugar en streaming sin pagar más.",
+          "Se juega con mando en PC, Mac, Fire TV, Fire Tablet y televisores compatibles. VGC lo describe como nominado a Juego del Año, y Game Developer recoge que el título ha superado los cinco millones de copias vendidas. Las fuentes consultadas no precisan en qué países está disponible."
+        ],
+        "en": [
+          "007 First Light, IO Interactive's James Bond game, is now on Amazon Luna in the Standard tier included with Amazon Prime. Per VGC, it is the 95th game added to the service and one of more than 90 titles that can be streamed at no extra cost.",
+          "It is played with a controller on PC, Mac, Fire TV, Fire Tablet and compatible TVs. VGC describes it as a Game of the Year nominee, and Game Developer reports the title has passed five million copies sold. The sources checked do not specify which countries have access."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Roblox empieza a probar anuncios de vídeo al cargar juegos móviles gratuitos, sin opción de exclusión para los desarrolladores; se pueden omitir a los cinco segundos y los creadores reciben el 70 %.",
+        "en": "Roblox is testing video ads while free mobile games load, with no opt-out for developers; they can be skipped after five seconds and creators get 70%."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/roblox-is-forcing-ads-into-mobile-games-and-devs-are-furious-i-dont-want-this-crap-2001009394"
+      }
+    },
+    {
+      "text": {
+        "es": "World of Warcraft frenará su ritmo de parches tras varias actualizaciones con errores: «cantidad y frecuencia no importan si la calidad sufre».",
+        "en": "World of Warcraft will slow its patch pace after several buggy updates: \"quantity and frequency don't mean much if quality suffers.\""
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/"
+      }
+    },
+    {
+      "text": {
+        "es": "Sony cifra en más de 2.500 millones las horas jugadas en PS Plus Extra en 2026 y dice que Big Walk fue su mejor estreno en el servicio en más de cuatro años.",
+        "en": "Sony puts PS Plus Extra playtime in 2026 at over 2.5 billion hours and says Big Walk was its best day-one addition in over four years."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/we-cant-wait-to-show-you-whats-coming-to-ps-plus-in-2027-sony-hypes-big-year-for-ps5-subscribers"
+      }
+    },
+    {
+      "text": {
+        "es": "Seis juegos saldrán de PS Plus Extra el 19 de enero de 2027.",
+        "en": "Six games will leave PS Plus Extra on January 19, 2027."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/6-ps-plus-extra-game-removals-for-january-2027-confirmed"
+      }
+    },
+    {
+      "text": {
+        "es": "Nintendo Today! recibe el 16 de diciembre la versión 5.0, con temas seguibles, colecciones y un historial de contenidos.",
+        "en": "Nintendo Today! gets version 5.0 on December 16, with followable topics, collections and a content history."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/nintendo-today-app-is-getting-a-huge-refresh-later-this-week"
+      }
+    },
+    {
+      "text": {
+        "es": "s&box, el sucesor espiritual de Garry's Mod de Facepunch, pasa a ser gratuito.",
+        "en": "s&box, Facepunch's spiritual successor to Garry's Mod, goes free-to-play."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/"
+      }
+    },
+    {
+      "text": {
+        "es": "Warframe estrena en Switch 2 un modo de 40 Hz y VRR en modo sobremesa con su actualización Tau.",
+        "en": "Warframe's Tau update brings a 40Hz mode and docked VRR to Switch 2."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support"
+      }
+    },
+    {
+      "text": {
+        "es": "Ubisoft ficha a Roger Collum, vicepresidente de Creative Assembly, para dirigir la Creative House 4 (Beyond Good & Evil, Rayman, Prince of Persia).",
+        "en": "Ubisoft hires Creative Assembly VP Roger Collum to lead Creative House 4 (Beyond Good & Evil, Rayman, Prince of Persia)."
+      },
+      "source": {
+        "name": "VGC",
+        "url": "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/"
+      }
+    },
+    {
+      "text": {
+        "es": "Halo'd es el título de una comedia satírica sobre cómo Bungie «accidentalmente» creó Halo; no es una adaptación del juego.",
+        "en": "Halo'd is a satirical comedy about how Bungie \"accidentally\" made Halo; it is not an adaptation of the game."
+      },
+      "source": {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/a-new-halo-movie-is-on-the-way-but-its-not-what-you-think/"
+      }
+    },
+    {
+      "text": {
+        "es": "Vampire Survivors anuncia su hoja de ruta «Final» de actualizaciones, con una colaboración con Terraria.",
+        "en": "Vampire Survivors announces its \"Final\" updates roadmap, including a Terraria collaboration."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/vampire-survivors-final-updates-roadmap-announced-including-terraria-collaboration"
+      }
+    },
+    {
+      "text": {
+        "es": "NetEase ha baneado «varias cuentas» de Marvel Rivals por perder partidas a propósito para bajar de rango.",
+        "en": "NetEase has banned \"several accounts\" in Marvel Rivals for intentionally losing to deranking."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/"
+      }
+    },
+    {
+      "text": {
+        "es": "Un indie japonés de beber chupitos con una demonio supera los dos millones de unidades en Steam en cinco días, según Vandal.",
+        "en": "A Japanese indie about drinking shots with a demon girl tops two million units on Steam in five days, per Vandal."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026349018/este-juego-de-beber-chupitos-con-una-demonio-ha-vendido-2-millones-de-unidades-en-steam-en-cinco-dias/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Warriors of the Nile 2",
+      "platforms": "Xbox Series, PC",
+      "note": {
+        "es": "Hoy, 15 de diciembre",
+        "en": "Out December 15"
+      },
+      "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/"
+    },
+    {
+      "title": "Cast n Chill",
+      "platforms": "PS5",
+      "note": {
+        "es": "21 de diciembre",
+        "en": "December 21"
+      },
+      "url": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/"
+    },
+    {
+      "title": "Warhounds",
+      "platforms": "Xbox",
+      "note": {
+        "es": "23 de diciembre",
+        "en": "December 23"
+      },
+      "url": "https://www.youtube.com/watch?v=-mUq1b8jNNs"
+    },
+    {
+      "title": "Metroid Ravenous",
+      "platforms": "Switch 2",
+      "note": {
+        "es": "28 de enero de 2027",
+        "en": "January 28, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027"
+    },
+    {
+      "title": "Until Dawn 2",
+      "platforms": "PS5",
+      "note": {
+        "es": "28 de enero de 2027",
+        "en": "January 28, 2027"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-is-a-30fps-only-game-on-base-ps5-and-ps5-pro"
+    },
+    {
+      "title": "Aliens: Fireteam Elite 2",
+      "platforms": "Switch 2",
+      "note": {
+        "es": "9 de marzo de 2027",
+        "en": "March 9, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/aliens-fireteam-elite-2-for-switch-2-launches-march-9-2027-alongside-physical-editions"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Desarrolladores de Roblox, furiosos por los anuncios al cargar juegos móviles que no pueden desactivar.",
+        "en": "Roblox developers are furious over load-time mobile ads they cannot turn off."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/roblox-is-forcing-ads-into-mobile-games-and-devs-are-furious-i-dont-want-this-crap-2001009394"
+      }
+    },
+    {
+      "text": {
+        "es": "Jugadores rusos critican que The Witcher 4 sea el primero de la saga sin voces en ruso.",
+        "en": "Russian players criticize The Witcher 4 as the first in the series without Russian voices."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026349011/the-witcher-4-descarta-las-voces-en-ruso-anade-ucraniano-y-reciben-criticas-de-rusofobia/"
+      }
+    },
+    {
+      "text": {
+        "es": "Parte de la comunidad sospecha que la nueva app de Xbox en Rust se hizo con ayuda de IA.",
+        "en": "Part of the community suspects the new Rust-based Xbox app was built with AI help."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/"
+      }
+    },
+    {
+      "text": {
+        "es": "Un mod hecho con IA deja en evidencia el rendimiento de Oblivion Remastered y reabre la crítica a Bethesda.",
+        "en": "An AI-assisted mod highlights Oblivion Remastered's performance and revives criticism of Bethesda."
+      },
+      "source": {
+        "name": "3DJuegos",
+        "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-iv-oblivion-remastered/noticias/mod-hecho-claude-ha-retratado-a-bethesda-que-lleva-600-dias-resolver-grandes-problemas-oblivion-remastered"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Defilade",
+      "url": "https://store.steampowered.com/app/5246700/"
+    },
+    {
+      "name": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Spyro™ Reignited Trilogy",
+      "url": "https://store.steampowered.com/app/996580/"
+    },
+    {
+      "name": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200/"
+    },
+    {
+      "name": "BioShock: Legacy Collection",
+      "url": "https://store.steampowered.com/app/1417/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    }
+  ]
+}
