@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-17",
+  "headline": {
+    "es": "EA se fusiona con Savvy Games Group mientras Halo cambia de mandos y Squadron 42 fija por fin su fecha",
+    "en": "EA merges with Savvy Games Group as Halo changes hands and Squadron 42 finally gets a date"
+  },
+  "intro": {
+    "es": "Arabia Saudí integra a Electronic Arts en Savvy Entertainment, Halo Studios pierde a su director y Star Citizen promete su campaña para el 30 de junio de 2027.",
+    "en": "Saudi Arabia folds Electronic Arts into Savvy Entertainment, Halo Studios loses its boss and Star Citizen's campaign is promised for June 30, 2027."
+  },
+  "stories": [
+    {
+      "id": "ea-savvy-games-group-fusion-savvy-entertainment",
+      "category": "industria",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/EA_Building_RedwoodShores.JPG/1280px-EA_Building_RedwoodShores.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/EA_Building_RedwoodShores.JPG/960px-EA_Building_RedwoodShores.JPG",
+        "credit": "Eliot Lash / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:EA_Building_RedwoodShores.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "title": {
+        "es": "Electronic Arts se fusiona con Savvy Games Group y nace Savvy Entertainment, con Andrew Wilson de CEO",
+        "en": "Electronic Arts merges with Savvy Games Group to form Savvy Entertainment, with Andrew Wilson as CEO"
+      },
+      "dek": {
+        "es": "El fondo saudí PIF reúne sus dos grupos de videojuegos en una sola empresa; la operación aún necesita aprobación regulatoria.",
+        "en": "Saudi Arabia's PIF combines its two games groups into one company; the deal still needs regulatory approval."
+      },
+      "why": {
+        "es": "EA deja de funcionar como compañía independiente y pasa a convivir con otras filiales del fondo, como Scopely.",
+        "en": "EA stops operating as a standalone company and sits alongside other fund subsidiaries such as Scopely."
+      },
+      "sources": [
+        { "name": "Game Developer", "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts" },
+        { "name": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/ea-to-merge-with-saudi-arabias-savvy-games-group" },
+        { "name": "Eurogamer.es", "url": "https://www.eurogamer.es/electronic-arts-y-savvy-games-group-se-fusionaran-bajo-el-nombre-savvy-entertainment-con-andrew-wilson-de-ceo" },
+        { "name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/ea-sports-fc-27/noticias/arabia-saudi-anuncia-cambios-electronic-arts-empresa-pierde-su-independencia-formara-parte-grupo-creado-gobierno-pais" }
+      ],
+      "body": {
+        "es": [
+          "El Fondo de Inversión Pública de Arabia Saudí (PIF) ha anunciado que combinará Electronic Arts con Savvy Games Group bajo el nombre Savvy Entertainment. Al frente estará Andrew Wilson, actual consejero delegado de EA. Según Push Square, la nueva empresa reunirá a EA con otras compañías del grupo, como Scopely, creadora de Monopoly Go; Game Developer añade que EA seguirá existiendo como marca dentro del conjunto.",
+          "La operación llega después de que el PIF se hiciera con el 93 % de EA en una compra apalancada de 55.000 millones de dólares junto a Silver Lake y Affinity Partners, según Push Square. Game Developer recuerda que esa compra dejó a la compañía con unos 20.000 millones de deuda. La formación de Savvy Entertainment todavía necesita aprobación regulatoria."
+        ],
+        "en": [
+          "Saudi Arabia's Public Investment Fund (PIF) has announced it will combine Electronic Arts with Savvy Games Group under the name Savvy Entertainment. EA's current CEO, Andrew Wilson, will lead it. Per Push Square, the new company will bring EA together with other group companies such as Scopely, maker of Monopoly Go; Game Developer adds that EA will continue as a brand within the group.",
+          "The move follows PIF taking a 93% stake in EA in a $55 billion leveraged buyout alongside Silver Lake and Affinity Partners, according to Push Square. Game Developer notes that deal left the company with around $20 billion in debt. The creation of Savvy Entertainment still needs regulatory approval."
+        ]
+      }
+    },
+    {
+      "id": "halo-studios-pierre-hintze-sale-methodical-games-cj-cowan",
+      "category": "xbox",
+      "title": {
+        "es": "Pierre Hintze deja Halo Studios y un veterano de Bungie ficha por Methodical Games, el equipo de Activision para el próximo Halo",
+        "en": "Pierre Hintze leaves Halo Studios as a Bungie veteran joins Methodical Games, Activision's team for the next Halo"
+      },
+      "dek": {
+        "es": "Damon Conn y Angela Hession dirigirán Halo Studios; CJ Cowan será director de diseño narrativo en Methodical.",
+        "en": "Damon Conn and Angela Hession will lead Halo Studios; CJ Cowan becomes narrative design director at Methodical."
+      },
+      "why": {
+        "es": "El reparto del trabajo en la saga entre dos estudios se concreta con cambios de liderazgo en ambos.",
+        "en": "The split of work on the franchise between two studios takes shape with leadership changes at both."
+      },
+      "sources": [
+        { "name": "Pure Xbox", "url": "https://www.purexbox.com/news/2026/12/bungie-veteran-hired-by-new-halo-studio-methodical-games" },
+        { "name": "GameSpot", "url": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/" },
+        { "name": "Insider Gaming", "url": "https://insider-gaming.com/halo-studios-and-methodical-games-make-major-leadership-changes/" },
+        { "name": "Kotaku", "url": "https://kotaku.com/classic-halo-lead-is-now-helping-build-activisions-new-halo-2001010042" }
+      ],
+      "body": {
+        "es": [
+          "Pierre Hintze, director de Halo Studios, dejará la compañía, según un informe de Variety recogido por Pure Xbox. Le sustituirán Damon Conn, veterano de 13 años en Halo, y Angela Hession, que llegó al estudio en 2025 tras una década en Microsoft. El equipo sigue trabajando en Halo: Campaign Evolved.",
+          "En paralelo, Methodical Games, el equipo que Activision ha reunido para hacer el próximo Halo, ha contratado a CJ Cowan. Según GameSpot y Pure Xbox, trabajó 13 años en Bungie, participó en Halo 2, Halo 3, ODST y Reach, y dirigió la historia de Destiny y Destiny: The Taken King. Su cargo sería el de director de diseño narrativo. Methodical también busca perfiles senior de jugabilidad, producción, render y arte."
+        ],
+        "en": [
+          "Pierre Hintze, head of Halo Studios, will leave the company, according to a Variety report cited by Pure Xbox. He will be replaced by Damon Conn, a 13-year Halo veteran, and Angela Hession, who joined the studio in 2025 after a decade at Microsoft. The team is still working on Halo: Campaign Evolved.",
+          "Meanwhile, Methodical Games, the team Activision has assembled to make the next Halo, has hired CJ Cowan. Per GameSpot and Pure Xbox, he spent 13 years at Bungie, worked on Halo 2, Halo 3, ODST and Reach, and led story development on Destiny and Destiny: The Taken King. His title is reportedly narrative design director. Methodical is also hiring senior gameplay, production, rendering and art roles."
+        ]
+      }
+    },
+    {
+      "id": "squadron-42-fecha-30-junio-2027-pc-star-citizen",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4045720/2f838a5350a7271a5530a2eb7cd076a70d4ef2d5/ss_2f838a5350a7271a5530a2eb7cd076a70d4ef2d5.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4045720/bb659b93138f2881c155b84c8896463acc041e9f/header.jpg",
+        "credit": "Roberts Space Industries / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4045720/"
+      },
+      "title": {
+        "es": "Squadron 42, la campaña de Star Citizen, llegará a PC el 30 de junio de 2027",
+        "en": "Squadron 42, Star Citizen's campaign, arrives on PC on June 30, 2027"
+      },
+      "dek": {
+        "es": "Cloud Imperium pone fecha a su aventura para un jugador, con reparto de estrellas y soporte completo de realidad virtual.",
+        "en": "Cloud Imperium dates its single-player adventure, with a star-studded cast and full VR support."
+      },
+      "why": {
+        "es": "Tras más de una década de espera, es la primera fecha concreta, aunque GameSpot la recibe con escepticismo.",
+        "en": "After more than a decade of waiting it is the first concrete date, though GameSpot greets it with skepticism."
+      },
+      "sources": [
+        { "name": "Gematsu", "url": "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027" },
+        { "name": "GameSpot", "url": "https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/" },
+        { "name": "Insider Gaming", "url": "https://insider-gaming.com/squadron-42-june-30-2027-release-date-pc/" },
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026350019/squadron-42-la-campana-de-star-citizen-tiene-fecha-de-lanzamiento-diez-anos-despues-de-su-anuncio/" }
+      ],
+      "body": {
+        "es": [
+          "Squadron 42, la aventura de ciencia ficción cinematográfica para un jugador ambientada en el universo de Star Citizen, saldrá el 30 de junio de 2027 en PC, a través de Steam y de la plataforma de RSI, según Gematsu. El jugador es un recluta de la Armada de la UEE en plena guerra galáctica en el año 2945, a bordo de una nave capital.",
+          "Gematsu detalla combate en el espacio y a pie, exploración de naves y estaciones, y un reparto con captura de movimiento que incluye a Mark Hamill, Gary Oldman, Gillian Anderson, Henry Cavill y Andy Serkis, entre otros. El juego tendrá soporte completo de realidad virtual desde el lanzamiento. Las fuentes consultadas no mencionan precio."
+        ],
+        "en": [
+          "Squadron 42, the cinematic single-player sci-fi adventure set in the Star Citizen universe, launches June 30, 2027 on PC via Steam and the RSI platform, per Gematsu. You play a rookie in the UEE Navy during a galactic war in the year 2945, aboard a capital ship.",
+          "Gematsu details space and on-foot combat, exploration of ships and stations, and a performance-captured cast including Mark Hamill, Gary Oldman, Gillian Anderson, Henry Cavill and Andy Serkis, among others. The game will have full virtual reality support at launch. The sources checked do not mention a price."
+        ]
+      }
+    },
+    {
+      "id": "marathon-starter-edition-gratuita-marzo-2027",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg",
+        "credit": "Bungie / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3065800/"
+      },
+      "title": {
+        "es": "Marathon tendrá una Starter Edition gratuita en marzo de 2027",
+        "en": "Marathon will get a free Starter Edition in March 2027"
+      },
+      "dek": {
+        "es": "Bungie la lanzará junto a la gran actualización Evolved; quien ya tenga el juego no verá cambios salvo que invitar a amigos será más fácil.",
+        "en": "Bungie will launch it alongside the big Evolved update; existing owners see no change except easier friend invites."
+      },
+      "why": {
+        "es": "Es el siguiente paso de Bungie para recuperar jugadores tras una semana gratuita y nuevos modos PvE.",
+        "en": "It is Bungie's next step to win back players after a free week and new PvE modes."
+      },
+      "sources": [
+        { "name": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/bungies-next-step-in-saving-marathon-is-to-make-it-free-to-play-kind-of" },
+        { "name": "Gematsu", "url": "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced" },
+        { "name": "Insider Gaming", "url": "https://insider-gaming.com/bungie-announces-marathon-free-starter-edition-march/" },
+        { "name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/marathon-2026/noticias/se-confirma-version-gratuita-marathon-que-llegara-muy-pronto-shooter-bungie-tendra-ultima-oportunidad-para-brillar" }
+      ],
+      "body": {
+        "es": [
+          "Bungie ha anunciado una «Free Starter Edition» de Marathon que llegará en marzo de 2027, junto a la gran actualización «Evolved» del shooter, según Push Square. La compañía la presenta como una forma de unirse a amigos, conseguir botín y probar buena parte de la oferta del juego en Tau Ceti IV, con la posibilidad de pasar a la versión completa en cualquier momento.",
+          "Por ahora no hay detalles sobre contenido concreto, límites ni precios: Bungie dice que dará más información en los próximos meses. Push Square añade que, para quienes ya tienen Marathon, nada cambia salvo que será más sencillo invitar a amigos."
+        ],
+        "en": [
+          "Bungie has announced a \"Free Starter Edition\" of Marathon that arrives in March 2027 alongside the shooter's big \"Evolved\" update, per Push Square. The company pitches it as a way to join friends, get loot and try much of what the game offers on Tau Ceti IV, with the option to upgrade to the full game at any time.",
+          "There are no details yet on specific content, limits or prices: Bungie says more will come in the coming months. Push Square adds that for people who already own Marathon nothing changes, except that inviting friends becomes easier."
+        ]
+      }
+    },
+    {
+      "id": "mega-man-dual-override-23-abril-2027-ediciones-precios",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4223290/5cb15e6077a042bacc4998cca305e741c464a2a9/ss_5cb15e6077a042bacc4998cca305e741c464a2a9.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4223290/114281b3bfaf6f8d3bdd74b732a265b2bed423fc/header.jpg",
+        "credit": "CAPCOM Co., Ltd. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4223290/"
+      },
+      "title": {
+        "es": "Mega Man: Dual Override sale el 23 de abril de 2027 en siete plataformas, desde 39,99 €",
+        "en": "Mega Man: Dual Override launches April 23, 2027 on seven platforms, from $39.99"
+      },
+      "dek": {
+        "es": "Capcom reveló la fecha en un especial de aniversario y abrió las reservas de las ediciones Standard y Deluxe.",
+        "en": "Capcom revealed the date in an anniversary special and opened pre-orders for Standard and Deluxe editions."
+      },
+      "why": {
+        "es": "La saga regresa con dos personajes jugables, Mega Man y Proto Man, y un sistema que alterna potencia y debilidad.",
+        "en": "The series returns with two playable characters, Mega Man and Proto Man, and a system that alternates power and weakness."
+      },
+      "sources": [
+        { "name": "Gematsu", "url": "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027" },
+        { "name": "IGN", "url": "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date" },
+        { "name": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set" },
+        { "name": "Nintenderos", "url": "https://www.nintenderos.com/nintendo-switch-2/mega-man-dual-override-confirma-fecha-tamano-de-descarga-ediciones-con-precios-nuevo-trailer-video-del-40o-aniversario-y-mas/" }
+      ],
+      "body": {
+        "es": [
+          "Capcom ha fijado el 23 de abril de 2027 para Mega Man: Dual Override, que saldrá en PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch y PC (Steam y Epic Games Store), según Gematsu. Habrá ediciones físicas para PS5, Xbox Series y Switch 2, esta última en tarjeta de clave de juego. Las reservas ya están abiertas.",
+          "La edición Standard cuesta 39,99 € y la Deluxe, 49,99 €, que añade chips de acción, un conjunto de aspectos y arreglos de la música clásica de los ocho Robot Masters. Mega Man y Proto Man son jugables: el primero rinde a corta y larga distancia y el segundo se centra en el cuerpo a cuerpo. El sistema Override potencia temporalmente al robot y después lo deja debilitado."
+        ],
+        "en": [
+          "Capcom has set April 23, 2027 for Mega Man: Dual Override, which launches on PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch and PC (Steam and Epic Games Store), per Gematsu. Physical editions will be available for PS5, Xbox Series and Switch 2, the latter on a game-key card. Pre-orders are open now.",
+          "The Standard edition costs $39.99 and the Deluxe $49.99, adding action chips, a costume set and arranged classic music for the eight Robot Master stages. Mega Man and Proto Man are both playable: the former suits short and long range, the latter focuses on close combat. The Override system temporarily boosts the robot, followed by a period of reduced capability."
+        ]
+      }
+    },
+    {
+      "id": "kotor-remake-game-awards-filtracion-pago-keighley-bloomberg",
+      "category": "juegos",
+      "title": {
+        "es": "Según Bloomberg, Keighley estuvo a punto de retirar el tráiler del remake de KOTOR de los Game Awards tras una filtración",
+        "en": "Per Bloomberg, Keighley nearly pulled the Star Wars: KOTOR remake trailer from The Game Awards after a leak"
+      },
+      "dek": {
+        "es": "Xbox subió el tráiler por error el día antes de la gala; el informe sostiene que se pidió dinero a Saber por mantenerlo.",
+        "en": "Xbox accidentally posted the trailer the day before the show; the report claims Saber was asked to pay to keep it."
+      },
+      "why": {
+        "es": "Son versiones de una fuente de pago que Keighley aún no ha respondido; Saber dice que no ha pagado nada de momento.",
+        "en": "These are accounts from a paywalled report Keighley has not yet answered; Saber says it has not paid anything so far."
+      },
+      "sources": [
+        { "name": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal" },
+        { "name": "Game Developer", "url": "https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards" },
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026350018/the-game-awards-habria-cobrado-por-el-trailer-de-star-wars-kotor-remake-por-culpa-de-la-filtracion/" },
+        { "name": "Nintenderos", "url": "https://www.nintenderos.com/nintendo-switch-2/geoff-keighley-estuvo-a-punto-de-retirar-el-trailer-de-star-wars-knights-of-the-old-republic-de-los-game-awards-2026-segun-bloomberg/" }
+      ],
+      "body": {
+        "es": [
+          "Según Bloomberg, a través de Push Square y Game Developer, el tráiler de Star Wars: Knights of the Old Republic Remake, de Saber Interactive, debía cerrar la gala de The Game Awards. Xbox lo publicó por error en su tienda el día anterior, lo que, siempre según el informe, llevó a Geoff Keighley a plantearse retirarlo por completo.",
+          "Tras un tira y afloja, el tráiler se mantuvo pero se movió al penúltimo lugar, antes del anuncio de Ace Attorney de Capcom. El informe sostiene que Keighley pidió a Saber que pagara por el hueco. Push Square señala que Keighley no había dado su versión y que Saber afirma no haber pagado nada hasta ahora. El remake, desarrollado por Saber y publicado por Lucasfilm Games, aún no tiene fecha."
+        ],
+        "en": [
+          "According to Bloomberg, via Push Square and Game Developer, the trailer for Saber Interactive's Star Wars: Knights of the Old Republic Remake was meant to close The Game Awards. Xbox accidentally posted it on its store the day before, which, per the report, led Geoff Keighley to consider pulling it entirely.",
+          "After back-and-forth, the trailer stayed but was moved to the second-to-last slot, ahead of Capcom's Ace Attorney announcement. The report claims Keighley asked Saber to pay for the spot. Push Square notes Keighley had not given his side and that Saber says it has not paid anything so far. The remake, developed by Saber and published by Lucasfilm Games, has no release date yet."
+        ]
+      }
+    },
+    {
+      "id": "nintendo-eshop-nuevas-normas-clones-6-enero-2027",
+      "category": "nintendo",
+      "title": {
+        "es": "Nintendo endurecerá desde el 6 de enero las normas de la eShop contra clones y juegos de baja calidad, según VGC",
+        "en": "Nintendo will toughen eShop rules against clones and low-quality games from January 6, per VGC"
+      },
+      "dek": {
+        "es": "El documento de directrices, difundido por Simon Carless, permitiría quitar juegos de búsquedas o cerrar cuentas de editores.",
+        "en": "The guidelines document, shared by Simon Carless, would allow games to be removed from search or publisher accounts to be closed."
+      },
+      "why": {
+        "es": "Responde a años de quejas por copias de éxitos conocidos en la tienda; VGC lo plantea como informe sin verificación independiente.",
+        "en": "It answers years of complaints about copies of popular games on the store; VGC frames it as a report without independent verification."
+      },
+      "sources": [
+        { "name": "VGC", "url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/" },
+        { "name": "3DJuegos", "url": "https://www.3djuegos.com/nintendo-switch/noticias/nintendo-ha-puesto-fecha-al-gran-cambio-su-tienda-pronto-sacara-basura-sus-medidas-pueden-llevarse-delante-catalogos-enteros" }
+      ],
+      "body": {
+        "es": [
+          "VGC informa de que Nintendo habría actualizado las directrices de contenido de la eShop de Switch, que se aplicarían desde el 6 de enero de 2027 a todo el catálogo. El documento, publicado según se dice en el portal de desarrolladores de Nintendo, lo difundió en LinkedIn Simon Carless, fundador de GameDiscoverCo. VGC habla de «informe» y no confirma el documento por su cuenta.",
+          "Según VGC, no se permitirían juegos con activos muy repetidos, sin jugabilidad significativa, que reutilicen contenido de otros títulos sin cambios reales, imiten a otros juegos sin permiso del titular o engañen sobre su contenido en la ficha. Nintendo podría excluirlos de novedades y ofertas, desactivar su búsqueda, retirarlos o suspender la cuenta del desarrollador, con lo que desaparecería todo su catálogo."
+        ],
+        "en": [
+          "VGC reports that Nintendo has reportedly updated the content guidelines for the Switch eShop, to apply from January 6, 2027 to everything on the store. The document, said to be posted on Nintendo's developer portal, was shared on LinkedIn by Simon Carless, founder of GameDiscoverCo. VGC frames it as a report and does not verify the document independently.",
+          "Per VGC, games would not be allowed if they have heavily repeated assets, no meaningful gameplay, reuse content from other titles without real changes, imitate other games without the owner's approval or misrepresent themselves on the store page. Nintendo could exclude them from new releases and deals, disable their search, remove them or suspend the developer's account, which would take down that publisher's whole catalog."
+        ]
+      }
+    },
+    {
+      "id": "wow-forever-nerf-raids-consumibles-hardcore-4-febrero",
+      "category": "pc",
+      "title": {
+        "es": "World of Warcraft: Forever seguirá rebajando la dificultad de sus raids y abrirá su modo Hardcore el 4 de febrero",
+        "en": "World of Warcraft: Forever will keep easing its raids and opens Hardcore mode on February 4"
+      },
+      "dek": {
+        "es": "Blizzard admite que la dificultad de lanzamiento de las raids falló y que el coste de los consumibles podría ajustarse.",
+        "en": "Blizzard admits the raids' launch difficulty missed the mark and that consumable costs could be adjusted."
+      },
+      "why": {
+        "es": "Las primeras raids se abrieron la semana pasada y la reacción de los jugadores ya empuja a Blizzard a corregir.",
+        "en": "The first raids opened last week and player reaction is already pushing Blizzard to correct course."
+      },
+      "sources": [
+        { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments/" },
+        { "name": "IGN", "url": "https://www.ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs" },
+        { "name": "IGN (Hardcore)", "url": "https://www.ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4" },
+        { "name": "3DJuegos", "url": "https://www.3djuegos.com/juegos/world-of-warcraft/noticias/blizzard-admite-que-prisas-no-le-han-sentado-bien-a-world-of-warcraft-anuncia-cambio-rumbo-para-mmorpg" }
+      ],
+      "body": {
+        "es": [
+          "Blizzard ha reconocido que la dificultad de las raids de World of Warcraft: Forever en su lanzamiento «se pasó de largo» y seguirá rebajándola, según PC Gamer, que además las califica de «prohibitivamente caras» por el coste de los consumibles, un aspecto que también podría tocarse. IGN confirma que Blizzard ya ha aplicado una primera rebaja y reconoce el aumento del precio de los consumibles. Las primeras raids se abrieron la semana pasada.",
+          "Además, IGN informa de que el juego tendrá su propio conjunto de reglas Hardcore a partir del 4 de febrero, un modo muy popular en World of Warcraft Classic desde 2023, sobre todo entre streamers. No hemos podido leer el detalle completo de los cambios de las raids, por lo que no incluimos cifras."
+        ],
+        "en": [
+          "Blizzard has acknowledged that the launch difficulty of World of Warcraft: Forever's raids \"missed the mark\" and will keep easing it, per PC Gamer, which also calls them \"prohibitively expensive\" because of consumable costs, something that could also be tweaked. IGN confirms Blizzard has already applied a first nerf and acknowledges rising consumable prices. The first raids opened last week.",
+          "IGN also reports the game will get its own Hardcore ruleset starting February 4, a mode that has been hugely popular in World of Warcraft Classic since 2023, especially among streamers. We could not read the full detail of the raid changes, so we include no figures."
+        ]
+      }
+    },
+    {
+      "id": "path-of-exile-2-correcciones-endgame-lanzamiento-1-0",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/capsule_616x353.jpg",
+        "credit": "Grinding Gear Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2694490/"
+      },
+      "title": {
+        "es": "Path of Exile 2 prepara una larga lista de correcciones tras su lanzamiento completo y las quejas por el endgame",
+        "en": "Path of Exile 2 readies a long list of fixes after its full launch and endgame complaints"
+      },
+      "dek": {
+        "es": "Grinding Gear Games admite que el endgame no recibió suficiente atención de equilibrado antes del estreno.",
+        "en": "Grinding Gear Games admits the endgame did not get enough balance attention before launch."
+      },
+      "why": {
+        "es": "El juego alcanzó un pico de 682.000 jugadores en Steam, así que los ajustes afectan a una base enorme.",
+        "en": "The game peaked at 682,000 players on Steam, so the tweaks affect a huge player base."
+      },
+      "sources": [
+        { "name": "IGN", "url": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes" },
+        { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/" }
+      ],
+      "body": {
+        "es": [
+          "Path of Exile 2 tuvo su lanzamiento completo el 11 de diciembre y, según IGN, alcanzó un pico de 682.000 jugadores simultáneos solo en Steam. Menos de una semana después, Grinding Gear Games ya trabaja en una extensa lista de cambios.",
+          "PC Gamer recoge que los jugadores se quejan de que el endgame es demasiado difícil y que el estudio reconoce que «hubo bastantes cosas en el endgame que no recibieron suficiente atención de equilibrado antes del lanzamiento». Los cambios llegarán «en los próximos días». No hemos podido consultar el listado completo de ajustes."
+        ],
+        "en": [
+          "Path of Exile 2 had its full launch on December 11 and, per IGN, peaked at 682,000 concurrent players on Steam alone. Less than a week later, Grinding Gear Games is already working on an extensive list of changes.",
+          "PC Gamer reports players complain the endgame is too hard and that the studio admits \"there were quite a few things in the endgame that didn't get enough balance attention before launch.\" Changes will arrive \"over the coming days.\" We could not check the full list of tweaks."
+        ]
+      }
+    },
+    {
+      "id": "dokev-pearl-abyss-gameplay-2028-ps5-xbox-pc",
+      "category": "juegos",
+      "title": {
+        "es": "DokeV, de Pearl Abyss, muestra gameplay y confirma su lanzamiento en 2028 para PS5, Xbox Series y PC",
+        "en": "Pearl Abyss's DokeV shows gameplay and confirms a 2028 launch on PS5, Xbox Series and PC"
+      },
+      "dek": {
+        "es": "El mundo abierto de captura de criaturas inspirado en Corea, anunciado en 2019, reaparece con un tráiler de desarrollo.",
+        "en": "The Korea-inspired open-world creature-collecting game, announced in 2019, resurfaces with a development trailer."
+      },
+      "why": {
+        "es": "Llega pocos meses después de Crimson Desert y confirma el segundo gran proyecto de mundo abierto del estudio.",
+        "en": "It lands soon after Crimson Desert and confirms the studio's second big open-world project."
+      },
+      "sources": [
+        { "name": "Gematsu", "url": "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer" },
+        { "name": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/crimson-desert-devs-dokev-looks-like-the-next-ps5-game-to-rule-your-life" },
+        { "name": "Eurogamer.es", "url": "https://www.eurogamer.es/dokev-el-juego-de-pearl-abyss-crimson-desert-anunciado-en-2019-reaparece-con-fecha-estimada-para-2028" },
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026350014/asi-se-juega-a-dokev-el-rival-de-pokemon-de-los-creadores-de-crimson-desert-muestra-su-nuevo-gameplay/" }
+      ],
+      "body": {
+        "es": [
+          "Pearl Abyss ha publicado un nuevo avance de DokeV, un juego de acción y aventura en mundo abierto con captura de criaturas que saldrá en 2028 para PS5, Xbox Series y PC, según Gematsu. El título, anunciado en 2019, toma su nombre de los dokkaebi, espíritus traviesos del folclore coreano.",
+          "Gematsu describe un mundo inspirado en Corea que mezcla lo tradicional y lo moderno, con combates en los que juguetes como pistolas de agua o martillos gigantes funcionan como armas, la ayuda de compañeros dokebi y minijuegos tradicionales y modernos repartidos por el mapa. Push Square lo califica de aún más ambicioso que Crimson Desert."
+        ],
+        "en": [
+          "Pearl Abyss has released a new look at DokeV, an open-world creature-collecting action adventure launching in 2028 for PS5, Xbox Series and PC, per Gematsu. The game, announced in 2019, takes its name from dokkaebi, mischievous spirits of Korean folklore.",
+          "Gematsu describes a Korea-inspired world blending traditional and modern, with combat where toys such as water guns or giant hammers work as weapons, help from Dokebi companions, and traditional and modern mini-games across the map. Push Square calls it even more ambitious than Crimson Desert."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Panic rebaja Playdate a 199 dólares (antes 229), gracias a una colaboración con Teenage Engineering; por ahora solo en EE. UU., y Europa «en un futuro cercano».",
+        "en": "Panic cuts the Playdate to $199 (from $229) thanks to a partnership with Teenage Engineering; US only for now, with Europe \"in the near future.\""
+      },
+      "source": { "name": "Game Developer", "url": "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199" }
+    },
+    {
+      "text": {
+        "es": "Rand Miller, cocreador de Myst, deja el cargo de CEO de Cyan Worlds, el estudio que cofundó.",
+        "en": "Rand Miller, co-creator of Myst, is stepping down as CEO of Cyan Worlds, the studio he co-founded."
+      },
+      "source": { "name": "Insider Gaming", "url": "https://insider-gaming.com/rand-miller-departing-cyan-worlds/" }
+    },
+    {
+      "text": {
+        "es": "Trent Oster, cofundador de BioWare, lamenta que el Gobierno de Canadá haya perdido interés en salvar el estudio desde que pasó el revuelo por su cierre.",
+        "en": "BioWare co-founder Trent Oster laments that Canada's government has lost interest in saving the studio since the buzz over its closure faded."
+      },
+      "source": { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026350020/el-cofundador-de-bioware-lamenta-que-el-gobierno-de-canada-haya-perdido-interes-en-salvar-el-estudio/" }
+    },
+    {
+      "text": {
+        "es": "Insomniac ha eliminado un easter egg del Ratchet & Clank original en su versión para PS5 y PS4, disponible en PS Plus Premium.",
+        "en": "Insomniac has removed an Easter egg from the original Ratchet & Clank in its PS5 and PS4 re-release on PS Plus Premium."
+      },
+      "source": { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026350016/insomniac-elimina-un-polemico-easter-egg-del-primer-ratchet-and-clank-en-su-nueva-version-de-ps5-y-ps4/" }
+    },
+    {
+      "text": {
+        "es": "La demo de Exodus supera las 650.000 descargas y el juego suma más de un millón de añadidos a deseados, según Vandal.",
+        "en": "The Exodus demo tops 650,000 downloads and the game has over one million wishlists, per Vandal."
+      },
+      "source": { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026350013/exodus-celebra-su-ultimo-hito-en-descargas-de-la-demo-y-confirma-que-mas-de-1-millon-lo-han-anadido-a-sus-deseados/" }
+    },
+    {
+      "text": {
+        "es": "Según un informe, Lost Records: Bloom & Rage, de Don't Nod, será adaptado a serie de televisión.",
+        "en": "Don't Nod's Lost Records: Bloom & Rage is reportedly being adapted into a TV series."
+      },
+      "source": { "name": "Game Developer", "url": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation" }
+    },
+    {
+      "text": {
+        "es": "Silver Palace supera los 11 millones de descargas en PS5, PC y móvil en sus primeras 24 horas.",
+        "en": "Silver Palace tops 11 million downloads across PS5, PC and mobile in its first 24 hours."
+      },
+      "source": { "name": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/silver-palace-tops-11-million-downloads-showers-players-in-free-pulls" }
+    },
+    {
+      "text": {
+        "es": "El concierto de Clair Obscur: Expedition 33 en París agota entradas en solo dos días.",
+        "en": "The Clair Obscur: Expedition 33 concert in Paris sells out in just two days."
+      },
+      "source": { "name": "Insider Gaming", "url": "https://insider-gaming.com/clair-obscurs-paris-concert-sells-out-in-just-two-days/" }
+    },
+    {
+      "text": {
+        "es": "Melty Blood: Type Lumina supera las 700.000 unidades entre envíos y ventas digitales.",
+        "en": "Melty Blood: Type Lumina tops 700,000 units in shipments and digital sales."
+      },
+      "source": { "name": "Gematsu", "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-700000" }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Arcade Archives Ridge Racer 2",
+      "platforms": "PS5, Xbox Series, Switch 2",
+      "note": { "es": "Hoy, 17 de diciembre", "en": "Out December 17" },
+      "url": "https://www.gematsu.com/2026/12/arcade-archives-ridge-racer-2-launches-december-17"
+    },
+    {
+      "title": "Iron Saga VS",
+      "platforms": "PS5",
+      "note": { "es": "18 de diciembre", "en": "December 18" },
+      "url": "https://www.gematsu.com/2026/12/iron-saga-vs-for-ps5-launches-december-18"
+    },
+    {
+      "title": "Curse of the Crimson Stag",
+      "platforms": "PS5, Xbox Series, PC",
+      "note": { "es": "18 de enero de 2027", "en": "January 18, 2027" },
+      "url": "https://www.gematsu.com/2026/12/curse-of-the-crimson-stag-launches-january-18-2027"
+    },
+    {
+      "title": "Bless You Again",
+      "platforms": "PC",
+      "note": { "es": "26 de enero de 2027", "en": "January 26, 2027" },
+      "url": "https://www.gematsu.com/2026/12/bless-you-again-launches-january-26-2027"
+    },
+    {
+      "title": "Rideshare \"Stimulator\"",
+      "platforms": "PS5, Xbox Series, PC",
+      "note": { "es": "9 de febrero de 2027", "en": "February 9, 2027" },
+      "url": "https://www.gematsu.com/2026/12/rideshare-stimulator-launches-february-9-2027"
+    },
+    {
+      "title": "Into the Dead: Our Darkest Days",
+      "platforms": "PC",
+      "note": { "es": "10 de marzo de 2027", "en": "March 10, 2027" },
+      "url": "https://www.gematsu.com/2026/12/into-the-dead-our-darkest-days-launches-march-10-2027"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Polémica por el informe que dice que The Game Awards pidió dinero por mantener el tráiler filtrado de KOTOR.",
+        "en": "Controversy over the report that The Game Awards asked for money to keep the leaked KOTOR trailer."
+      },
+      "source": { "name": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal" }
+    },
+    {
+      "text": {
+        "es": "Los jugadores de Path of Exile 2 critican que el endgame es demasiado difícil.",
+        "en": "Path of Exile 2 players complain the endgame is too hard."
+      },
+      "source": { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/" }
+    },
+    {
+      "text": {
+        "es": "Preocupación de los jugadores por el coste de los consumibles de las raids de WoW: Forever.",
+        "en": "Players voice concern over the cost of consumables for WoW: Forever raids."
+      },
+      "source": { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments/" }
+    },
+    {
+      "text": {
+        "es": "Escepticismo ante la fecha de Squadron 42 tras más de una década de espera.",
+        "en": "Skepticism greets Squadron 42's date after more than a decade of waiting."
+      },
+      "source": { "name": "GameSpot", "url": "https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/" }
+    }
+  ],
+  "steam": [
+    { "name": "Steam Frame", "url": "https://store.steampowered.com/app/4165890/" },
+    { "name": "Defilade", "url": "https://store.steampowered.com/app/5246700/" },
+    { "name": "Steam Machine", "url": "https://store.steampowered.com/app/4165910/" },
+    { "name": "Steam Deck", "url": "https://store.steampowered.com/app/1675200/" },
+    { "name": "Spyro™ Reignited Trilogy", "url": "https://store.steampowered.com/app/996580/" },
+    { "name": "ARK: Survival Ascended", "url": "https://store.steampowered.com/app/2399830/" },
+    { "name": "BioShock: Legacy Collection", "url": "https://store.steampowered.com/app/1417/" }
+  ]
+}
