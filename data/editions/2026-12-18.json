@@ -1,0 +1,698 @@
+{
+  "date": "2026-12-18",
+  "headline": {
+    "es": "GTA 6 rompe los récords de EE. UU. mientras Sony no ve prisa por la PS6 y Paradox impone la IA a su plantilla",
+    "en": "GTA 6 breaks US records as Sony sees no rush for PS6 and Paradox mandates AI for staff"
+  },
+  "intro": {
+    "es": "Circana confirma el mayor noviembre de la historia, el CEO de Sony enfría la próxima generación y Paradox defiende su apuesta por la IA pese a la polémica.",
+    "en": "Circana confirms the biggest November ever, Sony's CEO cools talk of the next generation and Paradox defends its AI push despite the backlash."
+  },
+  "stories": [
+    {
+      "id": "gta-6-record-ventas-eeuu-noviembre-circana",
+      "category": "juegos",
+      "title": {
+        "es": "GTA 6 bate récords en EE. UU. y lleva el gasto de noviembre a 7.140 millones de dólares",
+        "en": "GTA 6 smashes US records, pushing November spending to $7.14 billion"
+      },
+      "dek": {
+        "es": "Circana lo señala como el mayor lanzamiento de la historia del país por ventas en dólares; el remake de Ocarina of Time lidera Switch 2.",
+        "en": "Circana calls it the biggest launch in US history by dollar sales; the Ocarina of Time remake tops Switch 2."
+      },
+      "why": {
+        "es": "Un solo título ha convertido un año plano en un noviembre récord para la industria estadounidense.",
+        "en": "A single title has turned a flat year into a record November for the US industry."
+      },
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa"
+        },
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/unsurprisingly-gta-6-is-xboxs-best-selling-game-in-the-usa"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según los datos de Circana, GTA 6, lanzado el 19 de noviembre, es el mayor estreno de la historia de EE. UU. por ventas en dólares y ya es el juego más vendido de PS5 y de Xbox Series en el país. El gasto total en videojuegos en noviembre alcanzó los 7.140 millones de dólares, un 31 % más que un año antes y por encima del anterior récord para ese mes (6.970 millones, en 2020).",
+          "El hardware también subió: 1.100 millones de dólares, un 56 % más. Switch 2 fue la plataforma líder en unidades y dinero, y el remake de The Legend of Zelda: Ocarina of Time debutó en segundo lugar y ya es el juego de Switch 2 con más ventas proyectadas en EE. UU., por delante de Donkey Kong Bananza."
+        ],
+        "en": [
+          "According to Circana data, GTA 6, released November 19, is the biggest launch in US history by dollar sales and is already the best-selling game on both PS5 and Xbox Series in the country. Total video game spending in November reached $7.14 billion, up 31% year on year and above the previous record for the month ($6.97 billion in 2020).",
+          "Hardware rose too: $1.1 billion, up 56%. Switch 2 led all platforms in units and dollars, and The Legend of Zelda: Ocarina of Time remake debuted at No. 2 and is now the best-selling Switch 2 game in projected US dollar sales, ahead of Donkey Kong Bananza."
+        ]
+      }
+    },
+    {
+      "id": "sony-ceo-totoki-ps5-no-prisa-generacion-ps6",
+      "category": "playstation",
+      "title": {
+        "es": "El CEO de Sony dice que no hay que «forzar» el salto generacional: PS5 va «muy bien»",
+        "en": "Sony CEO says there is no need to \"push\" a generational transition: PS5 is doing \"very well\""
+      },
+      "dek": {
+        "es": "Hiroki Totoki apunta que la PS6 en 2027 es poco probable, aunque Sony no ha anunciado la consola.",
+        "en": "Hiroki Totoki points to a 2027 PS6 being unlikely, though Sony has not announced the console."
+      },
+      "why": {
+        "es": "Los costes de memoria presionan los márgenes y Sony prefiere exprimir la base instalada de PS5, ya por encima de los 100 millones.",
+        "en": "Memory costs squeeze margins and Sony prefers to keep growing the PS5 installed base, already above 100 million."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/han-seguido-comprandola-incluso-despues-de-las-subidas-de-precio-el-ceo-de-sony-asegura-que-ps5-sigue-yendo-bien-y-no-hay-prisa-por-lanzar-ps6"
+        }
+      ],
+      "body": {
+        "es": [
+          "En una entrevista con el analista Yasuo Nakane (Mizuho Securities), publicada el 17 de diciembre, el CEO de Sony, Hiroki Totoki, afirmó que PS5 «va muy bien» y que los clientes siguieron comprándola tras las subidas de precio. Sony, dijo, no está en una posición en la que deba empujar de forma agresiva una transición generacional ni perseguir penetración de hardware.",
+          "Totoki añadió que Sony ya tiene asegurada la memoria que prevé necesitar el próximo año fiscal, aunque el encarecimiento de componentes afectará a la rentabilidad y obliga a vigilar los precios. Push Square interpreta que una PS6 en 2027 es improbable; la consola nunca se ha anunciado oficialmente."
+        ],
+        "en": [
+          "In an interview with Mizuho Securities analyst Yasuo Nakane, published December 17, Sony CEO Hiroki Totoki said PS5 is \"doing very well\" and that customers kept buying it after price increases. Sony, he said, is not in a position where it must aggressively push a generational transition or chase hardware penetration.",
+          "Totoki added that Sony has secured the memory it expects to need next fiscal year, though rising component costs will weigh on profitability and mean watching pricing closely. Push Square reads this as making a 2027 PS6 unlikely; the console has never been officially announced."
+        ]
+      }
+    },
+    {
+      "id": "paradox-obliga-empleados-usar-ia-crusader-kings-3",
+      "category": "industria",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/E3_2011_-_Paradox_Interactive_booth_%285822671244%29.jpg/1280px-E3_2011_-_Paradox_Interactive_booth_%285822671244%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/E3_2011_-_Paradox_Interactive_booth_%285822671244%29.jpg/960px-E3_2011_-_Paradox_Interactive_booth_%285822671244%29.jpg",
+        "credit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:E3_2011_-_Paradox_Interactive_booth_(5822671244).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "title": {
+        "es": "Paradox exige a su plantilla usar IA tras la polémica del DLC de Crusader Kings 3, según una filtración interna",
+        "en": "Paradox tells staff to use AI after the Crusader Kings 3 DLC row, according to an internal-meeting report"
+      },
+      "dek": {
+        "es": "Según Vertical Slice, una presentación interna dijo que usar IA es «obligatorio» y que negarse «tiene consecuencias»; Paradox admite que parte del lenguaje fue «innecesariamente agresivo».",
+        "en": "Per Vertical Slice, an internal presentation called AI use \"mandatory\" and said refusing \"has consequences\"; Paradox admits some wording was \"unnecessarily aggressive.\""
+      },
+      "why": {
+        "es": "La empresa mantiene su apuesta por la IA pese a que el DLC Silk & Silver cayó por debajo del 50 % de reseñas positivas en Steam.",
+        "en": "The company is sticking with AI even though the Silk & Silver DLC fell below 50% positive reviews on Steam."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/usar-ia-es-obligatorio-negarse-tiene-consecuencias-paradox-amenaza-a-sus-trabajadores-que-no-quieren-usar-ia"
+        }
+      ],
+      "body": {
+        "es": [
+          "Vertical Slice informó de una reunión interna de Paradox Interactive en la que, según una presentación, usar IA en los flujos de trabajo es «obligatorio» y «negarse tiene consecuencias». Una diapositiva pedía que cada empleado aprenda IA para su puesto y la use donde aporte valor «a partir de ahora». Kotaku recoge que algunos trabajadores temen que, sin un registro de uso de IA, sus evaluaciones salgan perjudicadas.",
+          "Paradox no se retracta del fondo: una portavoz admitió que parte del lenguaje fue «innecesariamente agresivo», y un vicepresidente reconoció que el tono «sentó mal», pero la compañía quiere que los equipos usen IA y tengan un plan. El contexto es el DLC Silk & Silver de Crusader Kings 3, cuyos textos tenían errores de lenguaje; el juego bajó del 50 % de reseñas positivas en Steam y el director Alexander Oltner pidió disculpas por la caída de calidad."
+        ],
+        "en": [
+          "Vertical Slice reported on an internal Paradox Interactive meeting in which, per a presentation, using AI in workflows is \"mandatory\" and \"refusing has consequences.\" One slide asked every employee to learn AI for their role and use it wherever it adds value \"starting now.\" Kotaku notes some staff worry that without a record of AI usage their performance reviews could suffer.",
+          "Paradox is not backing down on the substance: a spokesperson admitted some of the language was \"unnecessarily aggressive\" and a VP acknowledged the tone \"landed badly,\" but the company wants teams to use AI and have a plan for it. The backdrop is the Crusader Kings 3 DLC Silk & Silver, whose text had language errors; its Steam rating fell below 50% positive and game director Alexander Oltner apologized for the drop in quality."
+        ]
+      }
+    },
+    {
+      "id": "stranger-than-heaven-demo-prologo-15-enero-2027",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/f65464e2f5e566b75133e70b66835eaa1426b346/ss_f65464e2f5e566b75133e70b66835eaa1426b346.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/3e40b76faf9a3eafb4397dd51308eb2e48ac3660/header.jpg",
+        "credit": "SEGA / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4260840/"
+      },
+      "title": {
+        "es": "Stranger Than Heaven estrena demo gratuita en PS5 y Xbox Series antes de su lanzamiento el 15 de enero",
+        "en": "Stranger Than Heaven gets a free demo on PS5 and Xbox Series ahead of its January 15 launch"
+      },
+      "dek": {
+        "es": "El prólogo transcurre en 1915, en Kokura, y el progreso se conserva en el juego completo.",
+        "en": "The prologue is set in 1915 in Kokura, and progress carries over to the full game."
+      },
+      "why": {
+        "es": "SEGA y RGG Studio acompañan la demo con un programa especial, tema principal y el reparto de voces.",
+        "en": "SEGA and RGG Studio pair the demo with a special show, a main theme and voice cast details."
+      },
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/17/stranger-than-heaven-special-show-recap/"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series"
+        },
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/stranger-than-heaven-gets-free-xbox-demo-ahead-of-january-release"
+        }
+      ],
+      "body": {
+        "es": [
+          "SEGA y RGG Studio han publicado la «Prologue Demo» de Stranger Than Heaven, gratuita y disponible desde el 17 de diciembre en PS5 y Xbox Series. Según Xbox Wire, cubre el arranque del juego en Kokura en 1915, los datos de guardado se trasladan a la versión completa y terminarla desbloquea el arma «Bamboo Bokuto». El juego llega el 15 de enero de 2027.",
+          "El programa especial, presentado por Jay Pharoah, sirvió también para estrenar el tema principal, interpretado por Snoop Dogg, Tori Kelly, Satoshi Fujihara y Ado, con vídeo con letra. Xbox Wire añade que Pharoah pone voz a Amaru, personaje retratado por Tupac."
+        ],
+        "en": [
+          "SEGA and RGG Studio have released the Stranger Than Heaven \"Prologue Demo,\" free and available since December 17 on PS5 and Xbox Series. Per Xbox Wire, it covers the start of the game in Kokura in 1915, save data carries over to the full version and finishing it unlocks the \"Bamboo Bokuto\" weapon. The game launches January 15, 2027.",
+          "The special show, hosted by Jay Pharoah, also premiered the main theme, performed by Snoop Dogg, Tori Kelly, Satoshi Fujihara and Ado, with a lyric video. Xbox Wire adds that Pharoah voices Amaru, a character portrayed by Tupac."
+        ]
+      }
+    },
+    {
+      "id": "china-gta-6-streaming-bilibili-douyin-bandera-taiwan",
+      "category": "industria",
+      "title": {
+        "es": "China endurece el veto a GTA 6: Bilibili y Douyin retiran sus directos y vídeos",
+        "en": "China tightens its GTA 6 clampdown as Bilibili and Douyin pull streams and videos"
+      },
+      "dek": {
+        "es": "El juego no tiene licencia en China, pero Niko Partners estima más de 1,5 millones de copias vendidas por importación.",
+        "en": "The game is unlicensed in China, but Niko Partners estimates over 1.5 million copies sold through imports."
+      },
+      "why": {
+        "es": "El motivo oficial se desconoce; los analistas lo vinculan a la polémica por una bandera de Taiwán en el juego.",
+        "en": "The official reason is unknown; analysts link it to a row over a Taiwan flag in the game."
+      },
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026351039/china-endurece-las-restricciones-a-gta-6-y-una-polemica-por-la-bandera-de-taiwan-podria-ser-el-motivo/"
+        }
+      ],
+      "body": {
+        "es": [
+          "GTA 6 no está autorizado a la venta en China, aunque puede comprarse en tiendas de importación o en las tiendas digitales de PlayStation y Xbox de Hong Kong. Según Vandal, desde el 12 de diciembre los directos y vídeos del juego están desapareciendo de plataformas como Bilibili, Douyin, Huya, Douyu y Xiaohongshu, donde antes eran habituales; GameSpot habla de una prohibición general en Bilibili y Douyin desde esa fecha.",
+          "El motivo oficial no se conoce. Niko Partners lo vincula a que jugadores encontraran una bandera de Taiwán en el juego y se quejaran de que no hubiera una china, algo que también criticaron medios estatales. Es una explicación probable, no confirmada."
+        ],
+        "en": [
+          "GTA 6 is not licensed for sale in China, though it can be bought through import stores or the Hong Kong PlayStation and Xbox digital stores. According to Vandal, since December 12 gameplay streams and videos have been disappearing from platforms such as Bilibili, Douyin, Huya, Douyu and Xiaohongshu, where they were previously common; GameSpot reports a blanket ban on Bilibili and Douyin from that date.",
+          "The official reason is unknown. Niko Partners ties it to players finding a Taiwan flag in the game and complaining that no Chinese flag was included, something state media also criticized. That is a likely explanation, not a confirmed one."
+        ]
+      }
+    },
+    {
+      "id": "trails-in-the-sky-3rd-trails-from-zero-remakes-falcom",
+      "category": "juegos",
+      "title": {
+        "es": "Falcom confirma remakes de Trails in the Sky the 3rd y Trails from Zero",
+        "en": "Falcom confirms remakes of Trails in the Sky the 3rd and Trails from Zero"
+      },
+      "dek": {
+        "es": "Lo anunció su presidente en la junta de accionistas; aún no hay plataformas, fecha ni títulos oficiales.",
+        "en": "Announced by its president at the shareholder meeting; no platforms, date or official titles yet."
+      },
+      "why": {
+        "es": "Push Square cuenta cuatro juegos de Trails en desarrollo, entre ellos Trails beyond the Horizon II.",
+        "en": "Push Square counts four Trails games in development, including Trails beyond the Horizon II."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/anunciados-the-legend-of-heroes-trails-beyond-the-horizon-ii-y-remakes-de-trails-in-the-sky-the-3rd-y-trails-from-zero"
+        }
+      ],
+      "body": {
+        "es": [
+          "El presidente de Falcom, Toshihiro Kondo, confirmó en la junta de accionistas que la serie de remakes de Trails continuará con The Legend of Heroes: Trails in the Sky the 3rd y Trails from Zero, según Nintendo Life a partir de Gematsu. Todavía no se han dado plataformas, fecha ni los títulos definitivos.",
+          "Push Square resume la reunión como un «gran momento» para la saga: cuatro juegos en desarrollo en alguna forma, incluido Trails beyond the Horizon II, que Eurogamer.es también recoge. Nintendo Life calcula, como suposición propia, que los remakes tardarían hasta finales de 2027."
+        ],
+        "en": [
+          "Falcom president Toshihiro Kondo confirmed at the shareholder meeting that the Trails remake series will continue with The Legend of Heroes: Trails in the Sky the 3rd and Trails from Zero, per Nintendo Life citing Gematsu. No platforms, dates or final titles have been given yet.",
+          "Push Square calls the meeting a \"massive moment\" for the series: four Trails games in development in some form, including Trails beyond the Horizon II, which Eurogamer.es also covers. Nintendo Life estimates, as its own guess, that the remakes would not arrive until late 2027."
+        ]
+      }
+    },
+    {
+      "id": "witcher-4-exploracion-red-dead-redemption-2-equipo-dedicado",
+      "category": "juegos",
+      "title": {
+        "es": "The Witcher 4 se inspira en Red Dead Redemption 2 para la exploración y crea un equipo solo para actividades del mundo abierto",
+        "en": "The Witcher 4 looks to Red Dead Redemption 2 for exploration, with a team dedicated to open-world activities"
+      },
+      "dek": {
+        "es": "Sebastian Kalemba y Philipp Weber hablaron con Bloomberg; Weber dice estar «asombrado» con GTA 6 pero sin intención de replicarlo.",
+        "en": "Sebastian Kalemba and Philipp Weber spoke to Bloomberg; Weber says he is \"in awe\" of GTA 6 but will not try to replicate it."
+      },
+      "why": {
+        "es": "CD Projekt RED busca que descubrir cosas sin seguir marcadores sea una norma, no una excepción.",
+        "en": "CD Projekt RED wants discovering things without following markers to be the rule, not the exception."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026351045/the-witcher-4-se-inspira-en-un-juego-de-rockstar-games-para-la-exploracion-en-mundo-abierto/"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/the-witcher-4/noticias/the-witcher-4-quiere-aprender-red-dead-redemption-2-cd-projekt-red-se-ha-inspirado-mejor-que-tiene-western-rockstar"
+        }
+      ],
+      "body": {
+        "es": [
+          "En una entrevista con Bloomberg, el director de juego de The Witcher 4, Sebastian Kalemba, explicó que la exploración será más orgánica y guiada por la curiosidad que en The Witcher 3. Citó Red Dead Redemption 2 como referencia: explorar sin viaje rápido porque «ocurrirá algo interesante». CD Projekt RED ha creado además un equipo cuya única labor es diseñar actividades secundarias para el mundo abierto, algo que The Witcher 3 no tenía.",
+          "El director de narrativa, Philipp Weber, dijo a Bloomberg estar «asombrado» con lo que ha logrado Rockstar con GTA 6, según GameSpot, aunque el estudio no intentará replicar su escala por completo."
+        ],
+        "en": [
+          "In a Bloomberg interview, The Witcher 4 game director Sebastian Kalemba said exploration will be more organic and curiosity-driven than in The Witcher 3. He cited Red Dead Redemption 2 as a reference: exploring without fast travel because \"something interesting will happen.\" CD Projekt RED has also built a team whose sole job is designing side activities for the open world, which The Witcher 3 did not have.",
+          "Narrative director Philipp Weber told Bloomberg he is \"in awe\" of what Rockstar pulled off with GTA 6, per GameSpot, though the studio will not try to fully replicate its scale."
+        ]
+      }
+    },
+    {
+      "id": "rebajas-invierno-steam-2026-epic-juegos-gratis-diarios",
+      "category": "pc",
+      "title": {
+        "es": "Arrancan las rebajas de invierno de Steam y Epic empieza su calendario de juegos gratis diarios",
+        "en": "Steam's Winter Sale begins and Epic starts its daily free games"
+      },
+      "dek": {
+        "es": "Steam ofrece descuentos en miles de juegos y votación de premios; Epic regala un juego cada día hasta el 7 de enero.",
+        "en": "Steam offers discounts on thousands of games plus award voting; Epic gives away a game daily until January 7."
+      },
+      "why": {
+        "es": "Es el arranque oficioso de la temporada navideña de ofertas en PC.",
+        "en": "It is the unofficial start of the holiday deals season on PC."
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026351037/ya-disponible-gratis-el-nuevo-juego-misterioso-de-epic-games-store-que-inaugura-los-juegos-gratuitos-diarios/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/my-time-at-sandrock/noticias/acaba-empezar-oficialmente-navidad-epic-games-regala-juego-gratis-cada-dia-empieza-rpg-granjas-que-no-te-debes-perder"
+        }
+      ],
+      "body": {
+        "es": [
+          "Las rebajas de invierno de Steam 2026 ya están en marcha, con descuentos en miles de juegos y votación de los Steam Awards, según PC Gamer. Vandal también las recoge.",
+          "Epic Games Store, por su parte, inauguró la campaña de juegos gratuitos diarios, que concluye el 7 de enero. Según 3DJuegos, abre con My Time at Sandrock, un RPG de granjas."
+        ],
+        "en": [
+          "Steam's 2026 Winter Sale is under way, with discounts on thousands of games and Steam Award voting, per PC Gamer. Vandal also covers it.",
+          "Epic Games Store, meanwhile, has kicked off its daily free games campaign, which runs until January 7. According to 3DJuegos, it opens with My Time at Sandrock, a farming RPG."
+        ]
+      }
+    },
+    {
+      "id": "clair-obscur-concierto-stade-de-france-segunda-fecha",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/capsule_616x353.jpg",
+        "credit": "Kepler Interactive / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1903340/"
+      },
+      "title": {
+        "es": "El concierto de Clair Obscur: Expedition 33 agota un estadio de 81.338 plazas y suma una segunda fecha",
+        "en": "The Clair Obscur: Expedition 33 concert sells out an 81,338-seat arena and adds a second date"
+      },
+      "dek": {
+        "es": "Sandfall Interactive ha anunciado una segunda cita en el Stade de France de París, según GameSpot.",
+        "en": "Sandfall Interactive has announced a second Stade de France date in Paris, per GameSpot."
+      },
+      "why": {
+        "es": "Es el primer concierto de la banda sonora de un videojuego de esta escala.",
+        "en": "It is a concert of a video game soundtrack on a scale not seen before."
+      },
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026351025/el-gran-concierto-final-de-clair-obscur-expedition-33-agota-sus-entradas-en-apenas-dos-dias/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Las entradas del concierto de Clair Obscur: Expedition 33 en el Stade de France de París, anunciado la semana pasada durante The Game Awards, se agotaron en dos días, según Vandal. GameSpot cifra el aforo en 81.338 plazas y señala que, por la demanda, Sandfall Interactive ha anunciado una segunda fecha.",
+          "GameSpot lo presenta como algo que ninguna banda sonora de videojuego había hecho antes. La cuenta oficial pidió paciencia a quienes se quedaron sin entrada."
+        ],
+        "en": [
+          "Tickets for the Clair Obscur: Expedition 33 concert at Paris' Stade de France, announced last week during The Game Awards, sold out in two days, per Vandal. GameSpot puts the capacity at 81,338 seats and reports that, due to demand, Sandfall Interactive has announced a second date.",
+          "GameSpot frames it as something no video game soundtrack has done before. The official account asked those who missed out to hold on."
+        ]
+      }
+    },
+    {
+      "id": "gamemaker-reestructuracion-despidos-yoyo-games",
+      "category": "industria",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670460/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670460/capsule_616x353.jpg",
+        "credit": "YoYo Games Ltd. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1670460/"
+      },
+      "title": {
+        "es": "GameMaker se reestructura y despide a una parte de su plantilla",
+        "en": "GameMaker restructures and lays off part of its staff"
+      },
+      "dek": {
+        "es": "El número de afectados no se ha hecho público; la empresa dice que seguirá con un equipo central más pequeño.",
+        "en": "The number affected is undisclosed; the company says it will continue with a smaller core team."
+      },
+      "why": {
+        "es": "El motor ya había anunciado este año un nuevo modelo de licencias.",
+        "en": "The engine had already announced a new licensing model earlier this year."
+      },
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/"
+        }
+      ],
+      "body": {
+        "es": [
+          "GameMaker, el motor multiplataforma que lleva dos décadas junto a YoYo Games, ha anunciado despidos de un número no revelado de empleados. En un comunicado, el responsable Russell Kay los calificó de «paso necesario» para cambiar el modelo de negocio y dar al motor «un futuro más sostenible».",
+          "Kay no concretó en qué consistirá el nuevo modelo y dijo que la empresa seguirá con un equipo central más reducido y trabajando con su comunidad. PC Gamer recuerda que YoYo Games anunció este año un cambio a un nuevo modelo de licencias."
+        ],
+        "en": [
+          "GameMaker, the cross-platform engine that has operated alongside YoYo Games for two decades, has announced layoffs affecting an undisclosed number of staff. In a blog post, head Russell Kay called them a \"necessary step\" in changing the business model to give the engine \"a more sustainable future.\"",
+          "Kay did not say what the new model will involve and said the company will carry on with a smaller core team and keep working with its community. PC Gamer notes YoYo Games announced a shift to a new licensing model earlier this year."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Capcom fija para el 19 de marzo de 2027 Echoes of Spencer, expansión de Resident Evil Requiem con Canine como protagonista, en PS5, Xbox Series, Switch 2 y PC.",
+        "en": "Capcom dates Resident Evil Requiem expansion Echoes of Spencer for March 19, 2027, starring Canine, on PS5, Xbox Series, Switch 2 and PC."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026351024/la-expansion-de-resident-evil-requiem-nos-llevara-de-vuelta-a-raccoon-city-y-apostara-por-el-terror-mas-extremo/"
+      }
+    },
+    {
+      "text": {
+        "es": "Until Dawn 2 ha pasado a «gold»: está listo para llegar a PS5 el mes que viene.",
+        "en": "Until Dawn 2 has gone gold, ready to launch on PS5 next month."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month"
+      }
+    },
+    {
+      "text": {
+        "es": "NetherRealm avanza con un teaser de Brother Eye que Injustice 3 tendrá nuevos detalles en enero de 2027.",
+        "en": "NetherRealm teases with a Brother Eye clip that Injustice 3 will get new details in January 2027."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/injustice-3-teases-january-2027-reveal/"
+      }
+    },
+    {
+      "text": {
+        "es": "Blackbird Interactive se sindica con CWA Canada.",
+        "en": "Blackbird Interactive has unionized with CWA Canada."
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada"
+      }
+    },
+    {
+      "text": {
+        "es": "Aaron Keller afirma que alrededor del 15 % de las horas jugadas en Overwatch ya son de la cola de rol 6v6 competitiva.",
+        "en": "Aaron Keller says around 15% of all Overwatch play hours are now in ranked 6v6 role queue."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this"
+      }
+    },
+    {
+      "text": {
+        "es": "Hideo Kojima asegura que OD entra en fase de pulido.",
+        "en": "Hideo Kojima says OD is entering its polishing phase."
+      },
+      "source": {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/itll-make-people-afraid-of-the-sound-of-knocking-hideo-kojima-says-od-is-entering-polishing-phase"
+      }
+    },
+    {
+      "text": {
+        "es": "Tabletop Simulator asegura que no usó activos de IA en su actualización 2.0, tras una oleada de reseñas negativas.",
+        "en": "Tabletop Simulator says it used no AI assets in its 2.0 update, amid a review-bombing wave."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/tabletop-simulator-claims-zero-ai-assets/"
+      }
+    },
+    {
+      "text": {
+        "es": "Alinea Analytics estima que Gears of War: E-Day se acerca al medio millón de unidades, más de la mitad en Steam; es una estimación, no una cifra oficial.",
+        "en": "Alinea Analytics estimates Gears of War: E-Day is nearing half a million units, over half on Steam; an estimate, not an official figure."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026351026/gears-of-war-eday-habria-vendido-mas-en-steam-que-en-xbox-casi-medio-millon-de-unidades-en-total/"
+      }
+    },
+    {
+      "text": {
+        "es": "Epic Games Store inaugura sus juegos gratuitos diarios, que durarán hasta el 7 de enero.",
+        "en": "Epic Games Store kicks off its daily free games, running until January 7."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026351037/ya-disponible-gratis-el-nuevo-juego-misterioso-de-epic-games-store-que-inaugura-los-juegos-gratuitos-diarios/"
+      }
+    },
+    {
+      "text": {
+        "es": "Han arrancado las rebajas de invierno de Steam 2026, con descuentos en miles de juegos y votación de los Steam Awards.",
+        "en": "Steam's 2026 Winter Sale is live, with discounts on thousands of games and Steam Award voting."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/"
+      }
+    },
+    {
+      "text": {
+        "es": "Una demo de Ace Combat 8: Wings of Theve ya está disponible en PS5 y otras plataformas.",
+        "en": "A demo of Ace Combat 8: Wings of Theve is now available, including on PS5."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available"
+      }
+    },
+    {
+      "text": {
+        "es": "Nintenderos informa de que Nintendo ha autorizado retirar por completo la censura de Dispatch en Switch 2 y Switch.",
+        "en": "Nintenderos reports Nintendo has authorized fully removing Dispatch's censorship on Switch 2 and Switch."
+      },
+      "source": {
+        "name": "Nintenderos",
+        "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-autoriza-la-eliminacion-completa-de-la-censura-en-dispatch-para-switch-2-y-switch/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Everholm",
+      "platforms": "PS5, Xbox Series, Switch",
+      "note": {
+        "es": "7 de enero de 2027",
+        "en": "January 7, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/everholm-coming-to-ps5-xbox-series-and-switch-on-january-7-2027"
+    },
+    {
+      "title": "Stranger Than Heaven",
+      "platforms": "PS5, Xbox Series",
+      "note": {
+        "es": "15 de enero de 2027 (demo ya disponible)",
+        "en": "January 15, 2027 (demo out now)"
+      },
+      "url": "https://news.xbox.com/en-us/2026/12/17/stranger-than-heaven-special-show-recap/"
+    },
+    {
+      "title": "Ever After Again: A Stories Adventure",
+      "platforms": "Switch 2",
+      "note": {
+        "es": "28 de enero de 2027",
+        "en": "January 28, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/ever-after-again-a-stories-adventure-adds-switch-2-version-launches-january-28-2027"
+    },
+    {
+      "title": "Company of Heroes: Definitive Edition",
+      "platforms": "Varias plataformas",
+      "note": {
+        "es": "11 de febrero de 2027",
+        "en": "February 11, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/company-of-heroes-definitive-edition-launches-february-11-2027"
+    },
+    {
+      "title": "The Detectorist Guild",
+      "platforms": "Varias plataformas",
+      "note": {
+        "es": "25 de febrero de 2027",
+        "en": "February 25, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/the-detectorist-guild-launches-february-25-2027"
+    },
+    {
+      "title": "Resident Evil Requiem: Echoes of Spencer",
+      "platforms": "PS5, Xbox Series, Switch 2, PC",
+      "note": {
+        "es": "19 de marzo de 2027",
+        "en": "March 19, 2027"
+      },
+      "url": "https://vandal.elespanol.com/noticia/2026351024/la-expansion-de-resident-evil-requiem-nos-llevara-de-vuelta-a-raccoon-city-y-apostara-por-el-terror-mas-extremo/"
+    },
+    {
+      "title": "Toxic Crusaders",
+      "platforms": "Varias plataformas",
+      "note": {
+        "es": "1 de abril de 2027",
+        "en": "April 1, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/toxic-crusaders-launches-april-1-2027"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Polémica por la orden de Paradox de que sus empleados usen IA, tras el DLC de Crusader Kings 3.",
+        "en": "Backlash over Paradox ordering employees to use AI after the Crusader Kings 3 DLC."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382"
+      }
+    },
+    {
+      "text": {
+        "es": "Tabletop Simulator recibe reseñas negativas con su 2.0 y el estudio niega haber usado IA.",
+        "en": "Tabletop Simulator is review-bombed over 2.0 and the studio denies using AI."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/tabletop-simulator-claims-zero-ai-assets/"
+      }
+    },
+    {
+      "text": {
+        "es": "Debate por el veto de China a los directos de GTA 6.",
+        "en": "Debate over China's clampdown on GTA 6 streams."
+      },
+      "source": {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/"
+      }
+    },
+    {
+      "text": {
+        "es": "Jugadores de Clair Obscur se quedan sin entradas para el concierto y Sandfall anuncia una segunda fecha.",
+        "en": "Clair Obscur fans miss out on concert tickets and ask for more dates."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026351025/el-gran-concierto-final-de-clair-obscur-expedition-33-agota-sus-entradas-en-apenas-dos-dias/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "name": "Defilade",
+      "url": "https://store.steampowered.com/app/5246700/"
+    },
+    {
+      "name": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "url": "https://store.steampowered.com/app/4435490/"
+    },
+    {
+      "name": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200/"
+    },
+    {
+      "name": "ELDEN RING",
+      "url": "https://store.steampowered.com/app/1245620/"
+    }
+  ]
+}
