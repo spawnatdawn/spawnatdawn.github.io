@@ -1,0 +1,695 @@
+{
+  "date": "2026-12-19",
+  "headline": {
+    "es": "Bond tendrá secuela, Halo y Warcraft saltan a la pantalla y Epic retira Palworld a los tres días",
+    "en": "Bond gets a sequel, Halo and Warcraft head to the screen, and Epic pulls Palworld after three days"
+  },
+  "intro": {
+    "es": "IO Interactive confirma la secuela de 007 First Light, Xbox y Skydance preparan película y serie, y Valve cancela el Next Fest de febrero.",
+    "en": "IO Interactive confirms a 007 First Light sequel, Xbox and Skydance plan a film and a series, and Valve cancels February's Next Fest."
+  },
+  "stories": [
+    {
+      "id": "007-first-light-secuela-5-millones-io-interactive",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg",
+        "credit": "IO Interactive A/S / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3768760/"
+      },
+      "title": {
+        "es": "007 First Light tendrá secuela tras superar los cinco millones de copias",
+        "en": "007 First Light gets a sequel after passing five million copies"
+      },
+      "dek": {
+        "es": "IO Interactive y Amazon MGM confirman que ya está en desarrollo; no hay título, fecha ni plataformas.",
+        "en": "IO Interactive and Amazon MGM confirm it is in development; no title, date or platforms yet."
+      },
+      "why": {
+        "es": "Amazon mantiene los derechos de los juegos de Bond y apuesta por seguir con el estudio de Hitman.",
+        "en": "Amazon holds the rights to future Bond games and is sticking with the Hitman studio."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/007-first-light-2-is-officially-in-development-as-amazon-and-io-interactive-reveal-james-bond-sequel-2001010721"
+        },
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/"
+        },
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026352028/confirmada-la-secuela-de-007-first-light-los-creadores-de-hitman-seguiran-al-frente-de-james-bond/"
+        }
+      ],
+      "body": {
+        "es": [
+          "IO Interactive y Amazon han confirmado este 18 de diciembre que una secuela de 007 First Light está en desarrollo. Según Kotaku, el primer juego ha vendido cinco millones de copias, y el CEO de IO, Hakan Abrak, dijo que los jugadores han acogido a su James Bond «de una forma que nos ha desbordado». Todavía no se conocen título, fecha ni plataformas.",
+          "Por separado, GameSpot recoge que Abrak aseguró a IGN que First Light se hizo «completamente sin IA», aunque el estudio ve interés en usarla para mejorar flujos de trabajo."
+        ],
+        "en": [
+          "IO Interactive and Amazon confirmed on December 18 that a sequel to 007 First Light is in development. According to Kotaku, the first game has sold five million copies, and IO CEO Hakan Abrak said players have embraced the studio's James Bond \"in a way that has truly overwhelmed us.\" No title, date or platforms have been given.",
+          "Separately, GameSpot reports Abrak told IGN that First Light was made \"completely without AI,\" though the studio is interested in using it to improve workflows."
+        ]
+      }
+    },
+    {
+      "id": "halo-pelicula-warcraft-serie-skydance-xbox",
+      "category": "adaptaciones",
+      "title": {
+        "es": "Xbox y Skydance preparan la primera película de Halo y una serie de Warcraft",
+        "en": "Xbox and Skydance team up on the first Halo feature film and a Warcraft series"
+      },
+      "dek": {
+        "es": "Jonathan Nolan, Lisa Joy y Athena Wickham, de Kilter Films, serán productores ejecutivos de la serie.",
+        "en": "Jonathan Nolan, Lisa Joy and Athena Wickham of Kilter Films will executive produce the series."
+      },
+      "why": {
+        "es": "Xbox amplía su alianza con Skydance tras haber cerrado ya otros proyectos audiovisuales conjuntos.",
+        "en": "Xbox expands its Skydance partnership on top of other screen projects already in the works."
+      },
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/xbox-teams-with-skydance-halo-and-warcraft/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Xbox ha anunciado, en un texto de Xbox Wire firmado por Kayleen Walters, que Skydance desarrollará Halo como su primera película de cine y Warcraft como serie de televisión. Los productores ejecutivos de la serie serán Jonathan Nolan, Lisa Joy y Athena Wickham, de Kilter Films.",
+          "El comunicado no nombra guionista, director ni productores de la película, y tampoco da fechas para ninguno de los dos proyectos. Sí menciona otros trabajos conjuntos, como la secuela de Una película de Minecraft, prevista para el 23 de julio de 2027."
+        ],
+        "en": [
+          "Xbox announced, in an Xbox Wire post by Kayleen Walters, that Skydance will develop Halo as its first feature film and Warcraft as a TV series. The series will be executive produced by Jonathan Nolan, Lisa Joy and Athena Wickham of Kilter Films.",
+          "The announcement names no writer, director or producers for the film and gives no dates for either project. It does mention other joint work, such as the A Minecraft Movie sequel, set for July 23, 2027."
+        ]
+      }
+    },
+    {
+      "id": "nintendo-direct-pelicula-zelda-22-diciembre",
+      "category": "nintendo",
+      "title": {
+        "es": "Nintendo emitirá el 22 de diciembre un Direct dedicado a la película de Zelda",
+        "en": "Nintendo to air a Direct on December 22 dedicated to the Zelda movie"
+      },
+      "dek": {
+        "es": "Será un primer vistazo al filme de imagen real; Nintendo aclara que no habrá información de videojuegos.",
+        "en": "A first look at the live-action film; Nintendo says there will be no game news."
+      },
+      "why": {
+        "es": "La película llega a los cines el 30 de abril de 2027, según Nintendo Life.",
+        "en": "The film reaches cinemas on April 30, 2027, per Nintendo Life."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026352030/nintendo-lo-confirma-el-direct-de-the-legend-of-zelda-no-tendra-informacion-de-ningun-videojuego-de-la-saga/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Nintendo ha convocado un Direct para el 22 de diciembre a las 6:00 PT (15:00 en la España peninsular, 14:00 GMT), centrado por completo en la película de imagen real de The Legend of Zelda. Ofrecerá, según la compañía, un primer vistazo al mundo del filme.",
+          "Vandal subraya que Nintendo ha confirmado que no se mostrarán ni anunciarán videojuegos. Nintendo Life recuerda que ya se han difundido imágenes oficiales de Link (Benjamin Evan Ainsworth) y Zelda (Bo Bragason) y que el resto del reparto se mostrará por primera vez."
+        ],
+        "en": [
+          "Nintendo has scheduled a Direct for December 22 at 6am PT (2pm GMT), devoted entirely to the live-action The Legend of Zelda movie. The company says it will offer a first look at the film's world.",
+          "Vandal stresses that Nintendo has confirmed no video games will be shown or announced. Nintendo Life notes official shots of Link (Benjamin Evan Ainsworth) and Zelda (Bo Bragason) have already been released, and the rest of the cast will be shown for the first time."
+        ]
+      }
+    },
+    {
+      "id": "epic-retira-palworld-tienda-cancela-fortnite",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/capsule_616x353.jpg",
+        "credit": "Pocketpair / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1623730/"
+      },
+      "title": {
+        "es": "Epic retira Palworld de su tienda a los tres días y cancela el cruce con Fortnite: «Nos hemos equivocado»",
+        "en": "Epic pulls Palworld from its store after three days and cancels the Fortnite crossover: \"We messed something up\""
+      },
+      "dek": {
+        "es": "Epic promete reembolso y una copia gratis a quien lo compró, y dice que el juego volverá «pronto».",
+        "en": "Epic promises refunds and a free copy to buyers, and says the game will return \"soon.\""
+      },
+      "why": {
+        "es": "Ni Epic ni Pocketpair han explicado si el fallo fue técnico o administrativo.",
+        "en": "Neither Epic nor Pocketpair has said whether the problem was technical or administrative."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026352029/epic-games-cancela-la-colaboracion-de-fortnite-con-palworld-y-elimina-el-juego-de-pocketpair-de-su-tienda/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Epic anunció en The Game Awards que Palworld llegaría a su tienda y que Fortnite recibiría una colaboración con el atuendo Depresso. Según Kotaku, horas antes del lanzamiento del atuendo Pocketpair retiró el juego de la venta y Epic desactivó los cosméticos con un parche.",
+          "Epic dijo en X que «algo ha salido mal por nuestra parte» y que no puede entregar el atuendo como prometió. Quienes compraron Palworld en ese breve periodo recibirán el reembolso y el juego de regalo, y Epic asegura que volverá a la tienda «pronto», sin fecha. Pocketpair no ha comentado y remite al mensaje de Epic."
+        ],
+        "en": [
+          "Epic announced at The Game Awards that Palworld was coming to its store and that Fortnite would get a collaboration with the Depresso outfit. According to Kotaku, hours before the outfit was due, Pocketpair pulled the game from sale and Epic disabled the cosmetics with a hotfix.",
+          "Epic said on X that \"we messed something up on our end\" and cannot deliver the outfit as promised. Anyone who bought Palworld in that short window gets a refund plus the game as a gift, and Epic says it will return to the store \"soon,\" with no date. Pocketpair has not commented and points to Epic's statement."
+        ]
+      }
+    },
+    {
+      "id": "valve-cancela-next-fest-febrero-eventos-terceros-demos",
+      "category": "pc",
+      "title": {
+        "es": "Valve no aprobará eventos de demos de terceros para suplir el Next Fest cancelado",
+        "en": "Valve won't approve third-party demo events to fill the cancelled Next Fest gap"
+      },
+      "dek": {
+        "es": "El Next Fest de febrero de 2027 se canceló por un atasco en la revisión de builds.",
+        "en": "The February 2027 Next Fest was cancelled over a build-review backlog."
+      },
+      "why": {
+        "es": "Valve teme que esos eventos agraven el mismo atasco de revisiones que hundió el Next Fest.",
+        "en": "Valve fears such events would worsen the same review backlog that sank Next Fest."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/valve-not-accepting-steam-demo-events/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Valve canceló el Steam Next Fest de febrero de 2027 porque el aluvión de juegos presentados saturó la revisión de builds. Ahora ha actualizado los requisitos para los eventos de terceros en Steam y, según Kotaku, los centrados en demos no los cumplen, por lo que no se aprobarán.",
+          "PC Gamer señala que Valve cambia las reglas para facilitar el trabajo a los organizadores y evitar el problema que tumbó el Next Fest. Para los estudios pequeños, que dependen de estos escaparates, desaparece por ahora una vía de visibilidad."
+        ],
+        "en": [
+          "Valve cancelled the February 2027 Steam Next Fest because the flood of submitted games overwhelmed build review. It has now updated the requirements for third-party events on Steam and, per Kotaku, those centered on demos don't meet them, so they won't be approved.",
+          "PC Gamer notes Valve is changing the rules to make things easier for organizers and avoid the problem that brought down Next Fest. For small studios that rely on these showcases, a visibility route disappears for now."
+        ]
+      }
+    },
+    {
+      "id": "poncle-vampire-party-gratis-steam-20-diciembre",
+      "category": "indie",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/ec9bc14da12260c1c1d17312efbf55a6c2154c03/ss_ec9bc14da12260c1c1d17312efbf55a6c2154c03.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg",
+        "credit": "poncle / Steam",
+        "creditUrl": "https://store.steampowered.com/app/5711280/"
+      },
+      "title": {
+        "es": "Poncle lanza por sorpresa Vampire Party, un party game para cuatro, gratis hasta el 20 de diciembre",
+        "en": "Poncle shadow-drops Vampire Party, a four-player party game, free until December 20"
+      },
+      "dek": {
+        "es": "Después costará 1,99 dólares, según Gematsu; solo está en Steam.",
+        "en": "It will cost $1.99 afterwards, per Gematsu; Steam only."
+      },
+      "why": {
+        "es": "Lo ha hecho un equipo pequeño recién formado, aparte de los otros proyectos del estudio de Vampire Survivors.",
+        "en": "A newly formed small team made it, separate from the Vampire Survivors studio's other projects."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/poncle-regala-su-nuevo-party-game-vampire-party-durante-las-primeras-48-horas"
+        }
+      ],
+      "body": {
+        "es": [
+          "Poncle, el estudio de Vampire Survivors, ha publicado Vampire Party en Steam. Es un juego de fiesta para hasta cuatro jugadores, local u online, en el que se lanzan rocas, misiles y hasta a otros jugadores, con inspiración en los party games de los años 90. Se puede jugar también en solitario.",
+          "Es gratis si se reclama antes del 20 de diciembre; después costará 1,99 dólares, según Gematsu, que le calcula entre dos y tres horas de contenido. IGN lo sitúa justo tras el quinto aniversario de Vampire Survivors."
+        ],
+        "en": [
+          "Poncle, the studio behind Vampire Survivors, has released Vampire Party on Steam. It is a party game for up to four players, local or online, where you throw rocks, missiles and even other players, inspired by 1990s party games. It can also be played solo.",
+          "It is free if claimed before December 20; afterwards it costs $1.99, per Gematsu, which estimates two to three hours of content. IGN notes it arrives right after Vampire Survivors' fifth anniversary."
+        ]
+      }
+    },
+    {
+      "id": "yokoyama-rgg-jugadoras-polemica-stranger-than-heaven",
+      "category": "industria",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/f65464e2f5e566b75133e70b66835eaa1426b346/ss_f65464e2f5e566b75133e70b66835eaa1426b346.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/3e40b76faf9a3eafb4397dd51308eb2e48ac3660/header.jpg",
+        "credit": "SEGA / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4260840/"
+      },
+      "title": {
+        "es": "Polémica por las palabras del jefe de RGG Studio sobre las jugadoras de Yakuza",
+        "en": "Row over RGG Studio head's remarks about female Yakuza fans"
+      },
+      "dek": {
+        "es": "Masayoshi Yokoyama dijo en un programa japonés que no quiere «complacer» a ese público; la frase circulaba desde hace un mes.",
+        "en": "Masayoshi Yokoyama said on a Japanese show he does not want to pander to that audience; the remark had gone largely unnoticed for a month."
+      },
+      "why": {
+        "es": "Llega junto a las críticas a la demo de Stranger Than Heaven, que sale el 15 de enero.",
+        "en": "It lands alongside criticism of the Stranger Than Heaven demo, due January 15."
+      },
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026352013/el-jefe-de-rgg-studio-niega-que-busque-complacer-a-las-jugadoras-de-yakuza-en-unas-polemicas-declaraciones/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/like-a-dragon-infinite-wealth/noticias/2005-solo-1-fans-yakuza-eran-mujeres-hoy-casi-mitad-su-estudio-seguira-mimando-a-cuarentones"
+        }
+      ],
+      "body": {
+        "es": [
+          "Masayoshi Yokoyama, responsable de RGG Studio (Yakuza/Like a Dragon), dijo en el programa japonés ABEMA TV que no busca complacer a las jugadoras y que «no pasa nada si se van todas» mientras los hombres sigan jugando, según Game Developer, que cita una traducción verificada por Kotaku. Hablaba del crecimiento del público femenino, que estimó en torno al 40 %.",
+          "Las declaraciones apenas habían tenido eco durante un mes hasta que se difundieron esta semana y provocaron críticas en redes. Push Square las suma a la recepción desigual de la demo de Stranger Than Heaven. Game Developer recuerda que en 2024 Yokoyama había sido más diplomático."
+        ],
+        "en": [
+          "Masayoshi Yokoyama, head of RGG Studio (Yakuza/Like a Dragon), said on Japanese show ABEMA TV that he does not want to pander to female players and that \"it's fine if they all leave\" as long as men keep playing, per Game Developer, citing a translation verified by Kotaku. He was discussing the growth of the female audience, which he put at around 40%.",
+          "The remarks had gone largely unnoticed for a month until they spread this week and drew criticism on social media. Push Square ties them to the mixed reception of the Stranger Than Heaven demo. Game Developer notes Yokoyama was more diplomatic in 2024."
+        ]
+      }
+    },
+    {
+      "id": "ace-combat-8-wings-of-theve-demo-gratis-ps5-xbox-pc",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/4a99c9c55a7d7163370dc68a5a9008517a32e84a/ss_4a99c9c55a7d7163370dc68a5a9008517a32e84a.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg",
+        "credit": "Bandai Namco Entertainment Inc. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2288340/"
+      },
+      "title": {
+        "es": "Ace Combat 8: Wings of Theve estrena demo gratuita en PS5, Xbox Series y PC",
+        "en": "Ace Combat 8: Wings of Theve gets a free demo on PS5, Xbox Series and PC"
+      },
+      "dek": {
+        "es": "Incluye la campaña hasta la misión 4 y el progreso se traslada al juego completo.",
+        "en": "It covers the campaign through Mission 4 and progress carries over to the full game."
+      },
+      "why": {
+        "es": "No incluye modo online y algunas especificaciones pueden diferir de la versión final.",
+        "en": "It has no online mode and some specs may differ from the final game."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026352012/ya-puedes-probar-gratis-ace-combat-8-en-ps5-xbox-series-y-pc-y-conservar-tu-progreso-en-la-campana/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ace-combat-8-ps5-demo-lets-you-sample-one-of-2026s-best-games-for-free"
+        }
+      ],
+      "body": {
+        "es": [
+          "Bandai Namco y Project Aces han publicado una demo gratuita de Ace Combat 8: Wings of Theve para PS5, Xbox Series y PC (Steam). Permite jugar la campaña hasta la misión 4 y partes del entrenamiento de campaña.",
+          "El progreso de la campaña puede trasladarse a la versión completa. La demo no incluye modo online, según Gematsu."
+        ],
+        "en": [
+          "Bandai Namco and Project Aces have released a free demo of Ace Combat 8: Wings of Theve for PS5, Xbox Series and PC (Steam). It lets you play the campaign through Mission 4 plus selected campaign training sections.",
+          "Campaign progress can be carried over to the full version. The demo has no online mode, per Gematsu."
+        ]
+      }
+    },
+    {
+      "id": "alundra-steam-puerto-sospechoso-ia-matrix-software",
+      "category": "pc",
+      "title": {
+        "es": "Alundra aparece por sorpresa en Steam y los fans sospechan de un puerto no oficial hecho con IA",
+        "en": "Alundra suddenly appears on Steam and fans suspect an unofficial, AI-assisted port"
+      },
+      "dek": {
+        "es": "La ficha figura a nombre de Matrix Software, pero un tráiler retirado atribuía el puerto a «Kawasaki Studios», sin rastro público.",
+        "en": "The listing is under Matrix Software, but a removed trailer credited the port to \"Kawasaki Studios,\" which has no public footprint."
+      },
+      "why": {
+        "es": "La sospecha de IA no está confirmada; Matrix no había respondido a Kotaku al publicar.",
+        "en": "The AI suspicion is unconfirmed; Matrix had not replied to Kotaku at publication."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026352031/alundra-uno-de-los-rpg-mas-queridos-de-ps1-aparece-por-sorpresa-en-steam-y-los-fans-sospechan-de-un-fraude/"
+        }
+      ],
+      "body": {
+        "es": [
+          "El clásico de PS1 Alundra (1997) ha aparecido en Steam con la promesa de gráficos mejorados y formato panorámico. Según Kotaku, la ficha aparece bajo Matrix Software, pero la web oficial de la desarrolladora indica que los derechos pertenecen a Sony, que no se menciona en la página, y el juego no figura en las cuentas habituales de Matrix.",
+          "Un tráiler ya retirado atribuía el puerto a «Kawasaki Studios», de la que Kotaku no halló web ni registro. Los jugadores señalan sprites mal escalados y fallos visuales y temen que sea una recompilación con IA; es una sospecha sin confirmar. Matrix no había respondido a Kotaku."
+        ],
+        "en": [
+          "PS1 classic Alundra (1997) has appeared on Steam promising improved visuals and widescreen. According to Kotaku, the listing is under Matrix Software, but the developer's official site says Sony owns the copyright, which isn't mentioned on the page, and the game isn't listed under Matrix's usual accounts.",
+          "A since-removed trailer credited the port to \"Kawasaki Studios,\" for which Kotaku found no website or registration. Players point to poorly upscaled sprites and visual glitches and fear an AI-assisted recompilation; that is unconfirmed. Matrix had not replied to Kotaku."
+        ]
+      }
+    },
+    {
+      "id": "persona-3-reload-supera-cuatro-millones-atlus",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/capsule_616x353.jpg",
+        "credit": "SEGA / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2161700/"
+      },
+      "title": {
+        "es": "Persona 3 Reload supera los cuatro millones de unidades",
+        "en": "Persona 3 Reload tops four million units"
+      },
+      "dek": {
+        "es": "Atlus lo celebra con una rebaja del 50 % de la Digital Deluxe en la eShop británica.",
+        "en": "Atlus marks it with a 50% discount on the Digital Deluxe Edition in the UK eShop."
+      },
+      "why": {
+        "es": "Persona 4 Revival llegará el 18 de febrero de 2027 a PS5, Xbox y PC.",
+        "en": "Persona 4 Revival arrives February 18, 2027 on PS5, Xbox and PC."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million"
+        }
+      ],
+      "body": {
+        "es": [
+          "Atlus ha anunciado que Persona 3 Reload ha superado los cuatro millones de unidades desde su estreno el 2 de febrero de 2024; Gematsu habla de envíos y ventas digitales. La versión de Switch 2 salió el 23 de octubre de 2025.",
+          "Por el hito, la edición Digital Deluxe cuesta 32,49 libras (un 50 % menos) en la eShop del Reino Unido, según Nintendo Life, que no vio una oferta equivalente en EE. UU."
+        ],
+        "en": [
+          "Atlus has announced that Persona 3 Reload has passed four million units since its February 2, 2024 launch; Gematsu frames it as shipments plus digital sales. The Switch 2 version followed on October 23, 2025.",
+          "To mark it, the Digital Deluxe Edition is £32.49 (50% off) on the UK eShop, per Nintendo Life, which saw no equivalent US deal."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Rand Miller, creador de Myst, se retira de Cyan Worlds; Hannah Gamiel será la nueva CEO.",
+        "en": "Myst creator Rand Miller is retiring from Cyan Worlds; Hannah Gamiel becomes CEO."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/"
+      }
+    },
+    {
+      "text": {
+        "es": "Los proyectos de restauración de Destiny 2 dejan su desarrollo tras reunirse con Bungie; dicen que es una decisión propia.",
+        "en": "Destiny 2 restoration projects cease development after meeting Bungie, saying the decision was their own."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/"
+      }
+    },
+    {
+      "text": {
+        "es": "Queen's Domain, de Freshly Baked Games, supera las 500.000 copias vendidas.",
+        "en": "Queen's Domain, from Freshly Baked Games, has sold over 500,000 copies."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/"
+      }
+    },
+    {
+      "text": {
+        "es": "1047 Games, creadores de Splitgate, prototipan juegos más pequeños y ninguno será live-service.",
+        "en": "Splitgate developer 1047 Games is prototyping much smaller games, none of them live-service."
+      },
+      "source": {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/"
+      }
+    },
+    {
+      "text": {
+        "es": "Capcom quiere más Onimusha y más rápido; Way of the Sword ha superado los dos millones de unidades.",
+        "en": "Capcom wants more Onimusha, and sooner; Way of the Sword has passed two million units."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026352035/capcom-quiere-mas-juegos-de-onimusha-y-esperan-no-tardar-otros-seis-anos-en-sacar-el-siguiente-titulo/"
+      }
+    },
+    {
+      "text": {
+        "es": "Red Barrels, Outlast y los productores de la película de Resident Evil de Cregger preparan una película de Outlast.",
+        "en": "Red Barrels is teaming with the producer of Cregger's Resident Evil film and Exit 8's distributor on an Outlast film."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/"
+      }
+    },
+    {
+      "text": {
+        "es": "Dragon Quest Monsters: The Withered World recibirá una actualización gratuita a principios de enero de 2027.",
+        "en": "Dragon Quest Monsters: The Withered World gets a free update in early January 2027."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/dragon-quest-monsters-the-withered-world-free-update-announced-for-early-january-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "GTA 6 gana nueve de las 19 categorías de los premios de la comunidad de PlayStation Blog.",
+        "en": "GTA 6 wins nine of 19 categories at the PlayStation Blog community awards."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026352038/gta-6-arrasa-en-los-premios-de-los-jugadores-de-playstation-es-su-goty-de-ps5/"
+      }
+    },
+    {
+      "text": {
+        "es": "Daniel Vogel, de Epic, insiste en que en 2027 un equipo pequeño podrá crear con IA un juego del nivel de GTA 6 en meses; es una predicción.",
+        "en": "Epic's Daniel Vogel doubles down that in 2027 a small team could build a GTA 6-tier game with AI in months; it is a prediction."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026352033/un-directivo-de-epic-insiste-en-que-en-2027-se-podra-crear-un-juego-como-gta-6-con-ia-en-unos-meses/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Ace Combat 8: Wings of Theve (demo)",
+      "platforms": "PS5, Xbox Series, PC",
+      "note": {
+        "es": "Demo ya disponible",
+        "en": "Demo out now"
+      },
+      "url": "https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available"
+    },
+    {
+      "title": "Vampire Party",
+      "platforms": "PC",
+      "note": {
+        "es": "Ya disponible; gratis hasta el 20 de diciembre",
+        "en": "Out now; free until December 20"
+      },
+      "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available"
+    },
+    {
+      "title": "Dragon Quest Monsters: The Withered World",
+      "platforms": "Varias plataformas",
+      "note": {
+        "es": "Actualización gratuita a principios de enero de 2027",
+        "en": "Free update in early January 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/dragon-quest-monsters-the-withered-world-free-update-announced-for-early-january-2027"
+    },
+    {
+      "title": "Stranger Than Heaven",
+      "platforms": "PS5, Xbox Series",
+      "note": {
+        "es": "15 de enero de 2027 (demo disponible)",
+        "en": "January 15, 2027 (demo available)"
+      },
+      "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series"
+    },
+    {
+      "title": "Persona 4 Revival",
+      "platforms": "PS5, Xbox, PC",
+      "note": {
+        "es": "18 de febrero de 2027 (Switch 2: 20 de mayo)",
+        "en": "February 18, 2027 (Switch 2: May 20)"
+      },
+      "url": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold"
+    },
+    {
+      "title": "The Legend of Zelda (película)",
+      "platforms": "Cine",
+      "note": {
+        "es": "30 de abril de 2027; Direct el 22 de diciembre",
+        "en": "April 30, 2027; Direct on December 22"
+      },
+      "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Críticas a Masayoshi Yokoyama (RGG) por sus palabras sobre las jugadoras de Yakuza.",
+        "en": "Backlash against RGG's Masayoshi Yokoyama over remarks about female Yakuza fans."
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance"
+      }
+    },
+    {
+      "text": {
+        "es": "Recepción desigual de la demo de Stranger Than Heaven en PS5.",
+        "en": "Mixed reception for the Stranger Than Heaven PS5 demo."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast"
+      }
+    },
+    {
+      "text": {
+        "es": "Desconfianza por la aparición de Alundra en Steam.",
+        "en": "Distrust over Alundra's sudden Steam appearance."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807"
+      }
+    },
+    {
+      "text": {
+        "es": "Expectación por el primer avance de la película de Zelda el 22 de diciembre.",
+        "en": "Anticipation for the Zelda movie's first look on December 22."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas"
+      }
+    },
+    {
+      "text": {
+        "es": "Debate sobre la IA en los estudios tras las palabras de IO Interactive y de un directivo de Epic.",
+        "en": "Debate over AI in studios after remarks from IO Interactive and an Epic executive."
+      },
+      "source": {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "name": "Defilade",
+      "url": "https://store.steampowered.com/app/5246700/"
+    },
+    {
+      "name": "ELDEN RING",
+      "url": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200/"
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180/"
+    },
+    {
+      "name": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220/"
+    }
+  ]
+}
