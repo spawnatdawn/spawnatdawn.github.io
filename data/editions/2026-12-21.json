@@ -1,0 +1,597 @@
+{
+  "date": "2026-12-21",
+  "headline": {
+    "es": "Rainbow Six recorta sus premios y Sony defiende la IA para abaratar juegos",
+    "en": "Rainbow Six cuts its prize money and Sony pitches AI to make games cheaper"
+  },
+  "intro": {
+    "es": "Ubisoft reduce el esports de Siege para 2027, Sony matiza su apuesta por la IA y The Witcher 4 confirma doblaje al español.",
+    "en": "Ubisoft scales back Siege esports for 2027, Sony qualifies its AI push and The Witcher 4 confirms Spanish dubbing."
+  },
+  "stories": [
+    {
+      "id": "rainbow-six-esports-2027-recorte-premios-majors-16-equipos",
+      "category": "esports",
+      "title": {
+        "es": "Ubisoft recorta los premios del esports de Rainbow Six y deja los Majors en 16 equipos para 2027",
+        "en": "Ubisoft cuts Rainbow Six esports prize money and trims 2027 Majors to 16 teams"
+      },
+      "dek": {
+        "es": "Cada Major repartirá 450.000 dólares y cada liga tendrá tres plazas en lugar de cuatro.",
+        "en": "Each Major will pay $450,000 and each league gets three slots instead of four."
+      },
+      "why": {
+        "es": "Es un nuevo ajuste a la baja en uno de los esports más veteranos de Ubisoft, que dice que seguirá revisando la financiación durante la temporada.",
+        "en": "It is another scaling back for one of Ubisoft's longest-running esports, and the company says it will keep reviewing funding during the season."
+      },
+      "sources": [
+        {
+          "name": "Ubisoft",
+          "url": "https://www.ubisoft.com/en-gb/esports/rainbow-six/siege/news-updates/3SbeGDAsZ51dKXVOsta2qI/r6se-upcoming-changes-for-r6-esports-in-2027-updates-on-majors-and-cash-prize"
+        },
+        {
+          "name": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30232/ubisoft-cuts-rainbow-six-esports-prize-pools-and-trims-2027-majors-to-16-teams"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/rainbow-six-esports-major-changes/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Ubisoft ha anunciado los cambios del esports de Rainbow Six Siege para 2027. Según su comunicado y el resumen de Inven Global, los Majors bajan a 450.000 dólares cada uno y las ligas regionales reciben 80.000 dólares por liga en cada una de las dos etapas; el Seasonal Kickoff paga 40.000 y las Challenger Finals 7.500 por liga.",
+          "A partir del Major de mayo, el BLAST R6 Major vuelve a un formato de dos fases (fase suiza y playoffs), sin Play-In y con 16 equipos. Cada una de las cinco ligas de primer nivel pasa de cuatro a tres plazas, y una plaza extra irá a la región con mejor rendimiento en el Six Invitational 2027, en Brasil. Ubisoft detallará el sistema de plazas antes de ese torneo."
+        ],
+        "en": [
+          "Ubisoft has announced the 2027 changes to Rainbow Six Siege esports. According to its post and Inven Global's summary, Majors drop to $450,000 each and regional leagues receive $80,000 per league in each of two stages; Seasonal Kickoff pays $40,000 and Challenger Finals $7,500 per league.",
+          "Starting with the May Major, the BLAST R6 Major returns to a two-stage format (Swiss stage and playoffs), with no Play-In and 16 teams. Each of the five top-tier leagues goes from four slots to three, and one extra slot goes to the best-performing region at Six Invitational 2027 in Brazil. Ubisoft will detail the slot system before that event."
+        ]
+      }
+    },
+    {
+      "id": "sony-ia-totoki-villegas-costes-desarrollo-playstation",
+      "category": "playstation",
+      "title": {
+        "es": "Sony y la IA: el CEO ve \"contenido de sobra\" y un directivo de PlayStation la propone para frenar costes",
+        "en": "Sony and AI: the CEO sees \"plenty of content\" and a PlayStation executive pitches it to rein in costs"
+      },
+      "dek": {
+        "es": "Totoki cree que la IA generativa tiende a homogeneizar; Villegas habla de herramientas de gestión, no de crear contenido.",
+        "en": "Totoki says generative AI tends to make content look alike; Villegas talks about management tools, not content creation."
+      },
+      "why": {
+        "es": "Muestra la línea de Sony: IA para ahorrar trabajo y costes, con cautela sobre su valor creativo.",
+        "en": "It shows Sony's line: AI to save work and costs, with caution about its creative value."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/ps5/noticias/hay-contenido-que-suficiente-jefe-sony-tiene-claro-quiere-ia-no-para-hacer-juegos-especiales"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026354011/un-directivo-de-playstation-cree-que-la-ia-puede-ser-la-cura-para-los-presupuestos-desorbitados-en-videojuegos/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según 3DJuegos, Hiroki Totoki, CEO de Sony, afirmó en una entrevista que ya hay \"contenido más que suficiente\" y que lo generado con IA generativa tiende a parecerse y a perder lo que lo hace distintivo. Aun así, cree que PlayStation puede reducir costes de desarrollo con esta tecnología y que puede facilitar saltos de franquicias a otros medios.",
+          "Vandal recoge además las palabras de Luis Villegas, director de tecnología de PlayStation y antiguo miembro de Destiny, que defiende la IA para eliminar tareas repetitivas y priorizar trabajo. Puso como ejemplo un modelo que automatizó la detección de tramposos en Destiny, sin despidos según él, y aclaró que habla de herramientas de gestión, no de IA generativa para crear contenido."
+        ],
+        "en": [
+          "According to 3DJuegos, Sony CEO Hiroki Totoki said in an interview that there is already \"more than enough content\" and that generative-AI output tends to look alike and lose what makes it distinctive. He still believes PlayStation can cut development costs with the technology and that it could help franchises move into other media.",
+          "Vandal also reports on Luis Villegas, PlayStation's chief technology officer and a former Destiny developer, who backs AI for removing repetitive tasks and prioritizing work. He cited a model that automated cheater detection at Destiny, with no layoffs according to him, and stressed he means management tools, not generative AI for creating content."
+        ]
+      }
+    },
+    {
+      "id": "bioshock-remake-certain-affinity-lightkeeper-ken-levine",
+      "category": "juegos",
+      "title": {
+        "es": "BioShock Remake: Lightkeeper consultó a Ken Levine, que dice no estar \"realmente involucrado\"",
+        "en": "BioShock remake: Lightkeeper consulted Ken Levine, who says he is \"not really involved\""
+      },
+      "dek": {
+        "es": "El remake, anunciado en The Game Awards, apunta a 2028 y cambiará historia, jugabilidad y localizaciones.",
+        "en": "The remake, announced at The Game Awards, targets 2028 and will change story, gameplay and locations."
+      },
+      "why": {
+        "es": "Levine trabaja ahora en Judas, así que su papel en el remake se limita a la consulta.",
+        "en": "Levine is now working on Judas, so his role in the remake is limited to being consulted."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026354003/buena-senal-para-bioshock-remake-sus-desarrolladores-consultaron-con-el-creador-original-ken-levine/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Vandal, que cita una entrevista de IGN con Rod Fergusson, el remake de BioShock lo desarrolla Certain Affinity con la colaboración de Lightkeeper, el estudio de Fergusson que lleva ahora la saga. El equipo preguntó a Ken Levine qué cambiaría del juego de 2007 con tecnología moderna, más tiempo y más recursos.",
+          "Fergusson no desveló las recomendaciones, pero confirmó cambios en la historia, la jugabilidad y las localizaciones. Levine, por su parte, dijo a PC Gamer que agradece que le consultaran pero que no está \"realmente involucrado\", aunque tiene ganas de verlo. El juego se anunció en The Game Awards 2026 para 2028."
+        ],
+        "en": [
+          "According to Vandal, citing an IGN interview with Rod Fergusson, the BioShock remake is being developed by Certain Affinity with Lightkeeper, Fergusson's studio now running the series. The team asked Ken Levine what he would change in the 2007 game with modern technology, more time and more resources.",
+          "Fergusson did not reveal the recommendations but confirmed changes to the story, gameplay and locations. Levine told PC Gamer he appreciates being asked but is \"not really involved\", though he is keen to see it. The game was announced at The Game Awards 2026 for 2028."
+        ]
+      }
+    },
+    {
+      "id": "pragmata-supera-tres-millones-secuela-oyama",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg",
+        "credit": "CAPCOM Co., Ltd. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3357650/"
+      },
+      "title": {
+        "es": "Pragmata supera los 3 millones de copias y su productor ve margen para ir más allá de un juego",
+        "en": "Pragmata passes 3 million copies and its producer sees room to go beyond one game"
+      },
+      "dek": {
+        "es": "Capcom anunció la cifra el 16 de diciembre; Naoto Oyama no confirma secuela, pero la deja abierta.",
+        "en": "Capcom announced the figure on December 16; Naoto Oyama does not confirm a sequel but leaves the door open."
+      },
+      "why": {
+        "es": "Una propiedad nueva que funciona en ventas refuerza la apuesta de Capcom por franquicias originales.",
+        "en": "A new IP selling well strengthens Capcom's bet on original franchises."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026354004/pragmata-era-tan-malo-al-principio-que-el-equipo-de-qa-de-capcom-les-pidio-devolver-el-tiempo-de-desarrollo/"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Pragmata, lanzado el 17 de abril en PS5, Xbox Series, Switch 2 y PC, ha superado los 3 millones de copias vendidas, según Capcom. Ya había alcanzado 2,5 millones a 30 de junio.",
+          "El productor Naoto Oyama dijo a GamesRadar+, según Nintendo Life, que el juego \"definitivamente\" podría continuar más allá de su historia, aunque no sabe si habrá secuela y espera que, de haberla, no tarde seis años entre anuncio y salida. Capcom ya había señalado que la probabilidad de una secuela es alta."
+        ],
+        "en": [
+          "Pragmata, released April 17 on PS5, Xbox Series, Switch 2 and PC, has passed 3 million copies sold, according to Capcom. It had reached 2.5 million as of June 30.",
+          "Producer Naoto Oyama told GamesRadar+, per Nintendo Life, that the game could \"definitely\" continue beyond its story, though he does not know whether a sequel will happen and hopes any follow-up would not take six years from reveal to launch. Capcom had already said the likelihood of a sequel is high."
+        ]
+      }
+    },
+    {
+      "id": "exodus-archetype-cierre-bioware-mass-effect-7-abril",
+      "category": "juegos",
+      "title": {
+        "es": "Archetype quiere que Exodus ocupe el hueco de Mass Effect tras el cierre de BioWare",
+        "en": "Archetype wants Exodus to fill the Mass Effect gap after BioWare's closure"
+      },
+      "dek": {
+        "es": "El ARPG, sucesor espiritual de Mass Effect, sale el 7 de abril de 2027.",
+        "en": "The ARPG, a spiritual successor to Mass Effect, launches April 7, 2027."
+      },
+      "why": {
+        "es": "Con Mass Effect 5 cancelado, Exodus gana peso como alternativa para los fans de la ciencia ficción con rol.",
+        "en": "With Mass Effect 5 cancelled, Exodus gains weight as an option for sci-fi RPG fans."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026354008/los-exbioware-de-exodus-quieren-llenar-el-vacio-de-mass-effect-tras-el-cierre-del-estudio-queremos-demostrarlo/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Chad Robertson, director general de Archetype Entertainment, dijo a GamesRadar, según Vandal, que el cierre de BioWare no añade presión al estudio y que lo ven como una oportunidad para cubrir un nicho del mercado. Su meta a largo plazo es ser considerados algún día al nivel de BioWare.",
+          "Exodus es un ARPG con veteranos de BioWare y Naughty Dog, previsto para PS5, Xbox Series, PC y Switch el 7 de abril. El estudio admite que las comparaciones con Mass Effect serán inevitables y por eso lanzó una demo de más de una hora durante The Game Awards 2026."
+        ],
+        "en": [
+          "Chad Robertson, Archetype Entertainment's managing director, told GamesRadar, as reported by Vandal, that BioWare's closure adds no pressure and the studio sees it as a chance to serve a gap in the market. His long-term goal is to be considered on par with BioWare one day.",
+          "Exodus is an ARPG with BioWare and Naughty Dog veterans, slated for PS5, Xbox Series, PC and Switch on April 7. The studio admits Mass Effect comparisons are unavoidable, which is why it released a demo of over an hour during The Game Awards 2026."
+        ]
+      }
+    },
+    {
+      "id": "the-witcher-4-doblaje-espanol-espana-hispanoamerica-12-idiomas",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/75d38df4c06ae001db1ea2987c01c3432bb016b5/ss_75d38df4c06ae001db1ea2987c01c3432bb016b5.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660540/51bc49afd5d0ea7b6cd7f8939e13dc25223ee218/header.jpg",
+        "credit": "CD PROJEKT RED / Steam",
+        "creditUrl": "https://store.steampowered.com/app/5660540/"
+      },
+      "title": {
+        "es": "The Witcher 4 tendrá doblaje al español de España y de Hispanoamérica, el primero desde el original",
+        "en": "The Witcher 4 will have Spanish dubs for Spain and Latin America, the first since the original"
+      },
+      "dek": {
+        "es": "El juego llegará con voces en 12 idiomas; Doug Cockle repite como Geralt en inglés.",
+        "en": "The game will ship with voices in 12 languages; Doug Cockle returns as Geralt in English."
+      },
+      "why": {
+        "es": "CD Projekt amplía la localización de voz de la saga, que no tenía doblaje al español desde 2007.",
+        "en": "CD Projekt widens the series' voice localization, which has had no Spanish dub since 2007."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026354001/asi-cambia-la-voz-de-geralt-en-the-witcher-4-en-ingles-espanol-de-espana-y-espanol-de-hispanoamerica/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Vandal, CD Projekt RED confirmó voces en español de España y de Hispanoamérica al abrir la ficha del juego en las tiendas digitales tras el tráiler de The Game Awards 2026. En total habrá doblaje en 12 idiomas, también portugués de Brasil, japonés, coreano, ucraniano o chino simplificado.",
+          "En inglés, Doug Cockle vuelve a poner voz a Geralt y participa en la captura de movimientos. Vandal apunta que en España parece ser Alejandro García \"Peyo\", pero el estudio no lo ha confirmado. El juego llegará en 2028 a PC, PS5 y Xbox Series."
+        ],
+        "en": [
+          "According to Vandal, CD Projekt RED confirmed Spain and Latin American Spanish voices when it opened the game's store pages after The Game Awards 2026 trailer. In all, there will be dubs in 12 languages, including Brazilian Portuguese, Japanese, Korean, Ukrainian and Simplified Chinese.",
+          "In English, Doug Cockle returns as Geralt and also does motion capture. Vandal notes the Spain voice appears to be Alejandro García \"Peyo\", but the studio has not confirmed it. The game arrives in 2028 on PC, PS5 and Xbox Series."
+        ]
+      }
+    },
+    {
+      "id": "steam-modo-sin-conexion-sin-internet-steamos-3-10-3-preview",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/capsule_616x353.jpg",
+        "credit": "Steam Deck / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1675200/"
+      },
+      "title": {
+        "es": "Steam ya permite pasar a modo sin conexión sin tener Internet y SteamOS 3.10.3 Preview mejora portátiles",
+        "en": "Steam now lets you go offline without an internet connection, and SteamOS 3.10.3 Preview helps handhelds"
+      },
+      "dek": {
+        "es": "Valve corrige una limitación absurda del cliente y publica una versión experimental de SteamOS.",
+        "en": "Valve fixes an odd client limitation and releases an experimental SteamOS build."
+      },
+      "why": {
+        "es": "Beneficia a quien juega en viajes o con mala conexión, sobre todo en Steam Deck y portátiles con SteamOS.",
+        "en": "It helps anyone playing while travelling or on poor connections, especially on Steam Deck and SteamOS handhelds."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/pc/noticias/steam-necesitaba-internet-para-algo-que-no-tenia-ningun-sentido-valve-ha-solucionado-trae-buenas-noticias-para-pc-consolizados-portatiles"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según 3DJuegos, la actualización del cliente de Steam del 16 de diciembre hace que la opción \"Pasar a modo desconectado\" aparezca aunque no haya conexión, en PC, Steam Deck y Big Picture. Además, el cliente guarda localmente iconos de logros, imágenes de perfil de amigos y parte del historial de actividad.",
+          "Valve advierte de que no todos los juegos funcionan sin Internet y recomienda abrir cada título al menos una vez antes de viajar. Por otro lado, SteamOS 3.10.3 Preview, versión experimental, mejora el rendimiento gráfico en equipos con CPU AMD e IOMMU activado, como la Legion Go 2, y corrige problemas en la MSI Claw A8 y la ASUS ROG Xbox Ally X20."
+        ],
+        "en": [
+          "According to 3DJuegos, the December 16 Steam client update makes the \"Go Offline\" option appear even without a connection, on PC, Steam Deck and Big Picture. The client also now stores achievement icons, friends' profile images and part of the activity history locally.",
+          "Valve warns that not every game works offline and recommends launching each title at least once before travelling. Separately, SteamOS 3.10.3 Preview, an experimental build, improves graphics performance on AMD-CPU devices with IOMMU enabled, such as the Legion Go 2, and fixes issues on the MSI Claw A8 and ASUS ROG Xbox Ally X20."
+        ]
+      }
+    },
+    {
+      "id": "nintendo-patente-compresion-ia-juegos-switch-2-cartuchos",
+      "category": "nintendo",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/1280px-Nintendo_Switch_2_in_Docking_Console.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/960px-Nintendo_Switch_2_in_Docking_Console.jpg",
+        "credit": "Crisco 1492 / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "title": {
+        "es": "Una patente de Nintendo describe compresión con redes neuronales para reducir el tamaño de los juegos",
+        "en": "A Nintendo patent describes neural-network compression to shrink game sizes"
+      },
+      "dek": {
+        "es": "Presentada en junio de 2025, podría aliviar el límite de 64 GB de los cartuchos de Switch 2, pero es solo una patente.",
+        "en": "Filed in June 2025, it could ease the 64 GB cartridge limit on Switch 2, but it is only a patent."
+      },
+      "why": {
+        "es": "Los cartuchos grandes se han encarecido por la crisis de memoria, y no hay garantía de que la técnica llegue a usarse.",
+        "en": "Large cartridges have become pricier amid the memory crunch, and there is no guarantee the technique will ever ship."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/nintendo-switch-2/noticias/nintendo-tiene-idea-juegos-ocupen-podria-ser-gran-noticia-para-fans-formato-fisico-switch-2"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según 3DJuegos, que se apoya en el análisis de Patentlyze, la patente de Nintendo divide los archivos en fragmentos y entrena pequeñas redes neuronales que predicen los datos; se guarda el modelo y la información para corregir errores. Se aplicaría a texturas, modelos 3D, animaciones y audio.",
+          "El entrenamiento se haría en PC durante el desarrollo y la consola solo reconstruiría los originales al necesitarlos. Los cartuchos más grandes de Switch 2 son de 64 GB y Final Fantasy VII Remake Intergrade ocupa 90,4 GB. No se sabe cuánto espacio ahorraría, y al ser una patente podría no implementarse."
+        ],
+        "en": [
+          "According to 3DJuegos, relying on Patentlyze's analysis, Nintendo's patent splits files into chunks and trains small neural networks that predict the data; the model and the information needed to fix prediction errors are stored. It would apply to textures, 3D models, animations and audio.",
+          "Training would happen on PCs during development, and the console would only rebuild the originals when needed. Switch 2's largest cartridges are 64 GB and Final Fantasy VII Remake Intergrade takes up 90.4 GB. How much space it could save is unknown, and being a patent, it may never be implemented."
+        ]
+      }
+    },
+    {
+      "id": "ananta-ps5-15-enero-microtransacciones-cosmix-pase-batalla",
+      "category": "playstation",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/372a7277b44fbcd1697d048b9630f57e6fa1a22b/ss_372a7277b44fbcd1697d048b9630f57e6fa1a22b.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/72a93e44443ca5a6178cad227d4889de6d84c160/header.jpg",
+        "credit": "NetEase Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4814120/"
+      },
+      "title": {
+        "es": "Ananta, el mundo abierto gratuito de NetEase, desvela sus microtransacciones antes del 15 de enero",
+        "en": "Ananta, NetEase's free open-world game, reveals its microtransactions ahead of January 15"
+      },
+      "dek": {
+        "es": "El listado de la App Store muestra la moneda Cosmix y pases de batalla de 9,99 y 18,99 dólares.",
+        "en": "The App Store listing shows the Cosmix currency and battle passes at $9.99 and $18.99."
+      },
+      "why": {
+        "es": "Se desconoce si los cosméticos funcionarán con gacha; el estudio no lo ha confirmado.",
+        "en": "It is unclear whether cosmetics will use gacha; the studio has not confirmed it."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Push Square, Ananta, desarrollado por Naked Rain y publicado por NetEase Games, llegará a PS5 el 15 de enero de 2027 como juego gratuito. El estudio asegura que los personajes son gratis y que las microtransacciones son solo cosméticas.",
+          "El listado en la App Store muestra la moneda premium Cosmix, desde 60 unidades por 0,95 dólares hasta 6.480 por 99,99, además de un pase mensual de 4,59 dólares y pases de batalla Premium (9,99) y Extreme (18,99). Los precios son los de la tienda móvil y pueden diferir en PS5."
+        ],
+        "en": [
+          "According to Push Square, Ananta, developed by Naked Rain and published by NetEase Games, arrives on PS5 on January 15, 2027 as a free-to-play game. The studio says characters are free and microtransactions are cosmetic only.",
+          "The App Store listing shows the premium currency Cosmix, from 60 units for $0.95 up to 6,480 for $99.99, plus a $4.59 monthly perk and Premium ($9.99) and Extreme ($18.99) battle passes. Prices are from the mobile store and may differ on PS5."
+        ]
+      }
+    },
+    {
+      "id": "helldivers-2-arrowhead-rebote-estratagemas-direccion-vainas",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/capsule_616x353.jpg",
+        "credit": "PlayStation Publishing LLC / Steam",
+        "creditUrl": "https://store.steampowered.com/app/553850/"
+      },
+      "title": {
+        "es": "Arrowhead prepara arreglos para el rebote de estratagemas y la dirección de las vainas de Helldivers 2",
+        "en": "Arrowhead plans fixes for Helldivers 2 stratagem bouncing and hellpod steering"
+      },
+      "dek": {
+        "es": "PC Gamer sitúa los cambios en febrero de 2027; el estudio los había anticipado en su blog de noviembre.",
+        "en": "PC Gamer places the changes in February 2027; the studio had flagged them in its November dev blog."
+      },
+      "why": {
+        "es": "Son dos de las quejas más habituales de la comunidad; la fecha exacta no está confirmada por otras fuentes.",
+        "en": "They are two of the community's most common complaints; the exact date is not confirmed by other sources."
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/"
+        },
+        {
+          "name": "Games.gg",
+          "url": "https://games.gg/news/helldivers-2-plans-stratagem-bouncing-and-hellpod-steering-changes/"
+        },
+        {
+          "name": "u.gg",
+          "url": "https://u.gg/hd2/news/helldivers-2-november-2026-developer-blog"
+        }
+      ],
+      "body": {
+        "es": [
+          "Arrowhead Games trabaja en dos problemas muy criticados de Helldivers 2: el rebote de las bolas de estratagema y la dirección de las vainas de descenso. PC Gamer indica que los arreglos llegarán en febrero de 2027 y recoge la frase del estudio de que estos sistemas \"empezaban a venirse abajo bajo su propio peso\".",
+          "Según el blog de desarrolladores de noviembre, un equipo trabaja en ambos y no llegarían con la siguiente gran actualización. Otras fuentes consultadas no confirman la fecha de febrero, así que conviene tomarla con cautela."
+        ],
+        "en": [
+          "Arrowhead Games is working on two much-criticized Helldivers 2 problems: stratagem ball bouncing and hellpod steering. PC Gamer says the fixes arrive in February 2027 and quotes the studio saying these systems \"were starting to crumble under their own weight\".",
+          "According to the November developer blog, a strike team is on both and they would not ship with the next major update. Other sources consulted do not confirm the February date, so treat it with caution."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Pearl Abyss confirma una ventana de lanzamiento en 2028 para DokeV, su juego de captura de criaturas de mundo abierto.",
+        "en": "Pearl Abyss confirms a 2028 release window for DokeV, its open-world creature-collecting game."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/"
+      }
+    },
+    {
+      "text": {
+        "es": "Megabonk: su creador, hasta ahora anónimo, es el youtuber DaniDev.",
+        "en": "Megabonk's previously anonymous creator turns out to be YouTuber DaniDev."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+      }
+    },
+    {
+      "text": {
+        "es": "Soulcalibur inicia su 30º aniversario con un logotipo oficial.",
+        "en": "Soulcalibur kicks off its 30th anniversary with an official logo."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal"
+      }
+    },
+    {
+      "text": {
+        "es": "Pokémon Champions: su productor avanza planes de actualizaciones tras la versión 1.3.0.",
+        "en": "Pokémon Champions: its producer outlines update plans after version 1.3.0."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates"
+      }
+    },
+    {
+      "text": {
+        "es": "Ocho juegos abandonan Xbox Game Pass a finales de año.",
+        "en": "Eight games leave Xbox Game Pass at the end of the year."
+      },
+      "source": {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/reminder-eight-games-disappear-from-xbox-game-pass-at-the-end-of-the-year"
+      }
+    },
+    {
+      "text": {
+        "es": "Silksong: el DLC Sea of Sorrow, el más accesible de Team Cherry según PC Gamer.",
+        "en": "Silksong: PC Gamer calls the Sea of Sorrow DLC Team Cherry's most accessible yet."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/"
+      }
+    },
+    {
+      "text": {
+        "es": "Rob Nelson, de Rockstar North, defiende la historia de amor de GTA 6 como algo \"muy GTA\".",
+        "en": "Rockstar North's Rob Nelson defends GTA 6's love story as \"very GTA\"."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026354009/el-jefe-de-rockstar-defiende-la-historia-de-amor-de-gta-6-es-un-acto-rebelde-en-un-mundo-tan-polarizado/"
+      }
+    },
+    {
+      "text": {
+        "es": "Las ventas de discos físicos se disparan en cine y música, salvo en videojuegos, según Kotaku.",
+        "en": "Physical disc sales are surging in film and music, except in gaming, Kotaku reports."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Ananta",
+      "platforms": "PS5",
+      "note": {
+        "es": "15 de enero de 2027",
+        "en": "January 15, 2027"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed"
+    },
+    {
+      "title": "Until Dawn 2",
+      "platforms": "PS5",
+      "note": {
+        "es": "28 de enero de 2027",
+        "en": "January 28, 2027"
+      },
+      "url": "https://gamesbeat.com/until-dawn-2-launches-on-january-28-2027/"
+    },
+    {
+      "title": "Persona 4 Revival",
+      "platforms": "PS5, Xbox Series, PC",
+      "note": {
+        "es": "18 de febrero de 2027",
+        "en": "February 18, 2027"
+      },
+      "url": "https://www.dsogaming.com/news/persona-4-revival-gets-official-pc-system-requirements/"
+    },
+    {
+      "title": "Exodus",
+      "platforms": "PS5, Xbox Series, PC, Switch",
+      "note": {
+        "es": "7 de abril de 2027",
+        "en": "April 7, 2027"
+      },
+      "url": "https://vandal.elespanol.com/noticia/2026354008/los-exbioware-de-exodus-quieren-llenar-el-vacio-de-mass-effect-tras-el-cierre-del-estudio-queremos-demostrarlo/"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Totoki y Villegas reabren el debate sobre la IA en PlayStation.",
+        "en": "Totoki and Villegas reopen the AI debate at PlayStation."
+      },
+      "source": {
+        "name": "3DJuegos",
+        "url": "https://www.3djuegos.com/ps5/noticias/hay-contenido-que-suficiente-jefe-sony-tiene-claro-quiere-ia-no-para-hacer-juegos-especiales"
+      }
+    },
+    {
+      "text": {
+        "es": "Los jugadores acusan de \"vibe coding\" a los puertos de clásicos de PS1 que aparecen en Steam sin créditos.",
+        "en": "Players accuse PS1 classics showing up on Steam without credits of being \"vibe coded\" ports."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/"
+      }
+    },
+    {
+      "text": {
+        "es": "Los fans de Helldivers 2 piden desde hace tiempo arreglar el rebote de estratagemas.",
+        "en": "Helldivers 2 fans have long asked for a fix to stratagem bouncing."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890/"
+    },
+    {
+      "name": "Defilade",
+      "url": "https://store.steampowered.com/app/5246700/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "name": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200/"
+    },
+    {
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "url": "https://store.steampowered.com/app/4435490/"
+    }
+  ]
+}
