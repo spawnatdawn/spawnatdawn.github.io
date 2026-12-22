@@ -1,0 +1,747 @@
+{
+  "date": "2026-12-22",
+  "headline": {
+    "es": "GTA 6 bate el récord de lanzamientos en EE. UU. y Sony se enfrenta al enfado por los discos",
+    "en": "GTA 6 sets the US launch record while Sony faces anger over discs"
+  },
+  "intro": {
+    "es": "Circana confirma el mayor estreno de la historia en Estados Unidos, Destiny: Rising anuncia su cierre y Nintendo presenta hoy la película de Zelda.",
+    "en": "Circana confirms the biggest launch in US history, Destiny: Rising announces its shutdown and Nintendo shows the Zelda movie today."
+  },
+  "stories": [
+    {
+      "id": "gta-6-mayor-lanzamiento-historia-eeuu-circana-noviembre",
+      "category": "juegos",
+      "title": {
+        "es": "GTA 6 es el mayor lanzamiento de la historia en EE. UU. y Zelda: Ocarina of Time debuta segundo",
+        "en": "GTA 6 is the biggest US launch ever, with Zelda: Ocarina of Time debuting second"
+      },
+      "dek": {
+        "es": "La lista de Circana de noviembre pone a Rockstar primero y a Switch 2 como la plataforma más vendida del mes.",
+        "en": "Circana's November chart puts Rockstar first and Switch 2 as the month's best-selling hardware."
+      },
+      "why": {
+        "es": "Confirma que GTA 6 ha movido el mercado estadounidense y que Switch 2 sigue a buen ritmo tras 18 meses.",
+        "en": "It confirms GTA 6 has moved the US market and that Switch 2 keeps a strong pace after 18 months."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns-us"
+        },
+        {
+          "name": "Gaming Route",
+          "url": "https://gamingroute.com/gta-6-biggest-us-launch-circana/"
+        },
+        {
+          "name": "TalkEsport",
+          "url": "https://www.talkesport.com/news/gaming/gta-6-biggest-video-game-launch-us-history-circana/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según la proyección de Circana para noviembre de 2026, que difundió el analista Mat Piscatella y recoge Nintendo Life, GTA 6 fue el juego más vendido del mes y se describe como el mayor lanzamiento de videojuegos en la historia de Estados Unidos. También lidera la lista acumulada del año. Circana no publicó cifras de ventas, solo el orden.",
+          "Zelda: Ocarina of Time, en su versión para Switch 2, debutó segundo y es ya el juego de Switch 2 con más ventas en dólares de por vida, por delante de Donkey Kong Bananza, que volvió al top 10 (del puesto 34 al 7). Call of Duty: Modern Warfare 4 cayó del primero al tercero. En hardware, Switch 2 lideró en unidades y dólares, con una base instalada un 19 % por encima de la del Switch original en el mismo punto."
+        ],
+        "en": [
+          "According to Circana's projected November 2026 US chart, shared by analyst Mat Piscatella and reported by Nintendo Life, GTA 6 was the month's best-selling game and is described as the biggest video game launch in US history. It also tops the year-to-date chart. Circana did not publish sales figures, only the ranking.",
+          "The Switch 2 version of Zelda: Ocarina of Time debuted second and is now the best-selling Switch 2 game by lifetime dollar sales, ahead of Donkey Kong Bananza, which returned to the top 10 (from 34th to 7th). Call of Duty: Modern Warfare 4 fell from first to third. In hardware, Switch 2 led in units and dollars, with an installed base 19% ahead of the original Switch at the same point."
+        ]
+      }
+    },
+    {
+      "id": "destiny-rising-cierre-servidores-22-febrero-2027-netease",
+      "category": "movil",
+      "title": {
+        "es": "NetEase cerrará Destiny: Rising el 22 de febrero de 2027",
+        "en": "NetEase to shut down Destiny: Rising on February 22, 2027"
+      },
+      "dek": {
+        "es": "Las descargas se deshabilitaron el 21 de diciembre; el juego móvil salió en agosto de 2025.",
+        "en": "Downloads were disabled on December 21; the mobile game launched in August 2025."
+      },
+      "why": {
+        "es": "Otro servicio en vivo que no aguanta ni dos años, pese a más de 10 millones de preinscritos.",
+        "en": "Another live-service game that does not last two years, despite more than 10 million pre-registrations."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026355019/netease-anuncia-el-cierre-de-destiny-rising-el-shooter-para-moviles-creado-junto-a-bungie/"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/destiny-rising-is-shutting-down-less-than-two-years-after-launch/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/destiny-rising/noticias/primer-destiny-desarrollado-bungie-cierra-10-millones-personas-se-apuntaron-para-jugarlo-no-cumplira-ano-medio-vida"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/"
+        }
+      ],
+      "body": {
+        "es": [
+          "NetEase Games ha avisado dentro del juego de que Destiny: Rising dejará de operar. Según Vandal, la descarga se desactivó a lo largo del 21 de diciembre y los servidores se apagarán el 22 de febrero de 2027. La compañía no ha explicado el motivo.",
+          "El juego gratuito para Android e iPhone, desarrollado por NetEase con Bungie, salió el 28 de agosto de 2025 y acumulaba más de dos millones de instalaciones entre Google Play y App Store, según Vandal. 3DJuegos recuerda que había superado los 10 millones de registros previos al lanzamiento."
+        ],
+        "en": [
+          "NetEase Games has told players in-game that Destiny: Rising will cease operations. According to Vandal, downloads were disabled during December 21 and servers will shut down on February 22, 2027. The company has not explained the reason.",
+          "The free-to-play Android and iPhone game, developed by NetEase with Bungie, launched on August 28, 2025 and had more than two million installs across Google Play and the App Store, per Vandal. 3DJuegos notes it had passed 10 million pre-registrations before launch."
+        ]
+      }
+    },
+    {
+      "id": "playstation-alemania-borra-tuit-navidad-juegos-fisicos-discos-2028",
+      "category": "playstation",
+      "title": {
+        "es": "PlayStation Alemania borra un tuit navideño sobre juegos físicos tras las críticas",
+        "en": "PlayStation Germany deletes a Christmas tweet about physical games after backlash"
+      },
+      "dek": {
+        "es": "El mensaje preguntaba por el juego que cada uno encontró bajo el árbol; los usuarios replicaron con el fin de los discos en 2028.",
+        "en": "The post asked which game people found under the tree; users replied about the end of discs in 2028."
+      },
+      "why": {
+        "es": "Muestra que el malestar por el abandono del formato físico sigue vivo, sin comunicado oficial de Sony.",
+        "en": "It shows resentment over the move away from physical games is still alive, with no official Sony statement."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/playstation-deletes-christmas-tweet-referencing-physical-games-as-backlash-to-sony-killing-discs-shows-no-signs-of-stopping-2001011797"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/playstation-deletes-tweet-about-physical-games-after-getting-mega-ratioed/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/ps5/noticias/playstation-alemania-quiso-que-recordasemos-bonito-formato-fisico-navidad-ha-borrado-su-mensaje-razon-bastante-evidente"
+        }
+      ],
+      "body": {
+        "es": [
+          "El 16 de diciembre la cuenta oficial de PlayStation Alemania preguntó qué juego de PlayStation encontraron de niños bajo el árbol de Navidad y nunca olvidaron. Según Kotaku, la respuesta más popular fue la del canal Does It Play, que señaló lo poco acertado del mensaje cuando Sony planea dejar de producir discos de juegos nuevos en 2028; esa réplica superaba los 190.000 «me gusta» el 21 de diciembre.",
+          "El tuit ha sido borrado. Kotaku apunta que fue «aparentemente» por la polémica, aunque es una inferencia suya y Sony no ha emitido ningún comunicado sobre el borrado ni sobre el plan de los discos."
+        ],
+        "en": [
+          "On December 16, the official PlayStation Germany account asked which PlayStation game people found under the Christmas tree as kids and never forgot. According to Kotaku, the top reply came from the channel Does It Play, which pointed out how tone-deaf the post was given Sony plans to end disc production for new games in 2028; that reply had over 190,000 likes by December 21.",
+          "The tweet has been deleted. Kotaku says it was \"seemingly\" because of the backlash, but that is its own inference, and Sony has issued no statement on the deletion or the disc plan."
+        ]
+      }
+    },
+    {
+      "id": "juez-desestima-demanda-sony-reembolso-aranceles-ps5",
+      "category": "industria",
+      "title": {
+        "es": "Un juez desestima la demanda que pedía a Sony devolver el dinero de los aranceles de PS5",
+        "en": "Judge dismisses lawsuit asking Sony to pass on PS5 tariff refunds"
+      },
+      "dek": {
+        "es": "El juez Breyer considera que los compradores no sufrieron un perjuicio económico; Sony prevé unos 508 millones de dólares de reembolso.",
+        "en": "Judge Breyer found buyers were not economically injured; Sony expects about $508 million in refunds."
+      },
+      "why": {
+        "es": "Sony se queda con el reembolso estatal tras haber subido el precio de PS5 para compensar los aranceles.",
+        "en": "Sony keeps the government refund after raising PS5 prices to offset tariffs."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/judge-sides-with-sony-on-ps5-tariff-refunds-tosses-case-in-the-trash"
+        },
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/ps5/noticias/playstation-se-anota-victoria-tribunales-batalla-jugadores-juez-se-pone-lado-sony"
+        }
+      ],
+      "body": {
+        "es": [
+          "Un juez estadounidense ha desestimado la demanda de consumidores que pedía a Sony trasladar a los compradores los reembolsos de aranceles. Sony subió el precio de PS5 para compensar esos costes y, tras declararse ilegales los aranceles, puede reclamarlos al Gobierno.",
+          "Según Push Square, el juez Breyer argumentó que los clientes no fueron perjudicados económicamente y que devolver un solo coste de producción no tendría un límite lógico. PC Gamer añade que desestimó la queja por completo, aunque dio 45 días a los demandantes para modificarla y volver a presentarla. Sony dijo a inversores que espera obtener unos 508 millones de dólares, sobre todo por PlayStation."
+        ],
+        "en": [
+          "A US judge has dismissed a consumer lawsuit asking Sony to pass tariff refunds on to buyers. Sony raised PS5 prices to offset those costs and, with the tariffs ruled illegal, can claim them back from the government.",
+          "According to Push Square, Judge Breyer argued customers were not economically injured and that refunding a single input cost would have no logical stopping point. PC Gamer adds that he dismissed the complaint entirely, though plaintiffs have 45 days to amend and refile. Sony told investors it expects to net about $508 million, mostly from PlayStation."
+        ]
+      }
+    },
+    {
+      "id": "muere-lance-henriksen-bishop-aliens-mass-effect-86",
+      "category": "juegos",
+      "title": {
+        "es": "Muere Lance Henriksen, Bishop en Aliens y voz del almirante Hackett en Mass Effect",
+        "en": "Lance Henriksen, Bishop in Aliens and Mass Effect's Admiral Hackett, dies at 86"
+      },
+      "dek": {
+        "es": "Su familia anunció su fallecimiento a los 86 años en su página oficial de Facebook.",
+        "en": "His family announced his death at 86 on his official Facebook page."
+      },
+      "why": {
+        "es": "Henriksen dejó huella también en los videojuegos, con papeles en Mass Effect, Call of Duty y Detroit: Become Human.",
+        "en": "Henriksen also left a mark in games, with roles in Mass Effect, Call of Duty and Detroit: Become Human."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026355018/ha-fallecido-lance-henriksen-bishop-en-aliens-y-actor-en-mass-effect-call-of-duty-o-detroit-become-human/"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/lance-henriksen-star-of-aliens-and-voice-of-mass-effects-admiral-hackett-dies-at-86/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/lance-henriksen-aliens-bishop-has-died-aged-86-millennium-mass-effect-2001011627"
+        }
+      ],
+      "body": {
+        "es": [
+          "El actor Lance Henriksen ha fallecido a los 86 años. La noticia se difundió a través de su página oficial de Facebook, donde su familia lo recordó por su «generoso espíritu», su humor travieso y a menudo irreverente y su corazón valiente.",
+          "En cine es conocido por Bishop en Aliens y por The Terminator. En videojuegos puso voz al almirante Steven Hackett en la trilogía original de Mass Effect y también participó, según Vandal, en Call of Duty: Modern Warfare 2, Star Wars: The Old Republic, Detroit: Become Human y The Quarry."
+        ],
+        "en": [
+          "Actor Lance Henriksen has died at 86. The news was shared through his official Facebook page, where his family remembered his generous spirit, his impish and often irreverent sense of humor and his fearless heart.",
+          "On screen he is known as Bishop in Aliens and for The Terminator. In games he voiced Admiral Steven Hackett in the original Mass Effect trilogy and, per Vandal, also appeared in Call of Duty: Modern Warfare 2, Star Wars: The Old Republic, Detroit: Become Human and The Quarry."
+        ]
+      }
+    },
+    {
+      "id": "nintendo-direct-pelicula-zelda-22-diciembre-estreno-30-abril",
+      "category": "nintendo",
+      "title": {
+        "es": "Nintendo emite hoy un Direct dedicado a la película de Zelda",
+        "en": "Nintendo airs a Direct dedicated to the Zelda movie today"
+      },
+      "dek": {
+        "es": "Será a las 15:00 en España peninsular y mostrará un primer vistazo a la adaptación; la película llega el 30 de abril de 2027.",
+        "en": "It airs at 2pm GMT and offers a first look at the adaptation; the film arrives April 30, 2027."
+      },
+      "why": {
+        "es": "Nintendo da a la película el formato de un Direct, señal de lo importante que es para su estrategia de adaptaciones.",
+        "en": "Nintendo is giving the film the Direct treatment, a sign of how important adaptations are to its strategy."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026355010/donde-ver-el-nintendo-direct-de-la-pelicula-de-the-legend-of-zelda-y-a-que-hora-empieza/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Nintendo celebra hoy, 22 de diciembre, un Nintendo Direct centrado solo en la película de The Legend of Zelda. Empieza a las 6:00 PT, 9:00 ET, 14:00 GMT y 23:00 hora de Japón. Ofrecerá «un primer vistazo al mundo de Zelda» en imagen real y no incluirá información de videojuegos.",
+          "Según Nintendo Life, la película llegará a los cines el 30 de abril de 2027. Vandal indica que la presentación estará protagonizada por Shigeru Miyamoto."
+        ],
+        "en": [
+          "Nintendo holds a Nintendo Direct today, December 22, focused solely on The Legend of Zelda movie. It starts at 6am PT, 9am ET, 2pm GMT and 11pm JST. It will offer a first look at the world of Zelda in live action and will include no game information.",
+          "According to Nintendo Life, the film reaches theaters on April 30, 2027. Vandal says the presentation will be led by Shigeru Miyamoto."
+        ]
+      }
+    },
+    {
+      "id": "epic-games-prohibe-entrenar-ia-fortnite-sweeney-polemica",
+      "category": "industria",
+      "title": {
+        "es": "Epic prohíbe entrenar IA con Fortnite y Tim Sweeney defiende la medida entre críticas",
+        "en": "Epic bans AI training on Fortnite and Tim Sweeney defends it amid criticism"
+      },
+      "dek": {
+        "es": "Los nuevos términos entran en vigor el 21 de enero de 2027 y chocan con el apoyo de Epic a la IA generativa.",
+        "en": "The new terms take effect January 21, 2027 and clash with Epic's support for generative AI."
+      },
+      "why": {
+        "es": "Reabre el debate sobre la coherencia de las empresas que usan IA pero restringen que se entrene con su contenido.",
+        "en": "It reopens the debate over companies that use AI while restricting training on their own content."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026355028/epic-games-prohibe-usar-fortnite-y-sus-demas-juegos-para-entrenar-modelos-de-inteligencia-artificial/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653"
+        }
+      ],
+      "body": {
+        "es": [
+          "Epic Games ha actualizado sus términos de servicio. Según Vandal, impiden usar código o contenido de sus productos (Fortnite, Rocket League, Fall Guys, Epic Games Store y Unreal Engine) como entrada de entrenamiento de IA generativa. Las normas se publicaron el 13 de diciembre y el veto entra en vigor el 21 de enero de 2027.",
+          "Kotaku cuenta que Tim Sweeney respondió en X que «se está leyendo más de lo que hay»: Epic acepta el entrenamiento con material público, como el código del motor o el contenido de Fab, y la restricción de Fortnite se debe a que mezcla obra de Epic con propiedad intelectual de terceros. Los críticos señalan que Sweeney ha dicho que Epic está «con todo» con la IA y que los términos prohíben el entrenamiento en todos sus juegos."
+        ],
+        "en": [
+          "Epic Games has updated its terms of service. According to Vandal, they bar using code or content from its products (Fortnite, Rocket League, Fall Guys, Epic Games Store and Unreal Engine) as training input for generative AI. The rules were published on December 13 and the ban takes effect January 21, 2027.",
+          "Kotaku reports Tim Sweeney replied on X that people are \"reading more into this than is there\": Epic is fine with training on public material such as engine source and Fab content, and the Fortnite restriction exists because it mixes Epic's work with third-party IP. Critics note Sweeney has said Epic is \"all in\" on AI and that the terms ban training across all its games."
+        ]
+      }
+    },
+    {
+      "id": "007-first-light-secuela-historia-propia-pattinson-io-interactive",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg",
+        "credit": "Steam",
+        "creditUrl": "https://store.steampowered.com/app/3768760/"
+      },
+      "title": {
+        "es": "La secuela de 007 First Light no tendrá relación con las películas de Robert Pattinson",
+        "en": "The 007 First Light sequel will not connect to the Robert Pattinson films"
+      },
+      "dek": {
+        "es": "El CEO de IO Interactive recalca que su Bond es una historia de orígenes original.",
+        "en": "IO Interactive's CEO stresses its Bond is an original origin story."
+      },
+      "why": {
+        "es": "Aclara que el estudio sigue su propio camino con la licencia, al margen del nuevo Bond del cine.",
+        "en": "It clarifies the studio is following its own path with the license, apart from the new film Bond."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026355024/io-interactive-aclara-si-la-secuela-de-007-first-light-tendra-conexion-con-las-peliculas-de-robert-pattinson/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/007-first-light-sequel-to-have-its-own-story/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Hakan Abrak, CEO y copropietario de IO Interactive, ha dejado claro que la recién anunciada secuela de 007 First Light es independiente de las películas protagonizadas por Robert Pattinson: «Son dos cosas completamente diferentes», dijo, según Vandal.",
+          "Abrak recordó que el juego cuenta una historia original de orígenes con un Bond interpretado por Patrick Gibson. El primer juego salió en mayo de 2026 en PS5, Xbox Series y PC; las plataformas de la secuela no se han detallado."
+        ],
+        "en": [
+          "Hakan Abrak, CEO and co-owner of IO Interactive, has made clear that the newly announced 007 First Light sequel is independent of the films starring Robert Pattinson: \"They're two completely different things,\" he said, per Vandal.",
+          "Abrak recalled the game tells an original origin story with a Bond played by Patrick Gibson. The first game launched in May 2026 on PS5, Xbox Series and PC; the sequel's platforms have not been detailed."
+        ]
+      }
+    },
+    {
+      "id": "skydance-xbox-halo-pelicula-warcraft-serie-acuerdo",
+      "category": "adaptaciones",
+      "title": {
+        "es": "Xbox y Skydance preparan una película de Halo y una serie de Warcraft",
+        "en": "Xbox and Skydance set up a Halo movie and a Warcraft series"
+      },
+      "dek": {
+        "es": "El acuerdo se anunció el 18 de diciembre; no hay reparto, fechas ni cadena.",
+        "en": "The deal was announced December 18; no cast, dates or network yet."
+      },
+      "why": {
+        "es": "Xbox amplía su apuesta por adaptaciones, aunque aún se trata de proyectos en desarrollo.",
+        "en": "Xbox widens its adaptation push, though these are still projects in development."
+      },
+      "sources": [
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/skydance-adaptara-halo-al-cine-y-warcraft-a-serie-de-television"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/"
+        },
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/media-platforms/tv/skydance-xbox-partnership-halo-film-warcraft-tv/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Skydance y Xbox han ampliado su alianza para desarrollar una película de Halo y una serie de televisión de Warcraft. Según el resumen de Variety, GameSpot y TheWrap, la película será el primer largometraje teatral de Halo.",
+          "Para la serie de Warcraft, TheWrap cita a Jonathan Nolan, Lisa Joy y Athena Wickham (Kilter Films) como productores ejecutivos. No se ha anunciado equipo creativo, reparto, fechas ni cadena, y GameSpot subraya que el anuncio es del acuerdo, no de que haya entrado en producción."
+        ],
+        "en": [
+          "Skydance and Xbox have expanded their partnership to develop a Halo movie and a Warcraft TV series. According to Variety, GameSpot and TheWrap, the film will be Halo's first theatrical feature.",
+          "For the Warcraft series, TheWrap lists Jonathan Nolan, Lisa Joy and Athena Wickham (Kilter Films) as executive producers. No creative team, cast, dates or network have been announced, and GameSpot stresses the announcement covers the deal, not that production has begun."
+        ]
+      }
+    },
+    {
+      "id": "stalker-2-mods-ps5-mod-browser-actualizacion-2-1-5",
+      "category": "playstation",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/capsule_616x353.jpg",
+        "credit": "Steam",
+        "creditUrl": "https://store.steampowered.com/app/1643320/"
+      },
+      "title": {
+        "es": "S.T.A.L.K.E.R. 2 estrena soporte oficial de mods en PS5",
+        "en": "S.T.A.L.K.E.R. 2 gets official mod support on PS5"
+      },
+      "dek": {
+        "es": "Llega con la actualización 2.1.5 y un navegador de mods integrado en el menú principal.",
+        "en": "It arrives with update 2.1.5 and a mod browser built into the main menu."
+      },
+      "why": {
+        "es": "Acerca los mods a consolas, aunque su uso desactiva los logros y GSC aún explora cómo ampliarlos.",
+        "en": "It brings mods to consoles, though using them disables achievements and GSC is still exploring how to expand them."
+      },
+      "sources": [
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/stalker-2-mod-browser-now-available-on-playstation-5/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026355032/los-mods-de-stalker-2-llegan-a-ps5-y-sus-opciones-mejoran-en-todas-las-plataformas/"
+        }
+      ],
+      "body": {
+        "es": [
+          "GSC Game World ha lanzado el soporte oficial de mods de S.T.A.L.K.E.R. 2: Heart of Chornobyl en PS5 con la actualización 2.1.5. Se instalan desde el Mod Browser del menú principal. El estudio destaca mods como Better Ballistics Redux, Dynamic Weather Overhaul o Living Zone.",
+          "El estudio avisa de que algunos mods pueden afectar al rendimiento, que usarlos desactiva los logros y que el espacio para datos de mods sube a 20 GB, lo que aumenta el tamaño del juego en todas las PS5. La próxima gran actualización del Zone Kit llegará a principios de 2027."
+        ],
+        "en": [
+          "GSC Game World has launched official mod support for S.T.A.L.K.E.R. 2: Heart of Chornobyl on PS5 with update 2.1.5. Mods install from the Mod Browser in the main menu. The studio highlights mods such as Better Ballistics Redux, Dynamic Weather Overhaul and Living Zone.",
+          "The studio warns some mods may affect performance, that using them disables achievements and that mod data space rises to 20 GB, which increases the game's size on every PS5. The next major Zone Kit update is planned for early 2027."
+        ]
+      }
+    },
+    {
+      "id": "spgp-super-polygon-grand-prix-clon-ia-chatgpt-desarrollador-retirada",
+      "category": "indie",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2459860/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2459860/capsule_616x353.jpg",
+        "credit": "Steam",
+        "creditUrl": "https://store.steampowered.com/app/2459860/"
+      },
+      "title": {
+        "es": "El autor de SPGP anuncia que dejará la industria tras ver un clon de su juego hecho con IA",
+        "en": "SPGP developer says he will leave the industry after an AI-made clone of his game"
+      },
+      "dek": {
+        "es": "Rozz Games lanzará la versión 1.0 a finales de enero y se retirará en febrero.",
+        "en": "Rozz Games will release 1.0 in late January and step away in February."
+      },
+      "why": {
+        "es": "Ilustra el temor de los desarrolladores independientes a que la IA permita copiar su trabajo en minutos.",
+        "en": "It illustrates indie developers' fear that AI lets others copy their work in minutes."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026355025/un-desarrollador-anuncia-su-retirada-tras-ver-una-copia-de-su-juego-creada-en-20-minutos-con-chatgpt/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/"
+        }
+      ],
+      "body": {
+        "es": [
+          "El desarrollador único de Rozz Games, autor del juego de carreras SPGP Super Polygon Grand Prix (en acceso anticipado en Steam), ha anunciado que dejará la industria en febrero tras publicar la versión 1.0. Según Vandal, alguien copió el juego con IA y subió una versión gratuita a GitHub, con un mensaje en el que preguntaba por qué perder cinco años pudiendo hacerlo en 20 minutos con ChatGPT.",
+          "Rozz explicó que crear juegos «ya no es divertido» y que dedicó la semana a asuntos legales en lugar de terminar el juego. Seguirá ofreciendo parches tras la versión 1.0, prevista para finales de enero."
+        ],
+        "en": [
+          "The solo developer at Rozz Games, creator of the racing game SPGP Super Polygon Grand Prix (in Steam early access), has announced he will leave the industry in February after releasing version 1.0. According to Vandal, someone copied the game with AI and posted a free version on GitHub, with a message asking why spend five years on it when it can be done in 20 minutes with ChatGPT.",
+          "Rozz said making games is \"no longer fun\" and that he spent the week on legal matters instead of finishing the game. He will keep providing patches after 1.0, expected in late January."
+        ]
+      }
+    },
+    {
+      "id": "id-software-perfect-dark-exploracion-stratton-xbox",
+      "category": "xbox",
+      "title": {
+        "es": "id Software confirma que exploró ideas para un Perfect Dark, pero solo en fase conceptual",
+        "en": "id Software confirms it explored Perfect Dark ideas, but only at concept stage"
+      },
+      "dek": {
+        "es": "Marty Stratton habla de «exploración conceptual» con artistas y descarta que sea su próximo proyecto.",
+        "en": "Marty Stratton calls it concept exploration with artists and rules it out as the next project."
+      },
+      "why": {
+        "es": "Aclara un rumor de este año y muestra que Xbox acepta propuestas internas, aunque sin luz verde.",
+        "en": "It settles a rumor from this year and shows Xbox takes internal pitches, though none got a green light."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804"
+        },
+        {
+          "name": "Nuclear Coffee",
+          "url": "https://nuclearcoffee.org/doom-studio-head-shoots-down-talk-of-a-fallout-fps-but-confirms-id-software-once-toyed-with-ideas-for-a-new-perfect-dark-game/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Marty Stratton, director de id Software, confirmó a IGN, según Kotaku y otros medios, que el estudio exploró ideas para un Perfect Dark: lo describió como exploración conceptual en la que trabajaron artistas, sin trabajo de juego. Rumores previos hablaban de que id lo había propuesto a Xbox al margen del reinicio cancelado de The Initiative.",
+          "Stratton añadió que los estudios de Xbox exploran ideas así con frecuencia y que ni un Perfect Dark ni un shooter de Fallout es lo que id hace ahora. El siguiente juego del estudio ya está confirmado, pero no se ha mostrado."
+        ],
+        "en": [
+          "Marty Stratton, id Software's studio head, confirmed to IGN, per Kotaku and other outlets, that the studio explored ideas for a Perfect Dark: he described it as concept exploration with artists involved and no gameplay work. Earlier rumors said id had pitched it to Xbox separately from The Initiative's cancelled reboot.",
+          "Stratton added Xbox studios regularly explore ideas like this and that neither a Perfect Dark nor a Fallout shooter is what id is doing now. The studio's next game is already confirmed but has not been revealed."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Kim Swift, diseñadora de Portal despedida por Xbox en 2024, funda Larkspur Interactive; anunciará su primer juego el año que viene.",
+        "en": "Portal designer Kim Swift, laid off by Xbox in 2024, founds Larkspur Interactive; it will announce its debut game next year."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/"
+      }
+    },
+    {
+      "text": {
+        "es": "Mortal Shell II supera el millón de unidades vendidas.",
+        "en": "Mortal Shell II has sold more than one million units."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million"
+      }
+    },
+    {
+      "text": {
+        "es": "Capcom rebaja Monster Hunter Stories 3 por haber superado la serie de spin-offs los cinco millones de ventas.",
+        "en": "Capcom discounts Monster Hunter Stories 3 as the spin-off series passes five million sales."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales"
+      }
+    },
+    {
+      "text": {
+        "es": "8BitDo adelanta un mando premium con botones ABXY intercambiables; la presentación completa será en enero.",
+        "en": "8BitDo teases a premium controller with an interchangeable ABXY layout; full reveal comes in January."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/8bitdo-teases-premium-controller-with-interchangeable-abxy-layout"
+      }
+    },
+    {
+      "text": {
+        "es": "Avatar Legends: The Fighting Game recibe el parche 5.0 con crossplay en Switch 2; Tagah es gratis hasta el 27 de diciembre.",
+        "en": "Avatar Legends: The Fighting Game gets patch 5.0 with Switch 2 crossplay; Tagah is free until December 27."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0"
+      }
+    },
+    {
+      "text": {
+        "es": "Divinity: Original Sin 2 añade multijugador entre Switch y Switch 2 en una actualización sorpresa.",
+        "en": "Divinity: Original Sin 2 adds multiplayer between Switch and Switch 2 in a surprise update."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update"
+      }
+    },
+    {
+      "text": {
+        "es": "Rumor: se filtran carcasas intercambiables del Xbox Elite Series 3, aún sin anunciar oficialmente.",
+        "en": "Rumor: swappable faceplates leak for the Xbox Elite Series 3, which is still not officially announced."
+      },
+      "source": {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/multiple-customisable-faceplates-leaked-for-the-upcoming-xbox-elite-series-3"
+      }
+    },
+    {
+      "text": {
+        "es": "Según PC Gamer, AMD habría cancelado la subida de precios de GPU prevista para diciembre, a favor de una mayor en 2027.",
+        "en": "PC Gamer reports AMD has reportedly cancelled its planned December GPU price hike in favor of a bigger one in 2027."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/"
+      }
+    },
+    {
+      "text": {
+        "es": "Nvidia relanzará la RTX 3070 Ti, con una versión Gaming OC 8G Rev 2.0 listada por Gigabyte.",
+        "en": "Nvidia is relaunching the RTX 3070 Ti, with a Gaming OC 8G Rev 2.0 card listed by Gigabyte."
+      },
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/nvidia-officially-relaunching-a-5-year-old-graphics-card/"
+      }
+    },
+    {
+      "text": {
+        "es": "Megabonk: su creador anónimo es el youtuber DaniDev.",
+        "en": "Megabonk's previously anonymous creator turns out to be YouTuber DaniDev."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/mysterious-creator-behind-2025-steam-hit-megabonk-finally-reveals-himself-and-tells-people-to-pirate-the-game-2001011729"
+      }
+    },
+    {
+      "text": {
+        "es": "Cliff Bleszinski afirma que casi todos los desarrolladores que conoce usan IA pero nadie lo admite.",
+        "en": "Cliff Bleszinski says nearly all developers he knows use AI but nobody admits it."
+      },
+      "source": {
+        "name": "VGC",
+        "url": "https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/"
+      }
+    },
+    {
+      "text": {
+        "es": "SoulCalibur cumple 30 años con un mensaje de aniversario y nuevo logotipo; Bandai Namco no ha anunciado juego.",
+        "en": "SoulCalibur turns 30 with an anniversary post and new logo; Bandai Namco has announced no game."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Stranger Than Heaven",
+      "platforms": "PS5, Xbox Series, PC",
+      "note": {
+        "es": "15 de enero de 2027 (demo ya en consolas)",
+        "en": "January 15, 2027 (console demo out now)"
+      },
+      "url": "https://vandal.elespanol.com/noticia/2026355013/stranger-than-heaven-recibe-una-avalancha-de-criticas-por-su-demo-quejas-por-sus-graficos-audio-y-combate/"
+    },
+    {
+      "title": "Ananta",
+      "platforms": "PS5",
+      "note": {
+        "es": "15 de enero de 2027",
+        "en": "January 15, 2027"
+      },
+      "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed"
+    },
+    {
+      "title": "Until Dawn 2",
+      "platforms": "PS5",
+      "note": {
+        "es": "28 de enero de 2027",
+        "en": "January 28, 2027"
+      },
+      "url": "https://gamesbeat.com/until-dawn-2-launches-on-january-28-2027/"
+    },
+    {
+      "title": "Navinosuke: The Yo-kai Buster",
+      "platforms": "PC",
+      "note": {
+        "es": "Demo el 7 de enero de 2027",
+        "en": "Demo on January 7, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/navinosuke-the-yo-kai-buster-demo-for-pc-launches-january-7-2027"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "PlayStation borra un tuit navideño sobre juegos físicos tras la oleada de críticas por el fin de los discos en 2028.",
+        "en": "PlayStation deletes a Christmas tweet about physical games after backlash over the 2028 disc phase-out."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/playstation-deletes-christmas-tweet-referencing-physical-games-as-backlash-to-sony-killing-discs-shows-no-signs-of-stopping-2001011797"
+      }
+    },
+    {
+      "text": {
+        "es": "Epic prohíbe entrenar IA con sus juegos y Tim Sweeney responde a quienes ven una contradicción.",
+        "en": "Epic bans AI training on its games and Tim Sweeney answers critics who see a contradiction."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653"
+      }
+    },
+    {
+      "text": {
+        "es": "La demo de Stranger Than Heaven recibe críticas de la comunidad por gráficos, audio y combate.",
+        "en": "The Stranger Than Heaven demo draws community criticism over graphics, audio and combat."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026355013/stranger-than-heaven-recibe-una-avalancha-de-criticas-por-su-demo-quejas-por-sus-graficos-audio-y-combate/"
+      }
+    },
+    {
+      "text": {
+        "es": "Un mensaje falso sobre Half-Life 3 y Valve se viraliza entre miles de fans.",
+        "en": "A false message about Half-Life 3 and Valve spreads among thousands of fans."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026355012/halflife-3-parece-real-pero-la-ultima-actualizacion-del-juego-de-valve-ha-llevado-a-engano-a-miles-de-fans/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890/"
+    },
+    {
+      "name": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "Defilade",
+      "url": "https://store.steampowered.com/app/5246700/"
+    },
+    {
+      "name": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200/"
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180/"
+    }
+  ]
+}
