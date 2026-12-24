@@ -1,0 +1,698 @@
+{
+  "date": "2026-12-24",
+  "headline": {
+    "es": "Silksong anuncia Steelslayer y PlatinumGames pausa el juego de Kamiya",
+    "en": "Silksong announces Steelslayer and PlatinumGames pauses Kamiya's game"
+  },
+  "intro": {
+    "es": "Team Cherry prepara otra expansión gratuita para 2027, Project G.G. queda en pausa y la FTC demanda a Roblox.",
+    "en": "Team Cherry readies another free expansion for 2027, Project G.G. is put on hold and the FTC sues Roblox."
+  },
+  "stories": [
+    {
+      "id": "hollow-knight-silksong-steelslayer-expansion-gratuita-2027",
+      "category": "indie",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/capsule_616x353.jpg",
+        "credit": "Team Cherry / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1030300/"
+      },
+      "title": {
+        "es": "Team Cherry anuncia Steelslayer, la segunda expansión gratuita de Hollow Knight: Silksong",
+        "en": "Team Cherry announces Steelslayer, Hollow Knight: Silksong's second free expansion"
+      },
+      "dek": {
+        "es": "Llegará en 2027, sin fecha concreta, con nuevos jefes, herramientas y música de Christopher Larkin.",
+        "en": "It arrives in 2027, with no exact date, bringing new bosses, tools and music by Christopher Larkin."
+      },
+      "why": {
+        "es": "Tras Sea of Sorrow, el estudio mantiene su apuesta por ampliar el juego sin cobrar a los jugadores.",
+        "en": "After Sea of Sorrow, the studio keeps expanding the game at no cost to players."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026357001/hollow-knight-silksong-anuncia-por-sorpresa-steelslayer-su-segunda-expansion-gratuita-que-llegara-en-2027/"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/team-cherry-anuncia-steelslayer-la-segunda-expansion-gratuita-de-hollow-knight-silksong"
+        }
+      ],
+      "body": {
+        "es": [
+          "Team Cherry ha presentado Steelslayer, la segunda expansión de Hollow Knight: Silksong, con un vídeo y una entrada en su blog oficial. Será gratuita para todos los jugadores, igual que Sea of Sorrow, y llegará en algún momento de 2027 sin fecha cerrada.",
+          "Según Nintendo Life, el estudio promete nuevos combates contra jefes, nuevas herramientas y música de Christopher Larkin. La expansión gira en torno a Steel Assassin Sharpe, un personaje creado por un mecenas de Kickstarter, y se desarrolla en Pharloom. Además, un segundo parche de Sea of Sorrow llegará «en el nuevo año»."
+        ],
+        "en": [
+          "Team Cherry has unveiled Steelslayer, the second expansion for Hollow Knight: Silksong, through a video and an official blog post. It will be free for all players, like Sea of Sorrow before it, and arrives sometime in 2027 with no firm date.",
+          "According to Nintendo Life, the studio promises new boss fights, new tools and music by Christopher Larkin. The expansion centers on Steel Assassin Sharpe, a character conceived by a Kickstarter backer, and is set in Pharloom. A second Sea of Sorrow patch is also due \"in the new year\"."
+        ]
+      }
+    },
+    {
+      "id": "platinumgames-project-gg-en-pausa-inaba-desarrollo-tradicional",
+      "category": "industria",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Atsushi_Inaba_and_Yusuke_Hashimoto_at_E3_2013.JPG/1280px-Atsushi_Inaba_and_Yusuke_Hashimoto_at_E3_2013.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Atsushi_Inaba_and_Yusuke_Hashimoto_at_E3_2013.JPG/960px-Atsushi_Inaba_and_Yusuke_Hashimoto_at_E3_2013.JPG",
+        "credit": "Jan Graber / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Atsushi_Inaba_and_Yusuke_Hashimoto_at_E3_2013.JPG",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+      },
+      "title": {
+        "es": "PlatinumGames pone en pausa Project G.G., el juego de superhéroes de Hideki Kamiya",
+        "en": "PlatinumGames puts Hideki Kamiya's superhero game Project G.G. on hold"
+      },
+      "dek": {
+        "es": "Su CEO, Atsushi Inaba, admite que el método de desarrollo tradicional dejó de ser sostenible.",
+        "en": "CEO Atsushi Inaba admits the traditional way of making games was no longer sustainable."
+      },
+      "why": {
+        "es": "Es la primera noticia oficial del proyecto en casi siete años y apunta a que quizá no llegue a salir.",
+        "en": "It is the first official word on the project in nearly seven years, and it suggests it may never ship."
+      },
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026357003/platinumgames-paraliza-el-desarrollo-de-project-gg-el-juego-de-superheroes-de-hideki-kamiya/"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/estamos-desbordados-de-trabajo-platinumgames-pausa-project-gg-pero-inaba-asegura-que-tienen-muchos-proyectos-en-marcha"
+        }
+      ],
+      "body": {
+        "es": [
+          "Atsushi Inaba, CEO de PlatinumGames, ha confirmado que Project G.G. está en pausa. Según VGC, lo describió como uno de los juegos desarrollados «a la antigua usanza» y explicó que la fragilidad de la base que lo sostenía salió a la luz cuando se añadieron nuevos retos a un proyecto de gran escala.",
+          "Inaba aseguró que no tiene «arrepentimientos» por las decisiones tomadas tras las salidas de varios directores veteranos, entre ellos Hideki Kamiya, que se marchó en torno a 2023. El estudio, dijo, debe replantearse cómo hace juegos. Su responsable de negocio, Takao Yamane, añadió que reciben muchas peticiones de trabajo y hablan con más empresas internacionales."
+        ],
+        "en": [
+          "Atsushi Inaba, CEO of PlatinumGames, has confirmed that Project G.G. is on hold. According to VGC, he described it as one of the games being made \"the old way\" and said the fragility of its foundation surfaced once new challenges were piled onto a large-scale project.",
+          "Inaba said he has \"no regrets\" about his decisions after the exits of several veteran directors, including Hideki Kamiya, who left around 2023. The studio, he said, needs to rethink how it makes games. Business chief Takao Yamane added that Platinum is flooded with work requests and is talking to more international companies."
+        ]
+      }
+    },
+    {
+      "id": "saber-abierta-mass-effect-karch-ea-bioware",
+      "category": "industria",
+      "title": {
+        "es": "Saber Interactive se muestra abierta a trabajar en Mass Effect",
+        "en": "Saber Interactive says it is open to working on Mass Effect"
+      },
+      "dek": {
+        "es": "Su CEO, Matthew Karch, afirma que lo han debatido internamente, siempre «con respeto» tras el cierre de BioWare.",
+        "en": "CEO Matthew Karch says it has been discussed internally, but only \"respectfully\" after BioWare's closure."
+      },
+      "why": {
+        "es": "La saga sigue en manos de EA y no hay ningún acuerdo anunciado: de momento es solo interés.",
+        "en": "EA still owns the franchise and no deal is announced: for now it is only interest."
+      },
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026357017/saber-esta-interesada-en-salvar-mass-effect-la-saga-de-la-clausurada-bioware/"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/2026/12/saber-interactive-estaria-interesada-en-desarrollar-un-nuevo-mass-effect-y-ya-lo-ha-debatido-internamente/"
+        }
+      ],
+      "body": {
+        "es": [
+          "En una entrevista con Game File recogida por VGC, el CEO de Saber, Matthew Karch, dijo que la compañía, que prepara el remake de Star Wars: Knights of the Old Republic, ha hablado internamente de Mass Effect. No quiso confirmar si se ha contactado con EA, propietaria de la franquicia.",
+          "«Nos encantaría considerar algo como Mass Effect», señaló, aunque sería necesario hacerlo con respeto por los despidos tras el cierre de BioWare en octubre y con expertos de la saga. Mass Effect 5 se canceló con el cierre del estudio."
+        ],
+        "en": [
+          "In an interview with Game File reported by VGC, Saber CEO Matthew Karch said the company, which is remaking Star Wars: Knights of the Old Republic, has discussed Mass Effect internally. He would not confirm whether anyone has contacted EA, which owns the franchise.",
+          "\"We'd love to consider something like Mass Effect,\" he said, though it would have to be done respectfully given the job losses after BioWare's closure in October, and with franchise experts involved. Mass Effect 5 was cancelled along with the studio."
+        ]
+      }
+    },
+    {
+      "id": "brotato-steam-workshop-suspendido-mods-maliciosos-ia",
+      "category": "indie",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/capsule_616x353.jpg",
+        "credit": "Blobfish / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1942280/"
+      },
+      "title": {
+        "es": "Brotato suspende su Workshop de Steam por mods maliciosos creados con IA",
+        "en": "Brotato suspends its Steam Workshop over malicious AI-made mods"
+      },
+      "dek": {
+        "es": "Evil Empire dice que algunos mods incluían archivos .dll capaces de contactar con servidores remotos.",
+        "en": "Evil Empire says some mods contained .dll files able to contact remote servers."
+      },
+      "why": {
+        "es": "Pone sobre la mesa el riesgo de seguridad de los mods en plataformas abiertas cuando generar código es cada vez más fácil.",
+        "en": "It highlights the security risk of mods on open platforms as generating code gets easier."
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992"
+        }
+      ],
+      "body": {
+        "es": [
+          "Evil Empire, el estudio que se encarga del desarrollo de Brotato tras su lanzamiento, ha suspendido el soporte del Workshop de Steam. Según Kotaku, algunos mods contenían archivos .dll capaces de contactar con servidores remotos, y el estudio vincula el auge de estos mods con herramientas de IA que facilitan crearlos.",
+          "La suspensión es temporal. Cuando vuelva, el Workshop tendrá un formato «curado» en el que los desarrolladores tendrán que aprobar cada mod nuevo. Valve ya había frenado los envíos tras los avisos del estudio y, por las vacaciones del equipo, no se aceptarán nuevos durante varios días."
+        ],
+        "en": [
+          "Evil Empire, the studio handling Brotato's post-launch development, has suspended Steam Workshop support. According to Kotaku, some mods contained .dll files able to contact remote servers, and the studio ties the rise of such mods to AI tools that make them easier to produce.",
+          "The suspension is temporary. When it returns, the Workshop will be \"curated\", with developers approving every new mod. Valve had already paused submissions after the studio's reports, and because of the team's holiday break no new ones will be accepted for several days."
+        ]
+      }
+    },
+    {
+      "id": "resident-evil-requiem-echoes-of-spencer-19-marzo-canine-10-euros",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+        "credit": "CAPCOM Co., Ltd. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3764200/"
+      },
+      "title": {
+        "es": "Resident Evil Requiem: Echoes of Spencer llegará el 19 de marzo por 9,99 euros",
+        "en": "Resident Evil Requiem's Echoes of Spencer arrives March 19 for €9.99"
+      },
+      "dek": {
+        "es": "La expansión de historia ya admite reservas y estará protagonizada por Canine, del equipo Hound Wolf.",
+        "en": "The story expansion is up for pre-order and stars Canine, from the Hound Wolf squad."
+      },
+      "why": {
+        "es": "Capcom apuesta por un personaje nuevo en lugar de recurrir a Chris o Leon.",
+        "en": "Capcom opts for a new lead rather than relying on Chris or Leon."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026357002/el-dlc-de-resident-evil-requiem-desvela-su-ajustado-precio-y-capcom-explica-la-eleccion-de-su-protagonista/"
+        },
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc"
+        }
+      ],
+      "body": {
+        "es": [
+          "Capcom ha abierto las reservas de Echoes of Spencer (Ecos de Spencer), la expansión de historia de Resident Evil Requiem. Llegará el 19 de marzo a PS5, Xbox Series X|S, Switch 2 y PC, con un precio de 9,99 euros según Vandal.",
+          "El protagonista será Canine, un joven miembro del escuadrón Hound Wolf que apareció en Resident Evil Village. El productor Masato Kumazawa explicó que centrarse en un solo personaje permite explorar mejor el miedo y la supervivencia, y que querían uno que combinara el terror de las secciones de Grace con la acción de las de Leon. Vandal también informa de una Anniversary Edition con la expansión, también para el 19 de marzo."
+        ],
+        "en": [
+          "Capcom has opened pre-orders for Echoes of Spencer, the story expansion for Resident Evil Requiem. It arrives March 19 on PS5, Xbox Series X|S, Switch 2 and PC, priced at €9.99 according to Vandal.",
+          "The lead is Canine, a young member of the Hound Wolf squad who first appeared in Resident Evil Village. Producer Masato Kumazawa said focusing on one character lets the team explore fear and survival more deeply, and that they wanted someone combining the horror of Grace's sections with the action of Leon's. Vandal also reports an Anniversary Edition including the expansion, also due March 19."
+        ]
+      }
+    },
+    {
+      "id": "ftc-demanda-roblox-baszucki-seguridad-menores",
+      "category": "industria",
+      "title": {
+        "es": "La FTC y dos estados demandan a Roblox y a su CEO por la seguridad de los menores",
+        "en": "The FTC and two states sue Roblox and its CEO over child safety"
+      },
+      "dek": {
+        "es": "La demanda, presentada el 21 de diciembre en Utah, acusa a la plataforma de engañar a los padres.",
+        "en": "The suit, filed December 21 in Utah, accuses the platform of misleading parents."
+      },
+      "why": {
+        "es": "Se suma a las más de 200 demandas que Roblox ya afronta en EE. UU. por contactos de adultos con menores.",
+        "en": "It adds to the 200-plus US lawsuits Roblox already faces over adult contact with minors."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026357005/estados-unidos-demanda-a-roblox-y-a-su-director-ejecutivo-por-enganar-presuntamente-a-los-padres/"
+        }
+      ],
+      "body": {
+        "es": [
+          "La Comisión Federal de Comercio de EE. UU. (FTC), junto con las autoridades de Pensilvania y Utah, ha demandado a Roblox y a su cofundador y CEO, David Baszucki. Según Vandal, la denuncia se presentó el 21 de diciembre en un tribunal federal de Utah.",
+          "Los demandantes sostienen que Roblox engañó a los padres sobre la seguridad de la plataforma, expuso a menores al contacto con depredadores y vulneró leyes de privacidad infantil. Baszucki defendió la inversión en seguridad, recordó que se exige verificar la edad para chatear y calificó de inconstitucionales las medidas que propone la FTC."
+        ],
+        "en": [
+          "The US Federal Trade Commission (FTC), together with Pennsylvania and Utah authorities, has sued Roblox and its co-founder and CEO, David Baszucki. According to Vandal, the complaint was filed December 21 in a federal court in Utah.",
+          "The plaintiffs argue Roblox misled parents about the platform's safety, exposed minors to contact from predators and violated child privacy laws. Baszucki defended the company's safety investment, noted that age verification is required to chat, and called the FTC's proposed measures unconstitutional."
+        ]
+      }
+    },
+    {
+      "id": "star-citizen-alpha-5-0-new-horizons-nyx-i",
+      "category": "pc",
+      "title": {
+        "es": "Star Citizen estrena la Alpha 5.0 con el planeta Nyx I y clima dinámico",
+        "en": "Star Citizen launches Alpha 5.0 with the planet Nyx I and dynamic weather"
+      },
+      "dek": {
+        "es": "La actualización New Horizons añade cientos de misiones, un nuevo caza y vehículos con estación de fabricación.",
+        "en": "The New Horizons update adds hundreds of missions, a new fighter and vehicles with fabrication stations."
+      },
+      "why": {
+        "es": "Es una de las mayores actualizaciones del juego de Cloud Imperium, que sigue en alfa.",
+        "en": "It is one of the biggest updates yet for Cloud Imperium's game, which remains in alpha."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026357020/star-citizen-recibe-su-esperada-alpha-50-con-un-nuevo-planeta-cientos-de-misiones-y-clima-dinamico/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Cloud Imperium Games lanzó el 23 de diciembre la Alpha 5.0 de Star Citizen, titulada New Horizons. Incluye Nyx I, un planeta del sistema Nyx con bosques, pantanos, desiertos y montañas nevadas, además de cientos de misiones de transporte, recolección, reconocimiento y sabotaje.",
+          "Según Vandal, la actualización estrena seis sistemas, entre ellos Planet Tech v5 con lluvia, viento y tormentas, y suma el caza Origin M60 y dos vehículos de apoyo, Anvil HM6 Auxilia y Greycat MFC, los primeros que permiten fabricar y desmontar equipamiento."
+        ],
+        "en": [
+          "Cloud Imperium Games released Star Citizen's Alpha 5.0, titled New Horizons, on December 23. It includes Nyx I, a planet in the Nyx system with forests, swamps, deserts and snowy mountains, plus hundreds of transport, gathering, recon and sabotage missions.",
+          "According to Vandal, the update introduces six systems, including Planet Tech v5 with rain, wind and storms, and adds the Origin M60 fighter and two support vehicles, the Anvil HM6 Auxilia and Greycat MFC, the first that let players craft and dismantle equipment."
+        ]
+      }
+    },
+    {
+      "id": "lego-los-increibles-retirado-tiendas-digitales-sin-aviso",
+      "category": "juegos",
+      "title": {
+        "es": "LEGO Los Increíbles desaparece de las tiendas digitales sin explicación",
+        "en": "LEGO The Incredibles vanishes from digital stores with no explanation"
+      },
+      "dek": {
+        "es": "Se ha retirado de Steam en plena oferta del 95 %, de PS4 y de la eShop de Switch.",
+        "en": "It has been pulled from Steam mid 95%-off sale, as well as PS4 and the Switch eShop."
+      },
+      "why": {
+        "es": "Las licencias de marcas y películas pueden hacer que un juego deje de poder comprarse de un día para otro.",
+        "en": "Brand and film licences can make a game unbuyable overnight."
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/2026/12/lego-los-increibles-desaparece-de-todas-las-tiendas-digitales-incluyendo-la-eshop-de-nintendo-switch/"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop"
+        }
+      ],
+      "body": {
+        "es": [
+          "LEGO Los Increíbles, de TT Games y Warner Bros. Games, ha desaparecido de varias tiendas digitales. PC Gamer lo detectó en Steam, donde se retiró en mitad de una oferta del 95 %; Push Square informa de lo mismo en PlayStation Store (PS4) y Nintendo Life en la eShop de Switch.",
+          "Ni los responsables ni las tiendas han dado una razón oficial. Push Square se limita a recordar que las licencias son complicadas. Hasta ahora no consta ninguna explicación de Warner Bros. Games."
+        ],
+        "en": [
+          "LEGO The Incredibles, from TT Games and Warner Bros. Games, has disappeared from several digital stores. PC Gamer spotted it on Steam, where it was pulled in the middle of a 95% off sale; Push Square reports the same on the PlayStation Store (PS4) and Nintendo Life on the Switch eShop.",
+          "Neither the publisher nor the stores have given an official reason. Push Square only notes that licences are complicated beasts. No explanation from Warner Bros. Games has been reported so far."
+        ]
+      }
+    },
+    {
+      "id": "inazuma-eleven-re-retrasado-sin-fecha-level-5",
+      "category": "nintendo",
+      "title": {
+        "es": "Inazuma Eleven RE se retrasa sin nueva fecha",
+        "en": "Inazuma Eleven RE is delayed with no new date"
+      },
+      "dek": {
+        "es": "Level-5 revisará el diseño y las funciones del remake, que apuntaba a 2026 para Switch y Switch 2.",
+        "en": "Level-5 will review the remake's design and features; it had targeted 2026 on Switch and Switch 2."
+      },
+      "why": {
+        "es": "El remake, anunciado en 2024, ya no llegará en la ventana prevista.",
+        "en": "The remake, announced in 2024, will miss its planned window."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026357018/inazuma-eleven-re-retrasa-su-lanzamiento-el-remake-del-juego-original-necesita-mas-tiempo/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Level-5 ha retrasado Inazuma Eleven RE, el remake del primer juego de la serie, anunciado en 2024 con una vaga ventana de lanzamiento en 2026. Según Nintendo Life, el nuevo plazo está todavía por determinar.",
+          "La compañía explica que revisa el diseño y las funciones del juego para ofrecer «una experiencia más satisfactoria». El título está previsto para Nintendo Switch 2 y Nintendo Switch."
+        ],
+        "en": [
+          "Level-5 has delayed Inazuma Eleven RE, the remake of the series' first game, announced in 2024 with a vague 2026 window. According to Nintendo Life, a new release timeframe has yet to be determined.",
+          "The company says it is reviewing the game's design and features to deliver \"a more satisfying experience\". The game is planned for Nintendo Switch 2 and Nintendo Switch."
+        ]
+      }
+    },
+    {
+      "id": "story-of-seasons-grand-bazaar-un-millon-unidades-marvelous",
+      "category": "nintendo",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508780/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508780/677824c9ff62d7a20678ff5583592c1d89de1b57/header.jpg",
+        "credit": "XSEED Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2508780/"
+      },
+      "title": {
+        "es": "Story of Seasons: Grand Bazaar supera el millón de unidades",
+        "en": "Story of Seasons: Grand Bazaar passes one million units"
+      },
+      "dek": {
+        "es": "Marvelous suma envíos físicos y ventas digitales en Switch, Switch 2, PS5, Xbox Series y Steam.",
+        "en": "Marvelous counts physical shipments and digital sales on Switch, Switch 2, PS5, Xbox Series and Steam."
+      },
+      "why": {
+        "es": "Confirma el tirón de un remake de DS lanzado en agosto de 2025.",
+        "en": "It confirms the pull of a DS remake released in August 2025."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/story-of-seasons-grand-bazaar-sales-surpass-1-million"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/story-of-seasons-grand-bazaar-shipments-and-digital-sales-top-one-million"
+        }
+      ],
+      "body": {
+        "es": [
+          "Marvelous ha anunciado que Story of Seasons: Grand Bazaar ha superado el millón de unidades, contando envíos físicos y ventas digitales en todas las plataformas: Switch, Switch 2, PS5, Xbox Series X|S y Steam.",
+          "El juego, remake de Harvest Moon DS: Grand Bazaar, salió el 27 de agosto de 2025 en Switch y Switch 2, y llegó a PS5 y Xbox en marzo de 2026. Había alcanzado las 500.000 unidades en aproximadamente un mes."
+        ],
+        "en": [
+          "Marvelous has announced that Story of Seasons: Grand Bazaar has passed one million units, counting physical shipments and digital sales across Switch, Switch 2, PS5, Xbox Series X|S and Steam.",
+          "The game, a remake of Harvest Moon DS: Grand Bazaar, launched August 27, 2025 on Switch and Switch 2, and reached PS5 and Xbox in March 2026. It had hit 500,000 units within about a month."
+        ]
+      }
+    },
+    {
+      "id": "gta-6-lucia-manni-perez-videoclip-travis-scott-burn-this-shit-down",
+      "category": "juegos",
+      "title": {
+        "es": "Manni L. Perez, voz de Lucia en GTA 6, protagoniza el nuevo videoclip de Travis Scott",
+        "en": "GTA 6's Lucia actress Manni L. Perez stars in Travis Scott's new music video"
+      },
+      "dek": {
+        "es": "«Burn This Shit Down» forma parte de GTA 6: The Album y está plagado de guiños al juego.",
+        "en": "\"Burn This Shit Down\" is on GTA 6: The Album and is full of nods to the game."
+      },
+      "why": {
+        "es": "Rockstar sigue alimentando el ecosistema musical y de marca de GTA 6 en su lanzamiento.",
+        "en": "Rockstar keeps feeding GTA 6's music and brand ecosystem around launch."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video"
+        }
+      ],
+      "body": {
+        "es": [
+          "Travis Scott ha estrenado el videoclip de «Burn This Shit Down», en el que aparece Manni L. Perez, la actriz que pone voz a Lucia en GTA 6. Según Push Square, la canción está en GTA 6: The Album y el juego usa sus últimos 90 segundos aproximadamente, tras el final del primer capítulo.",
+          "El vídeo está lleno de referencias al juego: Scott llama «Lu» a Perez durante todo el clip y buena parte del escenario recuerda a Leonida."
+        ],
+        "en": [
+          "Travis Scott has released the music video for \"Burn This Shit Down\", starring Manni L. Perez, the actress who voices Lucia in GTA 6. According to Push Square, the song is on GTA 6: The Album and the game uses its last 90 seconds or so, from the end of Chapter 1.",
+          "The video is full of references to the game: Scott calls Perez \"Lu\" throughout, and much of the scenery resembles Leonida."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Steam endurece las normas para eventos de terceros y descarta que sustituyan al Next Fest, según Game Developer.",
+        "en": "Steam tightens rules on third-party events and rules out replacements for Next Fest, per Game Developer."
+      },
+      "source": {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements"
+      }
+    },
+    {
+      "text": {
+        "es": "Jason Schreier afirma que The Elder Scrolls VI no estará listo en 2028 y habla de 2029 o más tarde; Bethesda no ha dado fechas.",
+        "en": "Jason Schreier says The Elder Scrolls VI won't be ready in 2028, pointing to 2029 or later; Bethesda has given no dates."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026357013/the-elder-scrolls-6-sentinel-no-llegara-pronto-segun-un-conocido-periodista-que-habla-de-2029-o-mas-tarde/"
+      }
+    },
+    {
+      "text": {
+        "es": "THQ Nordic llevará a Switch 2 en 2027 Battle for Bikini Bottom – Rehydrated y SpongeBob SquarePants: The Cosmic Shake.",
+        "en": "THQ Nordic will bring Battle for Bikini Bottom – Rehydrated and SpongeBob SquarePants: The Cosmic Shake to Switch 2 in 2027."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2"
+      }
+    },
+    {
+      "text": {
+        "es": "Poncle, el estudio de Vampire Survivors, prepara un juego de Jujutsu Kaisen con más de 20 personajes.",
+        "en": "Poncle, the studio behind Vampire Survivors, is making a Jujutsu Kaisen game with more than 20 characters."
+      },
+      "source": {
+        "name": "3DJuegos",
+        "url": "https://www.3djuegos.com/juegos/jujutsu-kaisen-rumble-survivaton/noticias/responsables-vampire-survivors-preparan-videojuego-jujutsu-kaisen-20-personajes-conocemos-a-dos"
+      }
+    },
+    {
+      "text": {
+        "es": "Tiny Bookshop supera el millón de copias vendidas.",
+        "en": "Tiny Bookshop has sold more than one million copies."
+      },
+      "source": {
+        "name": "3DJuegos",
+        "url": "https://www.3djuegos.com/juegos/tiny-bookshop/noticias/1-millon-copias-vendidas-inspiracion-inesperada-secreto-este-simulador-librerias-esta-pokemon"
+      }
+    },
+    {
+      "text": {
+        "es": "Tomb Raider: Legacy of Atlantis muestra el nivel de Grecia en unos 10 minutos de gameplay.",
+        "en": "Tomb Raider: Legacy of Atlantis shows its Greece level in roughly 10 minutes of new gameplay."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026357015/tomb-raider-legacy-of-atlantis-nos-muestra-el-nivel-de-grecia-en-10-minutos-de-nuevo-gameplay/"
+      }
+    },
+    {
+      "text": {
+        "es": "Crunchyroll confirma la fecha de estreno en enero del anime Sekiro: No Defeat y publica un nuevo tráiler.",
+        "en": "Crunchyroll confirms the January premiere date for the Sekiro: No Defeat anime and releases a new trailer."
+      },
+      "source": {
+        "name": "Eurogamer.es",
+        "url": "https://www.eurogamer.es/el-anime-sekiro-no-defeat-recibe-nuevo-trailer-antes-de-su-lanzamiento-en-enero"
+      }
+    },
+    {
+      "text": {
+        "es": "HARUKA: Beyond the Stars y Serial World se retrasan a 2027.",
+        "en": "HARUKA: Beyond the Stars and Serial World are delayed to 2027."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced"
+      }
+    },
+    {
+      "text": {
+        "es": "La IGDA de Japón investiga la retirada de servicios financieros a desarrolladores indie por las sanciones de Visa y Mastercard.",
+        "en": "Japan's IGDA is investigating the debanking of indie developers amid Visa and Mastercard sanctions."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/japan-igda-investigation-indie-developers-face-debanking-financial-institutions-2001012424"
+      }
+    },
+    {
+      "text": {
+        "es": "Vimm's Lair, web de ROMs con 29 años, cae por un ataque de malware y pide a sus usuarios reinstalar Windows y cambiar contraseñas.",
+        "en": "Vimm's Lair, a 29-year-old ROM site, is offline after a malware attack and tells users to reinstall Windows and change passwords."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Star Citizen Alpha 5.0: New Horizons",
+      "platforms": "PC",
+      "note": {
+        "es": "Disponible desde el 23 de diciembre",
+        "en": "Out since December 23"
+      },
+      "url": "https://vandal.elespanol.com/noticia/2026357020/star-citizen-recibe-su-esperada-alpha-50-con-un-nuevo-planeta-cientos-de-misiones-y-clima-dinamico/"
+    },
+    {
+      "title": "Warhounds",
+      "platforms": "Xbox",
+      "note": {
+        "es": "Entre los cinco juegos de Xbox del 23 de diciembre",
+        "en": "One of five Xbox releases on December 23"
+      },
+      "url": "https://www.purexbox.com/news/2026/12/five-xbox-games-are-releasing-today-including-the-xcom-inspired-warhounds-december-23"
+    },
+    {
+      "title": "Console Archives Raiden DX",
+      "platforms": "Consolas",
+      "note": {
+        "es": "24 de diciembre",
+        "en": "December 24"
+      },
+      "url": "https://www.gematsu.com/2026/12/console-archives-raiden-dx-launches-december-24"
+    },
+    {
+      "title": "Arcade Archives 2 Gaiapolis",
+      "platforms": "PS5, Xbox Series, Switch 2",
+      "note": {
+        "es": "24 de diciembre",
+        "en": "December 24"
+      },
+      "url": "https://www.gematsu.com/2026/12/arcade-archives-gaiapolis-launches-december-24"
+    },
+    {
+      "title": "Resident Evil Requiem: Echoes of Spencer",
+      "platforms": "PS5, Xbox Series, Switch 2, PC",
+      "note": {
+        "es": "19 de marzo de 2027 (reservas abiertas)",
+        "en": "March 19, 2027 (pre-orders open)"
+      },
+      "url": "https://vandal.elespanol.com/noticia/2026357002/el-dlc-de-resident-evil-requiem-desvela-su-ajustado-precio-y-capcom-explica-la-eleccion-de-su-protagonista/"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Love and Deepspace prohíbe la palabra «Valko» y enciende a su comunidad.",
+        "en": "Love and Deepspace bans the word \"Valko\" and inflames its community."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/love-and-deepspace-studio-bans-the-word-valko-fuels-dumpster-fire-2001013020"
+      }
+    },
+    {
+      "text": {
+        "es": "Un director de anime de Jujutsu Kaisen y One Piece pide que se deje de usar IA para animar y amenaza con dejarlo.",
+        "en": "A Jujutsu Kaisen and One Piece anime director asks people to stop using AI to animate, or he will quit."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/one-piece-man-jujutsu-kaisen-director-stop-using-ai-animate-anime-quit-2001012910"
+      }
+    },
+    {
+      "text": {
+        "es": "Cliff Bleszinski compara la IA en los videojuegos con el Ozempic en Hollywood: «Todos lo hacen, nadie lo admite».",
+        "en": "Cliff Bleszinski likens AI in games to Ozempic in Hollywood: \"Everyone's doing it, no one is admitting it\"."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/"
+      }
+    },
+    {
+      "text": {
+        "es": "La retirada de LEGO Los Increíbles en plena oferta deja a jugadores sin poder comprarlo.",
+        "en": "The delisting of LEGO The Incredibles mid-sale leaves players unable to buy it."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "name": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Defilade",
+      "url": "https://store.steampowered.com/app/5246700/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180/"
+    }
+  ]
+}
