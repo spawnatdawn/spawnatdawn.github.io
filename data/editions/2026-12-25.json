@@ -1,0 +1,474 @@
+{
+  "date": "2026-12-25",
+  "headline": {
+    "es": "Call of Duty defiende sus ventas y Nintendo compra PUX en una Navidad de movimientos discretos",
+    "en": "Call of Duty defends its sales and Nintendo buys PUX in a quiet Christmas news cycle"
+  },
+  "intro": {
+    "es": "Activision habla de «crecimiento significativo» sin cifras, Nintendo refuerza su desarrollo con una filial de reconocimiento de imágenes y Valve rompe Deadlock con regalos navideños.",
+    "en": "Activision points to \"meaningful growth\" without numbers, Nintendo bolsters development with an image-recognition subsidiary and Valve breaks Deadlock with festive gifts."
+  },
+  "stories": [
+    {
+      "id": "activision-modern-warfare-4-crecimiento-significativo-sin-cifras",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg",
+        "credit": "Activision / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4435490/"
+      },
+      "title": {
+        "es": "Activision defiende Modern Warfare 4 con un «crecimiento significativo» pero sin cifras",
+        "en": "Activision defends Modern Warfare 4 with \"meaningful growth\" but no numbers"
+      },
+      "dek": {
+        "es": "La editora responde a los datos de Circana que sitúan el juego quinto en ventas de 2026 en EE. UU.",
+        "en": "The publisher answers Circana data placing the game fifth in 2026 US sales."
+      },
+      "why": {
+        "es": "Tras el mal año de Black Ops 7, la falta de datos concretos alimenta las dudas sobre la salud de la franquicia.",
+        "en": "After Black Ops 7's rough year, the lack of hard data fuels doubts about the franchise's health."
+      },
+      "sources": [
+        { "name": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales" },
+        { "name": "Nintendo Life", "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition" },
+        { "name": "Pure Xbox", "url": "https://www.purexbox.com/news/2026/12/activision-issues-official-statement-in-response-to-modern-warfare-4-sales-report" },
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026358025/activision-responde-a-las-dudas-sobre-las-ventas-de-modern-warfare-4-tras-su-ausencia-de-xbox-game-pass/" }
+      ],
+      "body": {
+        "es": [
+          "Un portavoz de Activision afirma que Call of Duty: Modern Warfare 4 ha «entregado un crecimiento significativo interanual» a la franquicia, pero la editora no aclara qué métrica usa: unidades, ingresos u horas jugadas. La respuesta llega después del último informe de Circana, en el que el juego aparece por detrás de varios títulos en la lista de más vendidos de 2026 en EE. UU.",
+          "Según Push Square, el analista Mat Piscatella señaló que los ports de Black Ops 1 y Black Ops 2 para PS5 vendieron muy bien, hasta el punto de que Black Ops 2 es el décimo juego más vendido del año en el país. Modern Warfare 4 salió el 23 de octubre y, según Vandal, no está en Xbox Game Pass."
+        ],
+        "en": [
+          "An Activision spokesperson says Call of Duty: Modern Warfare 4 has \"delivered meaningful year-over-year growth\" for the franchise, but the publisher does not clarify which metric it means: units, revenue or hours played. The reply follows the latest Circana report, which lists the game behind several titles in 2026's US best-seller chart.",
+          "According to Push Square, analyst Mat Piscatella noted that the PS5 ports of Black Ops 1 and Black Ops 2 sold very well, with Black Ops 2 ranking as the tenth best-selling game of the year in the US. Modern Warfare 4 launched on October 23 and, per Vandal, is not on Xbox Game Pass."
+        ]
+      }
+    },
+    {
+      "id": "nintendo-compra-pux-corporation-70-por-ciento-reconocimiento-imagenes",
+      "category": "industria",
+      "title": {
+        "es": "Nintendo convertirá en filial a PUX, especialista en reconocimiento de imágenes",
+        "en": "Nintendo to make image-recognition specialist PUX a subsidiary"
+      },
+      "dek": {
+        "es": "Elevará su participación del 49,22 % al 70 % por unos 210 millones de yenes; el cierre se prevé el 1 de abril de 2027.",
+        "en": "It will raise its stake from 49.22% to 70% for about ¥210 million, with closing expected April 1, 2027."
+      },
+      "why": {
+        "es": "Nintendo asegura una pieza de su infraestructura de desarrollo, aunque dice que el impacto en resultados será menor.",
+        "en": "Nintendo secures a piece of its development infrastructure, though it says the financial impact will be minor."
+      },
+      "sources": [
+        { "name": "Nintendo Life", "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development" },
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026358010/nintendo-anuncia-la-compra-de-pux-corporation-compania-de-tecnologia-de-reconocimiento-de-imagenes-mediante-ia/" }
+      ],
+      "body": {
+        "es": [
+          "Nintendo ha anunciado que comprará más acciones de PUX Corporation a Morpho Inc. para convertirla en filial. Pasará del 49,22 % actual al 70 %; el 30 % restante sigue en manos de Panasonic Holdings. La operación, de unos 210 millones de yenes, debería cerrarse el 1 de abril de 2027.",
+          "PUX nació dentro del programa de empresas internas de Panasonic y desarrolla software de reconocimiento de imágenes. Ambas compañías mantienen una alianza de capital desde 2013 y PUX ha apoyado la infraestructura de desarrollo de Nintendo probando sistemas y software. Nintendo dice que la compra sentará «una base sólida para el desarrollo de software»; no concreta en qué proyectos."
+        ],
+        "en": [
+          "Nintendo has announced it will buy more PUX Corporation shares from Morpho Inc. to make it a subsidiary. Its stake goes from 49.22% to 70%, with the remaining 30% staying with Panasonic Holdings. The deal, worth around ¥210 million, is due to close on April 1, 2027.",
+          "PUX was born inside Panasonic's internal venture programme and builds image-recognition software. The two companies have had a capital alliance since 2013, and PUX has supported Nintendo's development infrastructure by testing systems and software. Nintendo says the purchase will establish \"a solid foundation for software development\"; it does not name specific projects."
+        ]
+      }
+    },
+    {
+      "id": "crimson-desert-switch-2-primera-mitad-2027-nuevo-mmo-pearl-abyss",
+      "category": "nintendo",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg",
+        "credit": "Pearl Abyss / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3321460/"
+      },
+      "title": {
+        "es": "Crimson Desert llegará a Switch 2 en la primera mitad de 2027 y Pearl Abyss prepara un nuevo MMO",
+        "en": "Crimson Desert heads to Switch 2 in the first half of 2027 as Pearl Abyss plans a new MMO"
+      },
+      "dek": {
+        "es": "El CEO Heo Jin-young confirma la ventana y un MMO en el universo Desert con el motor Blackspace.",
+        "en": "CEO Heo Jin-young confirms the window and an MMO in the Desert universe on the Blackspace Engine."
+      },
+      "why": {
+        "es": "El port de un mundo tan grande es complejo, y el MMO aún está lejos de presentarse.",
+        "en": "Porting a world this big is complex, and the MMO is still far from being shown."
+      },
+      "sources": [
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026358015/pearl-abyss-pone-ventana-de-lanzamiento-a-crimson-desert-en-switch-2-y-anuncia-un-nuevo-mmo-en-el-mundo-de-desert/" },
+        { "name": "Nintenderos", "url": "https://www.nintenderos.com/nintendo-switch-2/crimson-desert-reafirma-su-lanzamiento-en-nintendo-switch-2-para-la-primera-mitad-de-2027/" }
+      ],
+      "body": {
+        "es": [
+          "Pearl Abyss mantiene el lanzamiento de Crimson Desert en Nintendo Switch 2 para la primera mitad de 2027, según confirmó su CEO, Heo Jin-young, en una entrevista recogida por Nintenderos. El estudio ya había dicho en agosto que el juego funcionaba a nivel básico en la consola y que probaba rendimiento y optimización; el desarrollo es complejo por las diferencias de hardware y el tamaño del mundo.",
+          "Heo también confirmó un nuevo MMO ambientado en el universo de Crimson Desert y Black Desert Online, que usará el motor Blackspace. No hay título, plataformas ni tráiler, y Vandal apunta a que está en una fase temprana. Crimson Desert salió el 19 de marzo de 2026 en PC, PS5 y Xbox Series y, según Vandal, superó los 6 millones de copias en unos tres meses."
+        ],
+        "en": [
+          "Pearl Abyss is holding Crimson Desert's Nintendo Switch 2 release to the first half of 2027, CEO Heo Jin-young confirmed in an interview reported by Nintenderos. The studio said in August the game already ran at a basic level on the console and that it was testing performance and optimisation; development is complex because of hardware differences and the size of the world.",
+          "Heo also confirmed a new MMO set in the Crimson Desert and Black Desert Online universe, which will use the Blackspace Engine. There is no title, platform or trailer, and Vandal notes it appears to be at an early stage. Crimson Desert launched March 19, 2026 on PC, PS5 and Xbox Series and, per Vandal, passed 6 million copies in about three months."
+        ]
+      }
+    },
+    {
+      "id": "capcom-quita-denuvo-resident-evil-requiem-pc",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg",
+        "credit": "CAPCOM Co., Ltd. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3764200/"
+      },
+      "title": {
+        "es": "Capcom elimina Denuvo de Resident Evil Requiem en PC diez meses después",
+        "en": "Capcom removes Denuvo from Resident Evil Requiem on PC ten months on"
+      },
+      "dek": {
+        "es": "La retirada coincide con las rebajas de invierno de Steam y con la reciente expansión Echoes of Spencer.",
+        "en": "The removal coincides with Steam's Winter Sale and the recently announced Echoes of Spencer expansion."
+      },
+      "why": {
+        "es": "Capcom suele quitar esta protección pasado un tiempo, como ya hizo con otros juegos de la saga.",
+        "en": "Capcom often drops this protection after a while, as it did with other games in the series."
+      },
+      "sources": [
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026358001/capcom-elimina-el-polemico-denuvo-de-resident-evil-requiem-diez-meses-despues-de-su-lanzamiento/" }
+      ],
+      "body": {
+        "es": [
+          "Capcom ha retirado Denuvo de la versión de PC de Resident Evil Requiem, según Vandal, que cita a DSOGaming como primera fuente. Han pasado unos diez meses desde el lanzamiento, en febrero de 2026, y la protección ya había sido crackeada en abril.",
+          "Vandal recuerda que Capcom ya hizo lo mismo con los remakes de RE2, RE3 y RE4, con RE Village y con Monster Hunter Rise, entre otros, y que no está claro si cambiará el rendimiento, ya bueno en el lanzamiento. En Steam el juego cuesta 39,89 euros con un 43 % de descuento en las rebajas de invierno."
+        ],
+        "en": [
+          "Capcom has removed Denuvo from the PC version of Resident Evil Requiem, according to Vandal, which credits DSOGaming as the first to report it. About ten months have passed since the February 2026 launch, and the protection had already been cracked in April.",
+          "Vandal notes Capcom did the same with the RE2, RE3 and RE4 remakes, RE Village and Monster Hunter Rise, among others, and that it is unclear whether performance will change, as it was already solid at launch. On Steam the game costs €39.89, 43% off in the Winter Sale."
+        ]
+      }
+    },
+    {
+      "id": "fable-matrimonios-ilimitados-divorcio-mitad-del-oro",
+      "category": "xbox",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/capsule_616x353.jpg",
+        "credit": "Xbox Game Studios / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2769570/"
+      },
+      "title": {
+        "es": "Fable permitirá casarse con cuantos personajes quieras, pero el divorcio saldrá caro",
+        "en": "Fable will let you marry as many characters as you like, but divorce will be costly"
+      },
+      "dek": {
+        "es": "Playground Games detalla que las infidelidades pueden acabar en chantajes y en perder la mitad del oro.",
+        "en": "Playground Games details how infidelity can lead to blackmail and losing half your gold."
+      },
+      "why": {
+        "es": "Recupera la libertad social de la saga con consecuencias económicas, justo antes de su lanzamiento.",
+        "en": "It brings back the series' social freedom, now with financial consequences, ahead of launch."
+      },
+      "sources": [
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026358023/fable-te-permitira-casarte-con-tantas-personas-como-quieras-pero-si-te-pillan-te-saldra-muy-caro/" },
+        { "name": "IGN", "url": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce" },
+        { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/" }
+      ],
+      "body": {
+        "es": [
+          "Según Vandal, que cita a Game Informer, Fable no pondrá límite al número de parejas románticas; el único tope numérico es el de hijos, por rendimiento. Las acciones y la reputación del jugador influyen en quién se interesa por él, y casarse con dos personas a la vez abre la puerta a chantajes de terceros, como en Fable 2.",
+          "Si un cónyuge descubre una infidelidad, se divorcia y se queda con la mitad del oro. Vandal añade que el equipo de control de calidad no pudo probar hasta dónde llega el sistema, así que los jugadores tendrán que descubrirlo. El juego saldrá en PS5, Xbox Series X|S y PC; Vandal indica el 23 de febrero."
+        ],
+        "en": [
+          "According to Vandal, citing Game Informer, Fable will not cap the number of romantic partners; the only numeric limit is on children, for performance reasons. The player's actions and reputation affect who is interested, and marrying two people at once opens the door to blackmail from third parties, as in Fable 2.",
+          "If a spouse finds out about an affair, they divorce you and take half your gold. Vandal adds that the QA team could not test how far the system goes, so players will have to find out. The game is coming to PS5, Xbox Series X|S and PC; Vandal lists February 23."
+        ]
+      }
+    },
+    {
+      "id": "deadlock-broker-67-objetos-navidad-partidas-clasificatorias",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg",
+        "credit": "Valve / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1422450/"
+      },
+      "title": {
+        "es": "Valve llena Deadlock de objetos navideños que desquician hasta las partidas clasificatorias",
+        "en": "Valve floods Deadlock with Christmas items that upend even ranked matches"
+      },
+      "dek": {
+        "es": "El Broker ofrece 67 objetos gratuitos con efectos extremos; Valve admite que quizá lo retire estos días.",
+        "en": "The Broker offers 67 free items with extreme effects; Valve says he may be pulled soon."
+      },
+      "why": {
+        "es": "Un evento festivo pensado como broma choca con el modo competitivo de un juego aún en acceso anticipado.",
+        "en": "A festive gag event collides with the competitive mode of a game still in early access."
+      },
+      "sources": [
+        { "name": "Kotaku", "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066" },
+        { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/" }
+      ],
+      "body": {
+        "es": [
+          "Valve ha añadido a Deadlock 67 objetos temáticos de Navidad a través del Broker, un vendedor temporal. Según Kotaku son gratuitos, pero cada uno trae un penalizador aleatorio, y los jugadores han comprobado que también están disponibles en partidas clasificatorias, lo que ha trastocado el equilibrio.",
+          "PC Gamer describe efectos como un objeto que deja inutilizable alrededor del 75 % del mapa para el equipo rival o la «Tregua navideña», que anula todo el daño durante un rato, con bolas de nieve. Valve avisó en Steam de que el Broker probablemente se cerrará hacia Navidad, aunque podría volver un fin de semana si la demanda sigue alta."
+        ],
+        "en": [
+          "Valve has added 67 Christmas-themed items to Deadlock through the Broker, a temporary shopkeeper. According to Kotaku they are free, but each carries a random debuff, and players found they are also available in ranked matches, upsetting balance.",
+          "PC Gamer describes effects such as an item that makes roughly 75% of the map unplayable for the enemy team, or the \"Christmas Truce\", which disables all damage for a short time while snowballs fly. Valve said on Steam the Broker will likely close around Christmas, though he could return for a weekend if demand stays high."
+        ]
+      }
+    },
+    {
+      "id": "xqc-clona-con-ia-basement-to-the-sky-polemica-indie",
+      "category": "indie",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258880/ca01de2af39310f7a6e2f26e1e233d99e8528992/ss_ca01de2af39310f7a6e2f26e1e233d99e8528992.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258880/fcc6036fbcee03179dc3df5d38bcbb3c8e68e424/header.jpg",
+        "credit": "Pretty Soon / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4258880/"
+      },
+      "title": {
+        "es": "xQc clona con IA Basement to the Sky en directo y su creador teme una oleada de copias",
+        "en": "xQc clones Basement to the Sky with AI live, and its creator fears copycats"
+      },
+      "dek": {
+        "es": "El streamer montó un prototipo en menos de una hora; dice que no lo publicará.",
+        "en": "The streamer built a prototype in under an hour; he says he won't release it."
+      },
+      "why": {
+        "es": "Reabre el debate sobre cuánta protección tienen los proyectos indie frente a clones hechos con IA.",
+        "en": "It reopens the debate on how protected indie projects are against AI-made clones."
+      },
+      "sources": [
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026358012/un-streamer-clona-con-ia-en-menos-de-una-hora-un-juego-que-todavia-no-ha-salido-y-presume-de-que-el-suyo-es-mejor/" },
+        { "name": "3DJuegos", "url": "https://www.3djuegos.com/pc/noticias/le-robo-juego-a-este-tio-vio-directo-como-gran-streamer-le-copiaba-ia-su-juego-risas" }
+      ],
+      "body": {
+        "es": [
+          "Durante un directo el 21 de diciembre, el streamer Félix Lengyel, xQc, vio la página de Steam de Basement to the Sky, un simulador en primera persona sobre construir cohetes en un sótano, y decidió «robarlo». Según Vandal, usó Claude para tener un prototipo funcional en menos de una hora, y aseguró que su versión salió mejor.",
+          "El desarrollador, Orange3000K, lleva más de un año en solitario con el juego, previsto en Steam para el segundo trimestre de 2027 y con demo gratuita. Escribió en Reddit que agradece la visibilidad pero se siente decepcionado y estresado, y teme que otros publiquen clones antes. xQc replicó que solo probaba un modelo nuevo y que no piensa publicarlo."
+        ],
+        "en": [
+          "During a December 21 stream, streamer Félix Lengyel, xQc, looked at the Steam page of Basement to the Sky, a first-person sim about building rockets in a basement, and decided to \"steal\" it. According to Vandal, he used Claude to get a working prototype in under an hour, and claimed his version turned out better.",
+          "The developer, Orange3000K, has worked on the game alone for over a year; it is due on Steam in Q2 2027 and has a free demo. He wrote on Reddit that he appreciates the exposure but feels disappointed and stressed, and fears others will release clones first. xQc replied that he was only testing a new model and has no plans to publish."
+        ]
+      }
+    },
+    {
+      "id": "saber-jurassic-park-survival-no-five-years-off-karch",
+      "category": "juegos",
+      "title": {
+        "es": "El CEO de Saber asegura que Jurassic Park: Survival ya no está «a cinco años»",
+        "en": "Saber's CEO says Jurassic Park: Survival is \"not five years off anymore\""
+      },
+      "dek": {
+        "es": "Matthew Karch promete una experiencia muy trabajada y anuncia que pronto se revelarán actores de voz.",
+        "en": "Matthew Karch promises a carefully crafted experience and says voice actors will be revealed soon."
+      },
+      "why": {
+        "es": "Es el primer indicio de avance real del juego, anunciado hace más de tres años, aunque sigue sin fecha.",
+        "en": "It is the first sign of real progress on a game announced over three years ago, though it still has no date."
+      },
+      "sources": [
+        { "name": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/were-not-five-years-off-anymore-saber-ceo-shares-update-on-jurassic-park-survival" },
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026358021/tres-anos-despues-de-su-anuncio-saber-explica-por-que-se-esta-haciendo-esperar-jurassic-park-survival/" }
+      ],
+      "body": {
+        "es": [
+          "Matthew Karch, CEO de Saber Interactive, habló en Game File sobre Jurassic Park: Survival, aventura en primera persona desarrollada con Amblin Entertainment. Según Push Square, la describió como una experiencia «a medida», dijo que el equipo tardó en sentirse a gusto tras mucho prototipado y que «ya no estamos a cinco años».",
+          "Karch añadió que el apartado visual está en buen estado, que la historia se ha pulido con Amblin y que pronto se darán a conocer algunos actores de voz. El juego pone al jugador en la piel de la científica Maya Joshi, atrapada en Isla Nublar, y no tiene fecha de lanzamiento."
+        ],
+        "en": [
+          "Saber Interactive CEO Matthew Karch spoke to Game File about Jurassic Park: Survival, a first-person adventure made with Amblin Entertainment. According to Push Square, he called it a \"bespoke\" experience, said the team took time to feel good about it after lots of prototyping, and that it is \"not five years off anymore\".",
+          "Karch added that the visuals are in good shape, that the story has been refined with Amblin, and that some voice actors will be announced soon. The game casts players as scientist Maya Joshi, stranded on Isla Nublar, and has no release date."
+        ]
+      }
+    },
+    {
+      "id": "openai-critterz-bite-size-town-juegos-gpt-ada-14-dias",
+      "category": "industria",
+      "title": {
+        "es": "OpenAI publica dos juegos gratuitos hechos en 14 días con su modelo GPT-Ada",
+        "en": "OpenAI releases two free games built in 14 days with its GPT-Ada model"
+      },
+      "dek": {
+        "es": "CRITTERZ y Bite Size Town están disponibles para Windows y Mac; las reacciones son divididas.",
+        "en": "CRITTERZ and Bite Size Town are available for Windows and Mac; reactions are split."
+      },
+      "why": {
+        "es": "Las grandes empresas de IA empiezan a usar los videojuegos como escaparate de sus modelos.",
+        "en": "Big AI companies are starting to use video games as a showcase for their models."
+      },
+      "sources": [
+        { "name": "3DJuegos", "url": "https://www.3djuegos.com/pc/noticias/tiene-mejores-graficos-que-medio-steam-creadores-chatgpt-han-hecho-dos-juegos-gratis-tiempo-record-hablan-hito-industria" },
+        { "name": "IGN", "url": "https://www.ign.com/articles/openai-rogue-ai-agents-marriage-child-full-report-texts" }
+      ],
+      "body": {
+        "es": [
+          "Según 3DJuegos, OpenAI ha lanzado CRITTERZ, un plataformas vinculado a una película de animación en producción, y Bite Size Town, centrado en la física de la destrucción. Ambos son gratuitos para Windows y Mac desde la CDN de la compañía y, según OpenAI, se crearon en 14 días en Unreal Engine con GPT-Ada.",
+          "La empresa asegura que el modelo puede convertir una idea en un proyecto jugable en poco tiempo: en una misión de CRITTERZ habría pasado cerca de una hora entre las instrucciones y poder jugarla. 3DJuegos recoge reacciones mixtas: un periodista de Axios lo vio impresionante al principio pero sin personalidad y torpe de manejar, y hay usuarios muy críticos y otros que elogian los gráficos."
+        ],
+        "en": [
+          "According to 3DJuegos, OpenAI has released CRITTERZ, a platformer tied to an animated film in production, and Bite Size Town, focused on destruction physics. Both are free for Windows and Mac from the company's CDN and, per OpenAI, were built in 14 days in Unreal Engine with GPT-Ada.",
+          "The company says the model can turn an idea into a playable project quickly: for one CRITTERZ mission, about an hour passed between instructions and playing it. 3DJuegos reports mixed reactions: an Axios journalist found it impressive at first but lacking personality and clumsy to play, while some users are harshly critical and others praise the visuals."
+        ]
+      }
+    },
+    {
+      "id": "moss-raiden-i-ii-dx-collection-nueve-versiones",
+      "category": "juegos",
+      "title": {
+        "es": "MOSS anuncia Raiden I•II•DX Collection con nueve versiones y dos inéditas",
+        "en": "MOSS announces Raiden I•II•DX Collection with nine versions, two of them new"
+      },
+      "dek": {
+        "es": "El recopilatorio reúne versiones japonesas y occidentales de los tres primeros juegos; sin plataformas ni fecha.",
+        "en": "The collection gathers Japanese and Western versions of the first three games; no platforms or date yet."
+      },
+      "why": {
+        "es": "MOSS sigue recuperando clásicos de los matamarcianos con extras para los fans.",
+        "en": "MOSS keeps reviving shoot 'em up classics with extras for fans."
+      },
+      "sources": [
+        { "name": "Gematsu", "url": "https://www.gematsu.com/2026/12/raiden-i-ii-dx-collection-announced" },
+        { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026358026/esta-iconica-saga-de-matamarcianos-vuelve-con-un-recopilatorio-que-incluye-dos-nuevas-versiones/" }
+      ],
+      "body": {
+        "es": [
+          "La desarrolladora japonesa MOSS ha presentado Raiden I•II•DX Collection, un título provisional que incluirá nueve versiones: Raiden en sus ediciones japonesa y estadounidense; Raiden II en las dos mismas más una nueva; y Raiden DX en japonesa, estadounidense y coreana más otra nueva.",
+          "Según Gematsu, aún no se han anunciado plataformas ni fecha de lanzamiento."
+        ],
+        "en": [
+          "Japanese developer MOSS has unveiled Raiden I•II•DX Collection, a tentative title that will include nine versions: Raiden in its Japanese and US editions; Raiden II in the same two plus a new one; and Raiden DX in Japanese, US and Korean versions plus another new one.",
+          "According to Gematsu, platforms and a release date have not been announced yet."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Epic y el FTC: los jugadores de Fortnite reciben otros 48 millones de dólares en reembolsos del acuerdo por COPPA y «dark patterns».",
+        "en": "Fortnite players get another $48 million in refunds from Epic's FTC settlement over COPPA and dark patterns."
+      },
+      "source": { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/" }
+    },
+    {
+      "text": {
+        "es": "Un tribunal prohíbe vender las gafas inteligentes de Meta en los Países Bajos por problemas de privacidad «a gran escala y estructurales».",
+        "en": "A court bans sales of Meta smart glasses in the Netherlands over \"large-scale and structural\" privacy concerns."
+      },
+      "source": { "name": "PC Gamer", "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/" }
+    },
+    {
+      "text": {
+        "es": "El CEO de Saber reitera que el remake de Star Wars: Knights of the Old Republic no saldrá en Game Pass.",
+        "en": "Saber's CEO reiterates that the Star Wars: Knights of the Old Republic remake will not launch on Game Pass."
+      },
+      "source": { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026358022/el-jefe-de-saber-reafirma-que-star-wars-knights-of-the-old-republic-remake-no-se-estrenara-en-game-pass/" }
+    },
+    {
+      "text": {
+        "es": "Zeverland llegará en acceso anticipado el 17 de febrero de 2027.",
+        "en": "Zeverland launches in Early Access on February 17, 2027."
+      },
+      "source": { "name": "Gematsu", "url": "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027" }
+    },
+    {
+      "text": {
+        "es": "Sea of Stars fue el juego gratis del 24 de diciembre en la Epic Games Store, dentro de su campaña navideña de juegos misteriosos.",
+        "en": "Sea of Stars was the free game on December 24 at the Epic Games Store, part of its holiday mystery-game promotion."
+      },
+      "source": { "name": "Vandal", "url": "https://vandal.elespanol.com/noticia/2026358027/el-nuevo-juego-gratis-de-epic-games-store-es-uno-de-los-jrpg-modernos-mas-aclamados-sea-of-stars/" }
+    },
+    {
+      "text": {
+        "es": "Rhythm Heaven Groove vuelve al primer puesto de las listas físicas japonesas de Famitsu.",
+        "en": "Rhythm Heaven Groove returns to the top of Famitsu's Japanese boxed charts."
+      },
+      "source": { "name": "Nintendo Life", "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches" }
+    },
+    {
+      "text": {
+        "es": "VGC analiza qué tipo de remake podría ser el de The Simpsons Hit & Run, en un avance de 2027 que menciona a Activision y Beenox.",
+        "en": "VGC looks at what kind of remake The Simpsons Hit & Run could be, in a 2027 preview that mentions Activision and Beenox."
+      },
+      "source": { "name": "VGC", "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/" }
+    },
+    {
+      "text": {
+        "es": "Path of Exile 2: la facción Karui lanzará el sábado un evento con un «arma de corrupción masiva».",
+        "en": "Path of Exile 2's Karui faction will unleash a \"weapon of mass corruption\" in an event on Saturday."
+      },
+      "source": { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/" }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Star Citizen Alpha 5.0: New Horizons",
+      "platforms": "PC",
+      "note": { "es": "Disponible desde el 23 de diciembre", "en": "Out since December 23" },
+      "url": "https://vandal.elespanol.com/noticia/2026357020/star-citizen-recibe-su-esperada-alpha-50-con-un-nuevo-planeta-cientos-de-misiones-y-clima-dinamico/"
+    },
+    {
+      "title": "Zeverland",
+      "platforms": "PC",
+      "note": { "es": "Acceso anticipado el 17 de febrero de 2027", "en": "Early Access on February 17, 2027" },
+      "url": "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027"
+    },
+    {
+      "title": "Fable",
+      "platforms": "PS5, Xbox Series, PC",
+      "note": { "es": "23 de febrero, según Vandal", "en": "February 23, per Vandal" },
+      "url": "https://vandal.elespanol.com/noticia/2026358023/fable-te-permitira-casarte-con-tantas-personas-como-quieras-pero-si-te-pillan-te-saldra-muy-caro/"
+    },
+    {
+      "title": "Resident Evil Requiem: Echoes of Spencer",
+      "platforms": "PS5, Xbox Series, Switch 2, PC",
+      "note": { "es": "19 de marzo de 2027", "en": "March 19, 2027" },
+      "url": "https://vandal.elespanol.com/noticia/2026358001/capcom-elimina-el-polemico-denuvo-de-resident-evil-requiem-diez-meses-despues-de-su-lanzamiento/"
+    },
+    {
+      "title": "Crimson Desert (Switch 2)",
+      "platforms": "Switch 2",
+      "note": { "es": "Primera mitad de 2027", "en": "First half of 2027" },
+      "url": "https://www.nintenderos.com/nintendo-switch-2/crimson-desert-reafirma-su-lanzamiento-en-nintendo-switch-2-para-la-primera-mitad-de-2027/"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "El clon con IA de Basement to the Sky hecho por xQc genera polémica entre desarrolladores indie.",
+        "en": "xQc's AI clone of Basement to the Sky sparks controversy among indie developers."
+      },
+      "source": { "name": "3DJuegos", "url": "https://www.3djuegos.com/pc/noticias/le-robo-juego-a-este-tio-vio-directo-como-gran-streamer-le-copiaba-ia-su-juego-risas" }
+    },
+    {
+      "text": {
+        "es": "¿Está en declive Call of Duty? Las ventas de Modern Warfare 4 y el silencio de Activision avivan el debate.",
+        "en": "Is Call of Duty declining? Modern Warfare 4's sales and Activision's silence fuel debate."
+      },
+      "source": { "name": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales" }
+    },
+    {
+      "text": {
+        "es": "Los jugadores de Deadlock discuten el caos de los objetos navideños en partidas clasificatorias.",
+        "en": "Deadlock players argue over the chaos of Christmas items in ranked matches."
+      },
+      "source": { "name": "Kotaku", "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066" }
+    }
+  ],
+  "steam": [
+    { "name": "Steam Frame", "url": "https://store.steampowered.com/app/4165890/" },
+    { "name": "Steam Machine", "url": "https://store.steampowered.com/app/4165910/" },
+    { "name": "Call of Duty®: Modern Warfare® 4", "url": "https://store.steampowered.com/app/4435490/" },
+    { "name": "EA SPORTS FC™ 27", "url": "https://store.steampowered.com/app/4080220/" },
+    { "name": "Baldur's Gate 3", "url": "https://store.steampowered.com/app/1086940/" },
+    { "name": "Red Dead Redemption 2", "url": "https://store.steampowered.com/app/1174180/" },
+    { "name": "Dressmaker", "url": "https://store.steampowered.com/app/4019220/" },
+    { "name": "Cyberpunk 2077", "url": "https://store.steampowered.com/app/1091500/" }
+  ]
+}
