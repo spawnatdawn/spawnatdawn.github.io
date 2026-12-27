@@ -1,0 +1,624 @@
+{
+  "date": "2026-12-27",
+  "headline": {
+    "es": "Spike Chunsoft planta cara a las filtraciones de Danganronpa 2×2 y Roblox paga 75 millones para cerrar su pleito en Texas",
+    "en": "Spike Chunsoft fights Danganronpa 2×2 leaks as Roblox pays $75 million to settle in Texas"
+  },
+  "intro": {
+    "es": "Una jornada de domingo tranquila: filtraciones, un acuerdo judicial de peso y nuevas dudas sobre el precio del hardware de Valve.",
+    "en": "A quiet Sunday: leaks, a weighty legal settlement and fresh doubts about the price of Valve's hardware."
+  },
+  "stories": [
+    {
+      "id": "danganronpa-2x2-filtraciones-spike-chunsoft-acciones-legales",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751230/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751230/fc422cd5527bbb4a9386edabd75f5280593c164c/header.jpg",
+        "credit": "Spike Chunsoft Co., Ltd. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/3751230/"
+      },
+      "title": {
+        "es": "Spike Chunsoft promete acciones legales por las filtraciones de Danganronpa 2×2",
+        "en": "Spike Chunsoft vows legal action over Danganronpa 2×2 leaks"
+      },
+      "dek": {
+        "es": "Imágenes y vídeos del remake circulan desde principios de diciembre, a un mes del lanzamiento.",
+        "en": "Images and videos of the remake have circulated since early December, about a month before launch."
+      },
+      "why": {
+        "es": "Las filtraciones llegan justo antes del estreno de un juego cuyo atractivo depende de no conocer sus giros.",
+        "en": "The leaks land right before the launch of a game whose appeal depends on not knowing its twists."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/2026/12/spike-chunsoft-prepara-un-anuncio-sorpresa-y-varios-juegos-en-marcha-para-2027-segun-el-productor-de-danganronpa-2x2/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Spike Chunsoft ha respondido a la difusión de material de Danganronpa 2×2 obtenido, según la compañía, «por medios no autorizados». En un comunicado fechado el 26 de diciembre pidió disculpas a los fans, rogó que no se compartan spoilers y anunció que solicitará la retirada de las publicaciones por derechos de autor.",
+          "Para los casos «especialmente graves o malintencionados» la editora estudia emprender acciones legales más severas contra quienes filtraron el contenido. Kotaku menciona un rumor sin confirmar sobre una ficha de la versión de Xbox visible brevemente en la tienda, pero la empresa no ha explicado el origen.",
+          "El juego, que incluye una versión remasterizada de Danganronpa 2 y un nuevo escenario alternativo, sale en enero de 2027 (las fuentes consultadas dan el 13 o el 14) para Switch 2, Switch, PS5, Xbox Series y PC."
+        ],
+        "en": [
+          "Spike Chunsoft has responded to the spread of Danganronpa 2×2 material that, in the company's words, was obtained \"through unauthorized means\". In a statement dated December 26 it apologized to fans, asked them not to share spoilers and said it will pursue copyright takedowns of the posts.",
+          "For \"particularly serious or malicious\" cases the publisher is weighing harsher legal action against those who leaked the content. Kotaku mentions an unconfirmed rumor about the Xbox version's store page briefly being visible, but the company has not explained the source.",
+          "The game, which includes a remastered Danganronpa 2 and a new alternate scenario, launches in January 2027 (the sources give the 13th or the 14th) on Switch 2, Switch, PS5, Xbox Series and PC."
+        ]
+      }
+    },
+    {
+      "id": "roblox-75-millones-acuerdo-texas-seguridad-menores",
+      "category": "industria",
+      "title": {
+        "es": "Roblox pagará 75 millones de dólares a Texas para cerrar la demanda sobre seguridad infantil",
+        "en": "Roblox to pay Texas $75 million to settle child-safety lawsuit"
+      },
+      "dek": {
+        "es": "El acuerdo, anunciado el 23 de diciembre, incluye nuevas verificaciones de edad y límites al chat.",
+        "en": "The deal, announced December 23, includes new age checks and chat limits."
+      },
+      "why": {
+        "es": "No cierra el frente federal: la FTC, con Pensilvania y Utah, mantiene su propia demanda contra la plataforma.",
+        "en": "It does not close the federal front: the FTC, with Pennsylvania and Utah, keeps its own suit against the platform."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/roblox-pays-75-million-to-settle-pixel-predator-lawsuit-as-the-backlash-over-child-safety-intensifies-2001013671"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+        },
+        {
+          "name": "Fiscalía de Texas",
+          "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+        }
+      ],
+      "body": {
+        "es": [
+          "La fiscalía de Texas, dirigida por Ken Paxton, anunció el 23 de diciembre un acuerdo de 75 millones de dólares con Roblox. Resuelve la demanda presentada en noviembre de 2025, que acusaba a la plataforma de prácticas engañosas y de inducir a error a los padres sobre la seguridad de los menores. Roblox niega las acusaciones y no admite responsabilidad.",
+          "Según la cobertura, la compañía deberá exigir verificación o estimación de edad antes de acceder al chat, limitar el contacto de adultos con menores de 16 años y responder en una hora a las peticiones urgentes de las fuerzas de seguridad. El pago se hará en cinco plazos de 15 millones entre 2027 y 2030, y el acuerdo aún necesita el visto bueno de un juez.",
+          "El pacto llega pocos días después de que la FTC, junto a Pensilvania y Utah, demandara a Roblox. Su consejero delegado, David Baszucki, defiende que las restricciones de este tipo empujan a los niños hacia otros servicios."
+        ],
+        "en": [
+          "Texas's attorney general's office, led by Ken Paxton, announced a $75 million settlement with Roblox on December 23. It resolves the suit filed in November 2025, which accused the platform of deceptive practices and misleading parents about child safety. Roblox denies the allegations and admits no liability.",
+          "According to coverage, the company must require age verification or estimation before chat access, limit adult contact with users under 16 and answer urgent law-enforcement requests within an hour. Payment comes in five $15 million installments between 2027 and 2030, and a judge still has to approve the deal.",
+          "The agreement lands days after the FTC, together with Pennsylvania and Utah, sued Roblox. CEO David Baszucki argues that restrictions like these push kids toward other services."
+        ]
+      }
+    },
+    {
+      "id": "steam-deck-oled-ventas-caida-subida-precio-estimacion",
+      "category": "hardware",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Steam_Deck_%28front%29.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Steam_Deck_%28front%29.png",
+        "credit": "Liam Dawe/GamingOnLinux, PNG version by VulcanSphere / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Steam_Deck_(front).png",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "title": {
+        "es": "Las ventas de Steam Deck habrían caído más de un 75 % tras la subida de precio, según una estimación",
+        "en": "Steam Deck sales may have fallen over 75% after price hike, estimate says"
+      },
+      "dek": {
+        "es": "Boiling Steam calcula entre 200.000 y 340.000 unidades en 2026; Valve no publica cifras.",
+        "en": "Boiling Steam puts 2026 at 200,000–340,000 units; Valve publishes no figures."
+      },
+      "why": {
+        "es": "La escasez y el precio de la memoria están encareciendo el hardware de PC portátil y de salón.",
+        "en": "Memory shortages and pricing are making portable and living-room PC hardware more expensive."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/pc/noticias/valve-subio-mucho-precio-steam-deck-consecuencias-estan-siendo-devastadoras"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/steam-deck-sales-are-estimated-to-have-plummeted-by-around-80-percent-since-the-massive-price-hikes-earlier-this-year-back-of-the-napkin-maths-suggests/"
+        },
+        {
+          "name": "TechRadar",
+          "url": "https://techradar.com/gaming/steam-deck/new-estimate-suggests-valves-steam-deck-sales-have-decreased-by-82-percent-and-the-reason-shouldnt-be-a-surprise"
+        }
+      ],
+      "body": {
+        "es": [
+          "Un informe de Boiling Steam, basado en la posición de Steam Deck en la lista de más vendidos de Steam, estima que Valve vendió en torno a 1,13 millones de unidades en 2025 y que en 2026 podría quedarse entre 200.000 y 340.000, una caída superior al 75 %. Son cálculos externos: Valve no ha publicado cifras de ventas.",
+          "Valve subió en mayo el precio de los modelos OLED alegando el encarecimiento de componentes, sobre todo la memoria. Según 3DJuegos, la versión de 512 GB pasó de 569 a 779 euros. Otros medios cifran el descenso en torno al 80 % y recuerdan que los problemas de stock también pueden influir.",
+          "3DJuegos añade que la escasez de memoria ha llevado a Steam Machine por encima de los 1.000 euros en todos sus modelos."
+        ],
+        "en": [
+          "A Boiling Steam report, based on Steam Deck's position in Steam's top-sellers chart, estimates Valve sold around 1.13 million units in 2025 and may end 2026 between 200,000 and 340,000, a drop above 75%. These are outside estimates: Valve has not published sales figures.",
+          "Valve raised OLED prices in May citing component costs, mainly memory. According to 3DJuegos, the 512 GB model went from €569 to €779. Other outlets put the decline closer to 80% and note stock problems may also play a part.",
+          "3DJuegos adds that the memory shortage has pushed the Steam Machine above €1,000 across all its models."
+        ]
+      }
+    },
+    {
+      "id": "steamos-3-10-preview-nvidia-nouveau-nvk-sin-drivers",
+      "category": "pc",
+      "title": {
+        "es": "La vista previa de SteamOS 3.10 ya mueve una RTX 4060 sin instalar drivers de NVIDIA",
+        "en": "SteamOS 3.10 preview runs an RTX 4060 without installing NVIDIA drivers"
+      },
+      "dek": {
+        "es": "Un usuario de Reddit logró 140–160 FPS en The Finals con los controladores abiertos incluidos.",
+        "en": "A Reddit user got 140–160 FPS in The Finals using the bundled open-source drivers."
+      },
+      "why": {
+        "es": "Si Valve ofrece soporte completo para GeForce, SteamOS sería una alternativa más realista a Windows en PC de sobremesa.",
+        "en": "Full GeForce support would make SteamOS a more realistic Windows alternative on desktop PCs."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026360006/steamos-da-un-gran-paso-para-competir-con-windows-y-ya-permite-jugar-con-graficas-nvidia-sin-instalar-drivers/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/pc/noticias/valve-subio-mucho-precio-steam-deck-consecuencias-estan-siendo-devastadoras"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Vandal, que se hace eco de VideoCardz, un usuario de Reddit instaló SteamOS en un portátil con gráficos Intel, lo actualizó a la vista previa de la versión 3.10 y movió el SSD a un PC con una GeForce RTX 4060. Los juegos funcionaron sin instalar controladores, gracias a los drivers abiertos Nouveau y NVK incluidos en el sistema.",
+          "En The Finals obtuvo entre 140 y 160 FPS con FSR, frente a 150–175 con los drivers oficiales de NVIDIA en Linux; el usuario calcula entre un 70 y un 90 % del rendimiento. Persisten fallos con la suspensión y la gestión de frecuencias. Son resultados de un solo usuario, sin verificar de forma independiente, y Valve no ha dado fecha para un soporte completo de GeForce."
+        ],
+        "en": [
+          "According to Vandal, citing VideoCardz, a Reddit user installed SteamOS on a laptop with Intel graphics, updated it to the 3.10 preview and moved the SSD to a PC with a GeForce RTX 4060. Games ran without installing drivers, thanks to the open-source Nouveau and NVK drivers bundled with the system.",
+          "In The Finals it hit 140–160 FPS with FSR versus 150–175 on NVIDIA's official Linux drivers; the user estimates 70–90% of the performance. Suspend and clock management problems remain. These are one user's unverified results, and Valve has given no date for full GeForce support."
+        ]
+      }
+    },
+    {
+      "id": "kim-swift-larkspur-interactive-estudio-portal-ex-xbox",
+      "category": "industria",
+      "title": {
+        "es": "Kim Swift, diseñadora de Portal, funda Larkspur Interactive tras su despido de Xbox",
+        "en": "Portal designer Kim Swift founds Larkspur Interactive after Xbox layoff"
+      },
+      "dek": {
+        "es": "El estudio independiente, con antiguos compañeros de Xbox, mostrará su primer juego en 2027.",
+        "en": "The indie studio, with former Xbox colleagues, will reveal its first game in 2027."
+      },
+      "why": {
+        "es": "Otro estudio nace de los despidos de la industria, con la apuesta por un multijugador de propiedad intelectual original.",
+        "en": "Another studio born from industry layoffs, betting on original-IP multiplayer."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026360009/xbox-despidio-a-la-creadora-de-portal-que-ha-fundado-su-propio-estudio-y-conoceremos-su-primer-juego-pronto/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/"
+        },
+        {
+          "name": "Vida Extra",
+          "url": "https://www.vidaextra.com/industria/disenadora-portal-kim-swift-ser-despedida-xbox-hace-dos-anos-funda-nuevo-estudio"
+        }
+      ],
+      "body": {
+        "es": [
+          "Kim Swift, una de las diseñadoras de Portal, ha presentado Larkspur Interactive, un estudio independiente constituido en marzo de 2026 junto a los antiguos compañeros de Xbox Omar Rodríguez y Patrick Shettlesworth. Xbox la despidió a finales de 2024, y la idea del estudio cobró forma cuando otros colegas también salieron de la compañía.",
+          "Larkspur dice que quiere crear espacios multijugador acogedores, que funcionen como lugares de encuentro digitales, con propiedad intelectual original. Hablará de su primer juego en 2027; no hay aún imágenes, plataformas ni ventana de lanzamiento."
+        ],
+        "en": [
+          "Kim Swift, one of Portal's designers, has unveiled Larkspur Interactive, an independent studio incorporated in March 2026 with former Xbox colleagues Omar Rodriguez and Patrick Shettlesworth. Xbox let her go in late 2024, and the studio idea took shape as other colleagues also left the company.",
+          "Larkspur says it wants to build welcoming multiplayer spaces that work as digital meeting places, using original IP. It will talk about its first game in 2027; there are no visuals, platforms or release window yet."
+        ]
+      }
+    },
+    {
+      "id": "take-two-registra-sixm-marca-gta-6-servidores-roleplay",
+      "category": "juegos",
+      "title": {
+        "es": "Take-Two solicita la marca «SixM», que apunta a herramientas de servidores para GTA 6",
+        "en": "Take-Two files for \"SixM\" trademark, pointing to server tools for GTA 6"
+      },
+      "dek": {
+        "es": "La solicitud, presentada el 21 y el 23 de diciembre, recuerda a FiveM, la plataforma de GTA V.",
+        "en": "The filing, made December 21 and 23, echoes FiveM, the GTA V platform."
+      },
+      "why": {
+        "es": "Una solicitud de marca no confirma ningún producto; Rockstar no ha anunciado servidores de rol para GTA 6.",
+        "en": "A trademark filing confirms no product; Rockstar has announced no roleplay servers for GTA 6."
+      },
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-podria-recuperar-uno-grandes-atractivos-gta-5-duenos-rockstar-registran-marca-que-apunta-esa-direccion"
+        },
+        {
+          "name": "Outsider Gaming",
+          "url": "https://outsidergaming.com/sixm-trademark/"
+        },
+        {
+          "name": "GamesRadar",
+          "url": "https://www.gamesradar.com/with-gta-6-on-the-way-the-fivem-devs-are-expanding-the-possibilities-of-user-generated-content-at-rockstar"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según 3DJuegos, que cita a GamesRadar, Take-Two ha presentado solicitudes para la marca «SixM» el 21 de diciembre en Reino Unido y el 23 en Estados Unidos. La descripción menciona herramientas para modificar juegos multijugador, alojar servidores dedicados y un mercado digital de contenido creado por usuarios.",
+          "El nombre recuerda a FiveM, la plataforma de servidores de GTA V cuyo equipo, Cfx.re, adquirió Rockstar en 2023. Parte de la comunidad lo interpreta como un paso hacia servidores de rol oficiales en GTA 6, que salió el 19 de noviembre.",
+          "Hay cautelas: SixM ya es el nombre de un proyecto no oficial de la comunidad, así que la solicitud podría ser defensiva, y Rockstar no ha confirmado planes ni un modo online."
+        ],
+        "en": [
+          "According to 3DJuegos, citing GamesRadar, Take-Two filed applications for the \"SixM\" trademark on December 21 in the UK and December 23 in the US. The description mentions tools for modifying multiplayer games, hosting dedicated servers and a digital marketplace for user-made content.",
+          "The name echoes FiveM, the GTA V server platform whose team, Cfx.re, Rockstar acquired in 2023. Part of the community reads it as a step toward official roleplay servers in GTA 6, which launched November 19.",
+          "There are caveats: SixM is already the name of an unofficial community project, so the filing could be defensive, and Rockstar has confirmed neither plans nor an online mode."
+        ]
+      }
+    },
+    {
+      "id": "ps5-juegos-retirados-enero-febrero-2027-new-world-pga-tour-2k23",
+      "category": "playstation",
+      "title": {
+        "es": "Tres juegos de PlayStation pierden servicios en enero y febrero de 2027",
+        "en": "Three PlayStation games lose services in January and February 2027"
+      },
+      "dek": {
+        "es": "New World: Aeternum, Conan Exiles Legacy y PGA Tour 2K23 figuran en el recuento de Push Square.",
+        "en": "New World: Aeternum, Conan Exiles Legacy and PGA Tour 2K23 are in Push Square's tally."
+      },
+      "why": {
+        "es": "Cada cierre de servidores refuerza el debate sobre qué pasa con los juegos digitales cuando se apagan.",
+        "en": "Each shutdown feeds the debate over what happens to digital games when servers go dark."
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027"
+        },
+        {
+          "name": "PlayStation",
+          "url": "https://www.playstation.com/en-us/games/new-world-aeternum/"
+        },
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/news/19386-new-world-aeternum-shut-down-date-ps5-xbox-pc"
+        }
+      ],
+      "body": {
+        "es": [
+          "Push Square recopila los próximos cierres. New World: Aeternum apagará sus servicios el 31 de enero de 2027; ya no se vende y la ficha oficial de PlayStation confirma esa fecha. Conan Exiles Legacy (PS4) perderá su bazar de compras dentro del juego el 26 de enero, aunque seguirá jugable y habrá una reedición mejorada para PS5, gratuita para sus propietarios.",
+          "El 28 de febrero se cerrarán los servidores online de PGA Tour 2K23 en PS5 y PS4, con modos sin conexión disponibles. Este último dato procede solo de Push Square, que no hemos podido contrastar con otra fuente."
+        ],
+        "en": [
+          "Push Square tallies the upcoming shutdowns. New World: Aeternum will end its services on January 31, 2027; it is no longer on sale and the official PlayStation page confirms that date. Conan Exiles Legacy (PS4) loses its in-game bazaar on January 26, though it stays playable and an enhanced PS5 re-release is planned, free for owners.",
+          "On February 28 the online servers of PGA Tour 2K23 close on PS5 and PS4, with offline modes remaining. That last detail comes only from Push Square, and we could not cross-check it with another source."
+        ]
+      }
+    },
+    {
+      "id": "sonic-pelicula-2020-sale-paramount-plus-31-diciembre",
+      "category": "adaptaciones",
+      "title": {
+        "es": "La primera película de Sonic dejará Paramount+ el 31 de diciembre",
+        "en": "The first Sonic movie leaves Paramount+ on December 31"
+      },
+      "dek": {
+        "es": "La salida, citada de Polygon, llega meses antes del estreno de Sonic 4 en cines.",
+        "en": "The exit, cited from Polygon, comes months before Sonic 4 hits cinemas."
+      },
+      "why": {
+        "es": "Quien quiera repasar la saga antes de Sonic 4 tendrá que buscarla en otro servicio.",
+        "en": "Anyone wanting to catch up before Sonic 4 will need another service."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-sonics-first-live-action-movie-is-apparently-leaving-paramountplus-us"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/2026/12/la-pelicula-de-sonic-the-hedgehog-anuncia-fecha-de-partida-de-paramount/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Nintendo Life, citando a Polygon, avisa de que Sonic: La película (2020) saldrá del catálogo de Paramount+ en Estados Unidos el 31 de diciembre. Nintenderos recoge la misma fecha pero no precisa la región, y apunta que Paramount no ha explicado el motivo.",
+          "Sonic 4 llega a los cines en marzo de 2027; Nintenderos da el 19 de marzo. Ninguna de las fuentes indica dónde pasará a estar disponible la primera película."
+        ],
+        "en": [
+          "Nintendo Life, citing Polygon, warns that Sonic the Hedgehog (2020) will leave Paramount+ in the United States on December 31. Nintenderos reports the same date without specifying the region, and notes Paramount has not explained the reason.",
+          "Sonic 4 reaches cinemas in March 2027; Nintenderos gives March 19. Neither source says where the first film will be available next."
+        ]
+      }
+    },
+    {
+      "id": "jedi-knight-luminous-jedi-academy-unreal-engine-5-mod-gratis",
+      "category": "pc",
+      "title": {
+        "es": "Jedi Knight Luminous lleva Jedi Academy a Unreal Engine 5 con un mod gratuito",
+        "en": "Jedi Knight Luminous brings Jedi Academy to Unreal Engine 5 as a free mod"
+      },
+      "dek": {
+        "es": "La versión 0.1 es una demo técnica con una misión jugable, la de Bakura.",
+        "en": "Version 0.1 is a tech demo with one playable mission, Bakura."
+      },
+      "why": {
+        "es": "Muestra hasta dónde llega la comunidad modder, aunque el proyecto es no oficial y está en una fase muy temprana.",
+        "en": "It shows how far modders can go, though the project is unofficial and at a very early stage."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026360007/star-wars-jedi-knight-jedi-academy-vuelve-con-unreal-engine-5-y-ya-puedes-probarlo-con-este-mod-gratuito/"
+        },
+        {
+          "name": "DSOGaming",
+          "url": "https://www.dsogaming.com/news/first-version-of-star-wars-jedi-knight-jedi-academy-unreal-engine-5-fan-remaster-released/"
+        },
+        {
+          "name": "ModDB",
+          "url": "https://www.moddb.com/downloads/emjk"
+        }
+      ],
+      "body": {
+        "es": [
+          "El modder ExclamationPointGames ha publicado la versión 0.1 de Jedi Knight Luminous, una remasterización de fans de Star Wars Jedi Knight: Jedi Academy. El motor original sigue encargándose de la jugabilidad mientras Unreal Engine 5 dibuja la imagen, con iluminación por trazado de rayos, materiales PBR, efectos Niagara, desmembramiento y compatibilidad con DLSS, FSR y TSR.",
+          "Por ahora solo se puede completar la misión de Bakura. Hace falta una copia del juego original y la descarga es gratuita en ModDB. Su autor la presenta como una prueba de concepto, y el rendimiento no se ha verificado de forma independiente."
+        ],
+        "en": [
+          "Modder ExclamationPointGames has released version 0.1 of Jedi Knight Luminous, a fan remaster of Star Wars Jedi Knight: Jedi Academy. The original engine still handles gameplay while Unreal Engine 5 draws the image, with ray-traced lighting, PBR materials, Niagara effects, dismemberment and DLSS, FSR and TSR support.",
+          "Only the Bakura mission can be completed for now. A copy of the original game is required and the download is free on ModDB. The author calls it a proof of concept, and performance has not been independently verified."
+        ]
+      }
+    },
+    {
+      "id": "mega-man-40-aniversario-izumi-buenas-noticias-dual-override",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4223290/5cb15e6077a042bacc4998cca305e741c464a2a9/ss_5cb15e6077a042bacc4998cca305e741c464a2a9.1920x1080.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4223290/114281b3bfaf6f8d3bdd74b732a265b2bed423fc/header.jpg",
+        "credit": "CAPCOM Co., Ltd. / Steam",
+        "creditUrl": "https://store.steampowered.com/app/4223290/"
+      },
+      "title": {
+        "es": "El productor de Mega Man promete «muchas buenas noticias» para el 40 aniversario",
+        "en": "Mega Man producer promises \"lots of good news\" for 40th anniversary"
+      },
+      "dek": {
+        "es": "Shingo Izumi lo dijo a Famitsu; no concretó qué prepara Capcom además de Dual Override.",
+        "en": "Shingo Izumi told Famitsu; he did not say what Capcom has planned beyond Dual Override."
+      },
+      "why": {
+        "es": "La serie cumple 40 años en 2027 y Capcom quiere mantener un ritmo más regular de lanzamientos.",
+        "en": "The series turns 40 in 2027 and Capcom wants a more regular release cadence."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026243021/capcom-explica-por-que-mega-man-ha-tardado-ocho-anos-en-regresar-con-dual-override/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Nintendo Life, que cita a Rockman Corner, el productor de la serie Shingo Izumi aseguró a Famitsu que el equipo hará todo lo posible por dar a los fans «muchas buenas noticias» el próximo año, cuando Mega Man cumple 40 años. No detalló qué hay previsto.",
+          "Dentro de los festejos figura Mega Man: Dual Override, la primera entrega nueva en años, con versiones para Switch 2 y Switch además de otras plataformas. El artículo no da fecha de lanzamiento."
+        ],
+        "en": [
+          "According to Nintendo Life, citing Rockman Corner, series producer Shingo Izumi told Famitsu the team will do its utmost to bring fans \"lots of good news\" next year, when Mega Man turns 40. He did not detail what is planned.",
+          "Part of the celebrations is Mega Man: Dual Override, the first new entry in years, with Switch 2 and Switch versions plus other platforms. The article gives no release date."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Melty Blood: Type Lumina supera las 800.000 unidades; Twi-Lumina sale el 22 de abril de 2027.",
+        "en": "Melty Blood: Type Lumina passes 800,000 units; Twi-Lumina arrives April 22, 2027."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000"
+      }
+    },
+    {
+      "text": {
+        "es": "Jak X: Combat Racing ya tiene un port no oficial para PC, según PC Gamer.",
+        "en": "Jak X: Combat Racing now has an unofficial PC port, PC Gamer reports."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/"
+      }
+    },
+    {
+      "text": {
+        "es": "ReStory: Chill Electronics Repairs llega a iOS y Android tras su paso por Steam.",
+        "en": "ReStory: Chill Electronics Repairs launches on iOS and Android after its Steam run."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026360008/el-juego-sobre-reparacion-de-consolas-y-dispositivos-electronicos-se-lanza-en-moviles-tras-su-paso-por-steam/"
+      }
+    },
+    {
+      "text": {
+        "es": "Entergram anuncia un juego para consolas basado en el anime Even the Student Council Has Its Holes!",
+        "en": "Entergram announces a console game based on the anime Even the Student Council Has Its Holes!"
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles"
+      }
+    },
+    {
+      "text": {
+        "es": "El productor Shohei Sakakibara dice que Spike Chunsoft prepara un anuncio sorpresa «pronto» y varios proyectos para 2027.",
+        "en": "Producer Shohei Sakakibara says Spike Chunsoft will make a surprise announcement \"soon\" and has several projects for 2027."
+      },
+      "source": {
+        "name": "Nintenderos",
+        "url": "https://www.nintenderos.com/2026/12/spike-chunsoft-prepara-un-anuncio-sorpresa-y-varios-juegos-en-marcha-para-2027-segun-el-productor-de-danganronpa-2x2/"
+      }
+    },
+    {
+      "text": {
+        "es": "VGC señala a Virtua Fighter Crossroads como el juego de lucha a seguir en 2027.",
+        "en": "VGC singles out Virtua Fighter Crossroads as the fighting game to watch in 2027."
+      },
+      "source": {
+        "name": "VGC",
+        "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/"
+      }
+    },
+    {
+      "text": {
+        "es": "IGN repasa lo que se espera de Nintendo en 2027, de Metroid Ravenous a un Kirby de mundo abierto y The Duskbloods.",
+        "en": "IGN looks at what to expect from Nintendo in 2027, from Metroid Ravenous to an open-world Kirby and The Duskbloods."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "Un analista, según 3DJuegos, cree que PS6 podría no ser tan cara como se teme si Sony ajusta su estrategia; es una opinión, no un dato.",
+        "en": "An analyst, per 3DJuegos, thinks PS6 may not be as expensive as feared if Sony adjusts its strategy; it is an opinion, not a fact."
+      },
+      "source": {
+        "name": "3DJuegos",
+        "url": "https://www.3djuegos.com/ps5/noticias/ps6-podria-no-ser-cara-como-pensamos-3-analista-explica-que-podria-hacer-sony-para-atraer-a-jugadores-a-su-proxima-consola"
+      }
+    },
+    {
+      "text": {
+        "es": "Documentos de diseño recién descubiertos indican que el planteamiento original de GoldenEye 007 se parecía a Virtua Cop, según Kotaku.",
+        "en": "Newly uncovered design documents suggest GoldenEye 007's original pitch resembled Virtua Cop, Kotaku reports."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "Danganronpa 2×2",
+      "platforms": "Switch 2, Switch, PS5, Xbox Series, PC",
+      "note": {
+        "es": "Enero de 2027 (13 o 14 según la fuente)",
+        "en": "January 2027 (13th or 14th depending on source)"
+      },
+      "url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676"
+    },
+    {
+      "title": "Melty Blood: Twi-Lumina",
+      "platforms": "PS5, Switch 2, PS4, Xbox One, Switch, PC",
+      "note": {
+        "es": "22 de abril de 2027",
+        "en": "April 22, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000"
+    },
+    {
+      "title": "Sonic 4 (película)",
+      "platforms": {
+        "es": "Cines",
+        "en": "Cinemas"
+      },
+      "note": {
+        "es": "Marzo de 2027; 19 de marzo según Nintenderos",
+        "en": "March 2027; March 19 per Nintenderos"
+      },
+      "url": "https://www.nintenderos.com/2026/12/la-pelicula-de-sonic-the-hedgehog-anuncia-fecha-de-partida-de-paramount/"
+    },
+    {
+      "title": "New World: Aeternum (cierre)",
+      "platforms": "PS5, Xbox, PC",
+      "note": {
+        "es": "Servicios apagados el 31 de enero de 2027",
+        "en": "Services end January 31, 2027"
+      },
+      "url": "https://www.playstation.com/en-us/games/new-world-aeternum/"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Fans y usuarios reaccionan a las filtraciones de Danganronpa 2×2 y a la promesa de acciones legales.",
+        "en": "Fans and users react to the Danganronpa 2×2 leaks and the promise of legal action."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676"
+      }
+    },
+    {
+      "text": {
+        "es": "Debate sobre la seguridad infantil en Roblox tras el acuerdo con Texas y la demanda de la FTC.",
+        "en": "Debate over child safety on Roblox after the Texas deal and the FTC suit."
+      },
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+      }
+    },
+    {
+      "text": {
+        "es": "La comunidad discute el caso de Steam Deck: precios, memoria y ventas estimadas.",
+        "en": "The community discusses Steam Deck: prices, memory and estimated sales."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/steam-deck-sales-are-estimated-to-have-plummeted-by-around-80-percent-since-the-massive-price-hikes-earlier-this-year-back-of-the-napkin-maths-suggests/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "name": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Queen's Domain",
+      "url": "https://store.steampowered.com/app/1799840/"
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Defilade",
+      "url": "https://store.steampowered.com/app/5246700/"
+    }
+  ]
+}
