@@ -1,0 +1,650 @@
+{
+  "date": "2026-12-28",
+  "headline": {
+    "es": "Doctores contra la violencia hospitalaria de GTA 6 y Microsoft quiere acabar con la espera de shaders en Steam",
+    "en": "Doctors push back on GTA 6 hospital violence as Microsoft aims to end shader waits on Steam"
+  },
+  "intro": {
+    "es": "Lunes de resaca navideña: una carta médica a Rockstar, el interés de Saber por Mass Effect y un crossover de la Tierra Media en Fortnite.",
+    "en": "Post-Christmas Monday: a doctors' letter to Rockstar, Saber's interest in Mass Effect and a Middle-earth crossover in Fortnite."
+  },
+  "stories": [
+    {
+      "id": "medicos-urgencias-piden-rockstar-quitar-violencia-hospitales-gta-6",
+      "category": "juegos",
+      "title": {
+        "es": "Médicos de urgencias piden a Rockstar que retire de GTA 6 las misiones violentas en hospitales",
+        "en": "Emergency doctors ask Rockstar to pull violent hospital missions from GTA 6"
+      },
+      "dek": {
+        "es": "El Colegio Americano de Médicos de Urgencias envió una carta fechada el 15 de diciembre al fundador de Rockstar.",
+        "en": "The American College of Emergency Physicians sent a letter dated December 15 to Rockstar's founder."
+      },
+      "why": {
+        "es": "Es una de las primeras peticiones formales de un colectivo profesional sobre el contenido de GTA 6.",
+        "en": "It is one of the first formal requests from a professional body about GTA 6's content."
+      },
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar"
+        },
+        {
+          "name": "Becker's Hospital Review",
+          "url": "https://www.beckershospitalreview.com/workforce/emergency-physician-group-calls-on-rockstar-to-remove-hospital-violence-in-new-grand-theft-auto-game/"
+        },
+        {
+          "name": "FOX 13",
+          "url": "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence"
+        },
+        {
+          "name": "ACEP",
+          "url": "https://www.acep.org/news/acep-newsroom-articles/12-15-26-acep-urges-removal-of-hospital-violence-from-grand-theft-auto-vi2"
+        }
+      ],
+      "body": {
+        "es": [
+          "El Colegio Americano de Médicos de Urgencias (ACEP) ha pedido a Rockstar que elimine de GTA 6 las misiones con violencia contra personal sanitario y que designe los hospitales de Vice City como «entornos protegidos». La carta, firmada por su presidente, Ryan Stanton, va dirigida a Sam Houser y está fechada el 15 de diciembre.",
+          "La organización, que dice representar a 38.000 miembros, también pide que Rockstar reconozca públicamente la violencia laboral que sufren los sanitarios. Cita una encuesta propia de 2024 según la cual el 91 % de los médicos de urgencias afirma haber sufrido, o conocer a un compañero que sufrió, amenazas o agresiones. Según los medios consultados, Rockstar no había respondido por ahora."
+        ],
+        "en": [
+          "The American College of Emergency Physicians (ACEP) has asked Rockstar to remove missions featuring violence against health care workers from GTA 6 and to designate Vice City's hospitals as \"protected environments.\" The letter, signed by president Ryan Stanton and addressed to Sam Houser, is dated December 15.",
+          "The group, which says it represents 38,000 members, also wants Rockstar to publicly acknowledge workplace violence against health workers. It cites its own 2024 poll, in which 91% of emergency physicians said they or a colleague had been threatened or attacked. According to the outlets consulted, Rockstar had not responded yet."
+        ]
+      }
+    },
+    {
+      "id": "doja-cat-square-enix-final-fantasy-xiv-cuenta-polemica",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/39210/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/39210/capsule_616x353.jpg",
+        "credit": "Square Enix / Steam",
+        "creditUrl": "https://store.steampowered.com/app/39210/"
+      },
+      "title": {
+        "es": "Doja Cat arremete contra Square Enix por problemas con su cuenta y luego pide disculpas",
+        "en": "Doja Cat lashes out at Square Enix over account trouble, then apologizes"
+      },
+      "dek": {
+        "es": "La cantante acusó a la web de la compañía de ser «basura» tras no poder acceder a su cuenta.",
+        "en": "The singer called the company's website \"garbage\" after failing to log in to her account."
+      },
+      "why": {
+        "es": "El episodio ha reabierto las quejas de jugadores de FFXIV sobre el portal de cuentas de Square Enix.",
+        "en": "The episode has reopened FFXIV players' complaints about Square Enix's account portal."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/doja-cat-is-unloading-on-square-enix-your-website-is-so-garbage-2001013923"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic"
+        }
+      ],
+      "body": {
+        "es": [
+          "Entre el 26 y el 27 de diciembre, Doja Cat publicó una serie de mensajes dirigidos a Square Enix en los que exigía recuperar el acceso a su cuenta y calificaba la web de la empresa de «basura». Kotaku vincula el episodio con Final Fantasy XIV, aunque la cantante no detalló la cuenta afectada.",
+          "Según IGN, después se disculpó con la compañía al darse cuenta de que había «caído en un phishing» con un enlace falso; Kotaku, en su crónica, no menciona esa explicación. Varios jugadores aprovecharon para recordar sus propios problemas con el portal Mog Station y los pagos."
+        ],
+        "en": [
+          "Between December 26 and 27, Doja Cat posted a string of messages aimed at Square Enix demanding her account back and calling the company's website \"garbage.\" Kotaku ties the episode to Final Fantasy XIV, though the singer did not specify which account was affected.",
+          "According to IGN, she later apologized to the company after realizing she had been \"phished\" by a fake link; Kotaku's report does not mention that explanation. Several players used the moment to recall their own trouble with the Mog Station portal and payments."
+        ]
+      }
+    },
+    {
+      "id": "saber-interesada-mass-effect-kotor-remake-karch",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/capsule_616x353.jpg",
+        "credit": "Saber Interactive / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2715540/"
+      },
+      "title": {
+        "es": "El CEO de Saber dice que le encantaría estudiar un Mass Effect tras el cierre de BioWare",
+        "en": "Saber's CEO says he'd love to consider a Mass Effect after BioWare's closure"
+      },
+      "dek": {
+        "es": "Matthew Karch asegura que la idea se ha hablado «internamente», sin acuerdo con EA.",
+        "en": "Matthew Karch says the idea has been discussed \"internally,\" with no deal with EA."
+      },
+      "why": {
+        "es": "Son solo declaraciones de interés: no hay proyecto ni acuerdo anunciado.",
+        "en": "These are statements of interest only: no project or deal has been announced."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect"
+        },
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/"
+        },
+        {
+          "name": "GamesRadar",
+          "url": "https://www.gamesradar.com/games/mass-effect/star-wars-kotor-remake-devs-discussed-reviving-mass-effect-ceo-says-but-itd-need-to-be-done-respectfully-with-the-help-of-experts/"
+        },
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/malditos-nerds/2026/12/23/saber-interactive-evalua-recuperar-mass-effect-tras-el-cierre-de-bioware/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Matthew Karch, consejero delegado de Saber Interactive, dijo en una entrevista con Game File que el estudio ha hablado «internamente» de trabajar en Mass Effect y que le encantaría «considerar algo así». Saber desarrolla actualmente el remake de Star Wars: Knights of the Old Republic junto a Lucasfilm Games.",
+          "Karch añadió que cualquier proyecto tendría que hacerse «con respeto» tras el cierre de BioWare por parte de EA, y no confirmó si alguien de su equipo ha contactado con la editora. También apuntó, según la prensa, que un remake de KOTOR II es probable."
+        ],
+        "en": [
+          "Matthew Karch, CEO of Saber Interactive, told Game File that the studio has discussed working on Mass Effect \"internally\" and would \"love to consider something like\" it. Saber is currently developing the Star Wars: Knights of the Old Republic remake with Lucasfilm Games.",
+          "Karch added that any project would have to be done \"respectfully\" after EA's closure of BioWare, and he did not confirm whether anyone on his team has contacted the publisher. Press reports also say he called a KOTOR II remake likely."
+        ]
+      }
+    },
+    {
+      "id": "rumor-intergalactic-naughty-dog-otono-2027",
+      "category": "playstation",
+      "title": {
+        "es": "Rumor: Intergalactic llegaría en otoño de 2027",
+        "en": "Rumor: Intergalactic would launch in Fall 2027"
+      },
+      "dek": {
+        "es": "Bonus XP, citando «varias fuentes», sitúa el juego de Naughty Dog entre septiembre y noviembre.",
+        "en": "Bonus XP, citing \"multiple sources,\" places Naughty Dog's game between September and November."
+      },
+      "why": {
+        "es": "Sony no ha dado fecha: la ficha oficial de PlayStation sigue en «por confirmar».",
+        "en": "Sony has given no date: PlayStation's official page still says \"to be confirmed.\""
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down"
+        },
+        {
+          "name": "PlayStation",
+          "url": "https://www.playstation.com/games/intergalactic-the-heretic-prophet"
+        }
+      ],
+      "body": {
+        "es": [
+          "Según Bonus XP, que cita a «varias fuentes», Intergalactic: The Heretic Prophet saldrá en PS5 en otoño de 2027. Push Square lo interpreta como una ventana entre principios de septiembre y poco antes de Acción de Gracias, y señala que encaja con lo que se esperaba.",
+          "Es un rumor sin confirmar: la página oficial del juego en PlayStation sigue sin fecha. Push Square recuerda que Neil Druckmann prometió una presentación completa en el nuevo año."
+        ],
+        "en": [
+          "According to Bonus XP, citing \"multiple sources,\" Intergalactic: The Heretic Prophet will launch on PS5 in Fall 2027. Push Square reads that as a window from early September to just before Thanksgiving and notes it matches expectations.",
+          "It remains an unconfirmed rumor: the game's official PlayStation page still lists no date. Push Square recalls that Neil Druckmann promised a full reveal in the new year."
+        ]
+      }
+    },
+    {
+      "id": "id-software-perfect-dark-arte-conceptual-stratton",
+      "category": "xbox",
+      "title": {
+        "es": "id Software confirma que exploró un Perfect Dark, pero no pasó del arte conceptual",
+        "en": "id Software confirms it explored a Perfect Dark, but never got past concept art"
+      },
+      "dek": {
+        "es": "Marty Stratton dice que no hubo trabajo jugable y que el estudio no trabaja ahora en esa idea.",
+        "en": "Marty Stratton says there was no gameplay work and the studio isn't working on it now."
+      },
+      "why": {
+        "es": "Aclara un rumor del verano, aunque el rumbo de id tras Doom sigue sin definirse.",
+        "en": "It settles a summer rumor, though id's direction after Doom remains undefined."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026361007/los-creadores-de-doom-confirman-que-se-exploro-la-idea-de-desarrollar-un-nuevo-perfect-dark/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804"
+        }
+      ],
+      "body": {
+        "es": [
+          "Marty Stratton, responsable de id Software, confirmó en una entrevista con IGN que el estudio exploró la idea de hacer un Perfect Dark. Según él, se encargó trabajo a algunos artistas conceptuales, pero no se avanzó nada en jugabilidad y no hay prototipo; la idea partía del director de Doom, Hugo Martin.",
+          "Stratton negó además que id trabaje ahora en Perfect Dark o en un shooter de Fallout, y lo calificó de exploración habitual de ideas. Es un proyecto distinto del reinicio de The Initiative, cancelado en 2025."
+        ],
+        "en": [
+          "Marty Stratton, head of id Software, confirmed in an IGN interview that the studio explored the idea of making a Perfect Dark. He said some concept artists were commissioned, but nothing was done on gameplay and there is no prototype; the idea came from Doom director Hugo Martin.",
+          "Stratton also denied that id is currently working on Perfect Dark or a Fallout shooter, calling it routine idea testing. It is separate from The Initiative's reboot, which was cancelled in 2025."
+        ]
+      }
+    },
+    {
+      "id": "microsoft-advanced-shader-delivery-steam-epic-2027",
+      "category": "pc",
+      "title": {
+        "es": "Microsoft llevará en 2027 su descarga de shaders a Steam y Epic Games Store",
+        "en": "Microsoft plans to bring shader delivery to Steam and Epic Games Store in 2027"
+      },
+      "dek": {
+        "es": "Advanced Shader Delivery evita la compilación de shaders en el primer arranque de un juego.",
+        "en": "Advanced Shader Delivery avoids shader compilation on a game's first launch."
+      },
+      "why": {
+        "es": "Menos esperas y tirones en PC sin cambiar de hardware, en plena subida del precio de la RAM.",
+        "en": "Shorter waits and less stutter on PC without new hardware, amid rising RAM prices."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026361011/con-la-ram-por-las-nubes-microsoft-quiere-que-los-juegos-de-steam-arranquen-mas-rapido-en-tu-pc-actual/"
+        },
+        {
+          "name": "Neowin",
+          "url": "https://neowin.net/news/microsoft-expands-advanced-shader-delivery-hardware-support-as-multi-storefront-rollout-due"
+        },
+        {
+          "name": "DirectX Developer Blog",
+          "url": "https://devblogs.microsoft.com/directx/advanced-shader-delivery-is-available-now-across-hardware"
+        }
+      ],
+      "body": {
+        "es": [
+          "Microsoft quiere extender Advanced Shader Delivery (ASD) a Steam y Epic Games Store durante 2027. La tecnología descarga junto al juego los shaders ya compilados para la gráfica y los drivers del usuario, de modo que se evita la espera del primer arranque y se reducen los tirones.",
+          "Hoy funciona en la Microsoft Store y la app de Xbox para PC con Windows 11 24H2 o posterior y gráficas de AMD, Intel, NVIDIA y Qualcomm, siempre que el desarrollador la implemente. Microsoft cita una reducción del 95 % en Gears of War: E-Day. No hay fecha concreta para Steam."
+        ],
+        "en": [
+          "Microsoft wants to extend Advanced Shader Delivery (ASD) to Steam and the Epic Games Store during 2027. The technology downloads precompiled shaders for the user's GPU and drivers alongside the game, skipping the first-launch wait and reducing stutter.",
+          "Today it works in the Microsoft Store and the Xbox PC app on Windows 11 24H2 or later with AMD, Intel, NVIDIA and Qualcomm GPUs, provided the developer supports it. Microsoft cites a 95% cut in Gears of War: E-Day. No specific date has been given for Steam."
+        ]
+      }
+    },
+    {
+      "id": "sonic-racing-crossworlds-ano-dos-noveno-personaje-gratis",
+      "category": "nintendo",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/capsule_616x353.jpg",
+        "credit": "SEGA / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2486820/"
+      },
+      "title": {
+        "es": "Sonic Racing: CrossWorlds podría sumar un noveno personaje gratuito en su segundo año",
+        "en": "Sonic Racing: CrossWorlds may get a ninth free character in Year Two"
+      },
+      "dek": {
+        "es": "Un gráfico actualizado en Steam añade una casilla más a las ocho ya anunciadas por Sega.",
+        "en": "An updated Steam graphic adds one more slot to the eight Sega announced."
+      },
+      "why": {
+        "es": "La información viene de una imagen de la ficha de Steam, no de un anuncio de Sega.",
+        "en": "The information comes from a Steam page graphic, not a Sega announcement."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/nintendo-switch-2/sonic-racing-crossworlds-recibiria-9-personajes-gratuitos-en-su-segundo-ano-de-contenido-segun-steam/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Sega presentó el segundo año de contenido de Sonic Racing: CrossWorlds con ocho personajes gratuitos, entre ellos Sonic en versión McLaren Racing. El gráfico actualizado de la ficha de Steam muestra ahora nueve casillas.",
+          "Entre ellas figuran Bayonetta y Sonic McLaren (ya disponibles) y Aigis, prevista para febrero de 2027; otras aparecen como rumores sin confirmar y una está marcada con «???». Nintendo Life subraya que no está claro si la novena casilla es un personaje nuevo."
+        ],
+        "en": [
+          "Sega unveiled Year Two of Sonic Racing: CrossWorlds content with eight free characters, including a McLaren Racing version of Sonic. The updated graphic on the Steam page now shows nine slots.",
+          "They include Bayonetta and McLaren Sonic (already out) and Aigis, listed for February 2027; others appear as unconfirmed rumors and one is marked \"???\". Nintendo Life stresses it is unclear whether the ninth slot is a new character."
+        ]
+      }
+    },
+    {
+      "id": "fortnite-senor-de-los-anillos-crossover-31-diciembre",
+      "category": "juegos",
+      "title": {
+        "es": "Fortnite recibe El Señor de los Anillos con Gandalf y un jefe final",
+        "en": "Fortnite gets The Lord of the Rings, with Gandalf and a boss fight"
+      },
+      "dek": {
+        "es": "Epic ha anunciado el crossover, que arrancará el 31 de diciembre.",
+        "en": "Epic has announced the crossover, set to start on December 31."
+      },
+      "why": {
+        "es": "Llega con el tráiler recién estrenado de The Lord of the Rings: The Hunt for Gollum.",
+        "en": "It lands soon after the first trailer for The Lord of the Rings: The Hunt for Gollum."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update"
+        },
+        {
+          "name": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30482/lord-of-the-rings-journeys-into-fortnite-gandalf-aragorn-and-legolas-appear-in-new-trailer"
+        }
+      ],
+      "body": {
+        "es": [
+          "Epic Games ha anunciado un crossover de Fortnite con El Señor de los Anillos que empieza el 31 de diciembre. Gandalf y otros héroes de la Tierra Media llegarán a la tienda de objetos, y Gollum también aparece.",
+          "Según Nintendo Life, el texto promocional habla de derrotar a Sauron, que actúa como jefe, para conseguir el Anillo Único. Otros medios describen parte de ese contenido como filtrado, así que conviene esperar a que Epic detalle el evento."
+        ],
+        "en": [
+          "Epic Games has announced a Fortnite crossover with The Lord of the Rings starting December 31. Gandalf and other Middle-earth heroes will join the Item Shop, and Gollum also features.",
+          "According to Nintendo Life, the promotional text talks about defeating Sauron, who serves as a boss, to earn the One Ring. Other outlets describe part of that content as leaked, so it is worth waiting for Epic to detail the event."
+        ]
+      }
+    },
+    {
+      "id": "path-of-exile-2-sin-crossovers-jonathan-rogers",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/capsule_616x353.jpg",
+        "credit": "Grinding Gear Games / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2694490/"
+      },
+      "title": {
+        "es": "El director de Path of Exile 2 descarta crossovers para no «trivializar» su mundo",
+        "en": "Path of Exile 2's director rules out crossovers to avoid \"trivializing\" its world"
+      },
+      "dek": {
+        "es": "Jonathan Rogers pone como ejemplo a evitar el caso de Magic: The Gathering.",
+        "en": "Jonathan Rogers points to Magic: The Gathering as the example to avoid."
+      },
+      "why": {
+        "es": "Va a contracorriente de una tendencia muy extendida en los juegos como servicio.",
+        "en": "It runs against a trend that is widespread in live-service games."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026361009/el-creador-de-path-of-exile-2-en-contra-de-la-moda-de-los-crossovers-como-los-de-magic-the-gathering/"
+        },
+        {
+          "name": "TechRadar",
+          "url": "https://techradar.com/gaming/six-things-we-learned-about-path-of-exile-2-from-game-director-jonathan-rogers-including-how-there-really-isnt-an-engine-limitation-with-what-the-studio-can-achieve-technically"
+        }
+      ],
+      "body": {
+        "es": [
+          "Jonathan Rogers, director de Grinding Gear Games, afirmó en una entrevista con medios internacionales en Múnich que Path of Exile 2 no tendrá personajes de otros juegos ni ficciones. Su argumento: tras unas pocas colaboraciones, repetir la fórmula acaba convirtiéndola en una broma, y Magic: The Gathering le parece el ejemplo más claro.",
+          "Rogers admite que un cruce con Elden Ring podría gustar por la afinidad entre universos, pero cree que después es difícil parar. No le molesta que personajes de Path of Exile aparezcan en otros juegos."
+        ],
+        "en": [
+          "Jonathan Rogers, director at Grinding Gear Games, said in a roundtable with international press in Munich that Path of Exile 2 will not feature characters from other games or franchises. His argument: after a few collaborations, repeating the formula turns it into a joke, and Magic: The Gathering is the clearest example for him.",
+          "Rogers admits an Elden Ring crossover might go down well given the similar worlds, but thinks it is hard to stop once you start. He is fine with Path of Exile characters appearing in other games."
+        ]
+      }
+    },
+    {
+      "id": "aonuma-switch-2-potencial-sin-explotar-le-figaro",
+      "category": "nintendo",
+      "title": {
+        "es": "Aonuma: Switch 2 «aún tiene mucho potencial sin explotar»",
+        "en": "Aonuma: Switch 2 \"still has a lot of untapped potential\""
+      },
+      "dek": {
+        "es": "El productor de Zelda lo dijo en una entrevista con Le Figaro, sin anunciar ningún juego.",
+        "en": "The Zelda producer said so in an interview with Le Figaro, without announcing any game."
+      },
+      "why": {
+        "es": "Son declaraciones generales: no apuntan a un nuevo Zelda ni a una fecha.",
+        "en": "These are general remarks: they point to no new Zelda or date."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential"
+        },
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/zelda-producer-says-nintendo-switch-2-has-a-lot-of-untapped-potential-future-games/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Eiji Aonuma, productor de la saga Zelda, aseguró en una entrevista con Le Figaro (traducida por Nintendo Everything) que Switch 2 «todavía tiene mucho potencial sin explotar» y que ya piensa en cómo aprovechar mejor sus capacidades en futuros juegos.",
+          "Habló tras trabajar en el remake de Ocarina of Time. Las fuentes consultadas subrayan que no anunció ningún título ni fecha."
+        ],
+        "en": [
+          "Eiji Aonuma, producer of the Zelda series, told Le Figaro (translated by Nintendo Everything) that Switch 2 \"still has a lot of untapped potential\" and that he is already thinking about how to make better use of its capabilities in future games.",
+          "He spoke after working on the Ocarina of Time remake. The sources consulted stress that he announced no title or date."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Atlus prepara celebraciones por los 35 años de Shin Megami Tensei en 2027, sin detallar lanzamientos.",
+        "en": "Atlus plans celebrations for Shin Megami Tensei's 35th anniversary in 2027, with no releases detailed."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "Marvelous reconfirma que Rune Factory 6 sigue en producción y pide esperar «un poco más».",
+        "en": "Marvelous reconfirms Rune Factory 6 is still in production and asks fans to wait \"just a little longer.\""
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6"
+      }
+    },
+    {
+      "text": {
+        "es": "Katsura Hashino, director de Persona y Metaphor, dice que trabaja en un nuevo RPG en fase temprana y que «todavía falta bastante» para anunciarlo.",
+        "en": "Persona and Metaphor director Katsura Hashino says he is working on a new RPG at an early stage and that it is \"still a way off\" from being announced."
+      },
+      "source": {
+        "name": "Nintenderos",
+        "url": "https://www.nintenderos.com/2026/12/katsura-hashino-director-de-persona-3-persona-4-persona-5-y-metaphor-refantazio-confirma-que-trabaja-en-un-nuevo-rpg-de-atlus/"
+      }
+    },
+    {
+      "text": {
+        "es": "Ever Fables, aventura de cuento oscuro del estudio vietnamita NorthStar Games, llegará a PS5, Xbox Series, Switch 2 y PC sin fecha.",
+        "en": "Ever Fables, a dark fairy-tale adventure from Vietnam's NorthStar Games, is coming to PS5, Xbox Series, Switch 2 and PC with no date."
+      },
+      "source": {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc"
+      }
+    },
+    {
+      "text": {
+        "es": "Gundam Blitz Order, juego móvil de Bandai Namco que reúne mechas de varias series, abre el prerregistro y saldrá el 28 de febrero de 2027.",
+        "en": "Gundam Blitz Order, Bandai Namco's mobile game gathering mechs from several series, opens pre-registration and launches February 28, 2027."
+      },
+      "source": {
+        "name": "3DJuegos",
+        "url": "https://www.3djuegos.com/manga-anime/noticias/despues-decadas-anime-gundam-quiere-reunir-sus-distintas-series-nuevo-videojuego"
+      }
+    },
+    {
+      "text": {
+        "es": "En Fable no hay tope de matrimonios, pero las infidelidades tienen consecuencias y un divorcio puede costarte la mitad del oro, según Ralph Fulton.",
+        "en": "Fable has no cap on marriages, but affairs have consequences and a divorce can cost you half your gold, according to Ralph Fulton."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/you-can-marry-as-many-people-as-you-want-in-fable-as-long-as-you-can-afford-all-of-the-divorces-2001013917"
+      }
+    },
+    {
+      "text": {
+        "es": "Bobby Moynihan, voz de Cal Hampton en GTA 6, cuenta que Rockstar le pidió borrar una selfie con el traje de captura de movimiento.",
+        "en": "Bobby Moynihan, voice of Cal Hampton in GTA 6, says Rockstar asked him to delete a selfie in his motion-capture suit."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949"
+      }
+    },
+    {
+      "text": {
+        "es": "Rob Nelson (Rockstar North) cuenta que el vacío tras acabar GTA 4 influyó en cómo GTA 6 trata el final de su historia principal.",
+        "en": "Rob Nelson (Rockstar North) says the emptiness after finishing GTA 4 shaped how GTA 6 handles the end of its main story."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026361006/rockstar-explica-por-que-el-final-de-gta-4-le-hizo-cambiar-una-importante-decision-de-diseno-en-gta-6/"
+      }
+    },
+    {
+      "text": {
+        "es": "VRChat marca un nuevo récord de jugadores simultáneos en Steam durante las fiestas.",
+        "en": "VRChat sets a new all-time concurrent player record on Steam over the holidays."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/"
+      }
+    },
+    {
+      "text": {
+        "es": "Nintendo recuerda que se pueden usar «passkeys» en la Cuenta Nintendo para evitar accesos no autorizados.",
+        "en": "Nintendo reminds users they can use passkeys on a Nintendo Account to block unauthorized access."
+      },
+      "source": {
+        "name": "Nintenderos",
+        "url": "https://www.nintenderos.com/2026/12/nintendo-recuerda-el-uso-de-passkeys-en-las-cuentas-nintendo-para-frenar-accesos-no-autorizados/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "The Lord of the Rings en Fortnite",
+      "platforms": "Fortnite",
+      "note": {
+        "es": "31 de diciembre",
+        "en": "December 31"
+      },
+      "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update"
+    },
+    {
+      "title": "Danganronpa 2×2",
+      "platforms": "Switch 2, Switch, PS5, Xbox Series, PC",
+      "note": {
+        "es": "Enero de 2027 (13 o 14 según la fuente)",
+        "en": "January 2027 (13th or 14th depending on source)"
+      },
+      "url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676"
+    },
+    {
+      "title": "Bringer (alfa técnica móvil)",
+      "platforms": "Android",
+      "note": {
+        "es": "Enero de 2027; abierto el registro",
+        "en": "January 2027; sign-ups open"
+      },
+      "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027"
+    },
+    {
+      "title": "Aigis en Sonic Racing: CrossWorlds",
+      "platforms": "Switch 2, Switch, PS5, Xbox, PC",
+      "note": {
+        "es": "Febrero de 2027 según la ficha de Steam",
+        "en": "February 2027 per the Steam page"
+      },
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected"
+    },
+    {
+      "title": "Gundam Blitz Order",
+      "platforms": "Móviles",
+      "note": {
+        "es": "28 de febrero de 2027",
+        "en": "February 28, 2027"
+      },
+      "url": "https://www.3djuegos.com/manga-anime/noticias/despues-decadas-anime-gundam-quiere-reunir-sus-distintas-series-nuevo-videojuego"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Los jugadores de FFXIV comparten sus quejas sobre el portal de cuentas tras la polémica de Doja Cat con Square Enix.",
+        "en": "FFXIV players share their gripes about the account portal after Doja Cat's spat with Square Enix."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/doja-cat-is-unloading-on-square-enix-your-website-is-so-garbage-2001013923"
+      }
+    },
+    {
+      "text": {
+        "es": "Debate sobre si los videojuegos deben contener violencia contra sanitarios tras la carta de los médicos de urgencias a Rockstar.",
+        "en": "Debate over whether games should depict violence against health workers after emergency doctors' letter to Rockstar."
+      },
+      "source": {
+        "name": "Becker's Hospital Review",
+        "url": "https://www.beckershospitalreview.com/workforce/emergency-physician-group-calls-on-rockstar-to-remove-hospital-violence-in-new-grand-theft-auto-game/"
+      }
+    },
+    {
+      "text": {
+        "es": "La comunidad de Sonic Racing: CrossWorlds especula con los personajes del segundo año a partir del gráfico de Steam.",
+        "en": "The Sonic Racing: CrossWorlds community speculates about Year Two characters from the Steam graphic."
+      },
+      "source": {
+        "name": "Nintenderos",
+        "url": "https://www.nintenderos.com/nintendo-switch-2/sonic-racing-crossworlds-recibiria-9-personajes-gratuitos-en-su-segundo-ano-de-contenido-segun-steam/"
+      }
+    },
+    {
+      "text": {
+        "es": "Crossovers sí o no: el rechazo del director de Path of Exile 2 reabre la discusión sobre las colaboraciones en juegos.",
+        "en": "Crossovers or not: Path of Exile 2's director rejecting them reopens the debate on in-game collaborations."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026361009/el-creador-de-path-of-exile-2-en-contra-de-la-moda-de-los-crossovers-como-los-de-magic-the-gathering/"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "name": "Bodycam",
+      "url": "https://store.steampowered.com/app/2406770/"
+    },
+    {
+      "name": "Queen's Domain",
+      "url": "https://store.steampowered.com/app/1799840/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890/"
+    }
+  ]
+}
