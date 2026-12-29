@@ -1,0 +1,710 @@
+{
+  "date": "2026-12-29",
+  "headline": {
+    "es": "Sony admite que puede entrenar IA con datos de PlayStation y Nintendo toma el control de PUX",
+    "en": "Sony says it may train AI on PlayStation data as Nintendo takes control of PUX"
+  },
+  "intro": {
+    "es": "Martes de política de privacidad y de movimientos corporativos: la letra pequeña de Sony, la compra de Nintendo y el millón de Mortal Shell II.",
+    "en": "A day of privacy fine print and corporate moves: Sony's policy, Nintendo's acquisition and Mortal Shell II's million."
+  },
+  "stories": [
+    {
+      "id": "sony-politica-privacidad-playstation-entrenar-ia-datos-jugadores",
+      "category": "playstation",
+      "title": {
+        "es": "Sony avisa de que puede usar datos de PlayStation para entrenar IA",
+        "en": "Sony notifies users it may use PlayStation data to train AI"
+      },
+      "dek": {
+        "es": "La política de privacidad ya está en vigor desde el 29 de septiembre, pero el correo a los usuarios llegó en Navidad.",
+        "en": "The privacy policy has applied since September 29, but the email to users only arrived around Christmas."
+      },
+      "why": {
+        "es": "Es una cláusula amplia, sin detallar qué datos se usan, y con una vía de oposición que depende de la legislación local.",
+        "en": "The clause is broad, doesn't specify which data is used, and any right to object depends on local law."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/sony-updates-playstation-privacy-policy-to-retroactively-allow-for-the-developing-and-training-of-ai-and-users-seemingly-cant-opt-out-2001014144"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026362022/sony-utiliza-tus-datos-personales-para-el-desarrollo-y-el-entrenamiento-de-la-ia-desde-finales-de-septiembre/"
+        },
+        {
+          "name": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
+        }
+      ],
+      "body": {
+        "es": [
+          "Sony ha empezado a enviar a los usuarios de PlayStation un aviso sobre su nueva política de privacidad, que según el propio correo entró en vigor el 29 de septiembre de 2026. El texto permite usar información personal para desarrollar y optimizar tecnologías, incluido el «desarrollo y entrenamiento» de modelos de inteligencia artificial y aprendizaje automático. Según los medios consultados, los correos empezaron a llegar hacia el 26 de diciembre.",
+          "La política no concreta qué datos se emplean ni qué tecnologías se desarrollan, y dice que Sony no vende datos de clientes. Push Square señala que no hay una opción específica de rechazo en la lista de preferencias; Kotaku apunta que la versión británica menciona el derecho a restringir el tratamiento «en algunas circunstancias» previstas por la ley, y que su intento de usar esa vía dio un error de conexión. Sony no ha hecho declaraciones adicionales en las fuentes consultadas."
+        ],
+        "en": [
+          "Sony has begun emailing PlayStation users about a new privacy policy that, according to the email itself, took effect on September 29, 2026. The text allows personal information to be used to develop and optimize technologies, including \"developing and training\" artificial intelligence and machine learning models. Per the outlets consulted, the emails started arriving around December 26.",
+          "The policy doesn't say which data is used or which technologies are being built, and states that Sony does not sell customer data. Push Square notes there is no specific opt-out among the listed choices; Kotaku points out the UK version mentions a right to restrict processing \"in some circumstances\" defined by law, and that its attempt to use that route returned a connection error. Sony hasn't made further statements in the sources consulted."
+        ]
+      }
+    },
+    {
+      "id": "nintendo-compra-pux-corporation-70-por-ciento-filial",
+      "category": "industria",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Nintendo_Headquarters_in_Kyoto.jpg/1280px-Nintendo_Headquarters_in_Kyoto.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Nintendo_Headquarters_in_Kyoto.jpg/960px-Nintendo_Headquarters_in_Kyoto.jpg",
+        "credit": "Insightwm / Wikimedia Commons",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Nintendo_Headquarters_in_Kyoto.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "title": {
+        "es": "Nintendo elevará al 70 % su participación en PUX y la convertirá en filial",
+        "en": "Nintendo to raise its PUX stake to 70%, making it a subsidiary"
+      },
+      "dek": {
+        "es": "Comprará a Morpho un 20,78 % por 210 millones de yenes; el cierre está previsto para el 1 de abril de 2027.",
+        "en": "It will buy 20.78% from Morpho for ¥210 million, with closing set for April 1, 2027."
+      },
+      "why": {
+        "es": "Nintendo asegura el control de un socio tecnológico de reconocimiento de imagen que usa en el desarrollo de sus juegos.",
+        "en": "Nintendo secures control of an image-recognition technology partner it uses in game development."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/nintendo-acquires-pux-corporation"
+        },
+        {
+          "name": "Nintendo",
+          "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/nintendo-compra-pux-corporation"
+        },
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/pux-corporation-to-become-a-consolidated-subsidiary-of-nintendo/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Nintendo ha anunciado un acuerdo para comprar a Morpho 374 acciones de PUX Corporation, un 20,78 % del capital, por 210 millones de yenes (unos 1,3 millones de dólares). Con ello pasará del 49,22 % al 70 % y consolidará a PUX como filial. La operación debe cerrarse el 1 de abril de 2027, sujeta a las condiciones habituales.",
+          "PUX, creada en 2012 dentro de un programa interno de Panasonic, desarrolla software de reconocimiento de imagen y, según Nintendo, sistemas y programas que la compañía usa para hacer sus juegos. Panasonic Holdings mantendrá su 30 %. Nintendo espera un efecto menor en sus resultados."
+        ],
+        "en": [
+          "Nintendo has announced a deal to buy 374 shares of PUX Corporation from Morpho, a 20.78% stake, for ¥210 million (about $1.3 million). That lifts its holding from 49.22% to 70% and makes PUX a consolidated subsidiary. The deal is due to close on April 1, 2027, subject to customary conditions.",
+          "PUX, founded in 2012 through a Panasonic internal venture program, makes image-recognition software and, per Nintendo, systems and software the company uses to develop its games. Panasonic Holdings keeps its 30%. Nintendo expects only a minor impact on its results."
+        ]
+      }
+    },
+    {
+      "id": "pokemon-pokopia-juego-switch-2-mas-descargado-japon-2026",
+      "category": "nintendo",
+      "title": {
+        "es": "Pokémon Pokopia, el juego de Switch 2 más descargado en Japón en 2026",
+        "en": "Pokémon Pokopia was Japan's most-downloaded Switch 2 game of 2026"
+      },
+      "dek": {
+        "es": "Nintendo ha publicado el top 20 de la eShop japonesa: Splatoon Raiders queda segundo.",
+        "en": "Nintendo has published the Japanese eShop top 20, with Splatoon Raiders in second."
+      },
+      "why": {
+        "es": "El ranking mezcla novedades propias con muchos títulos de terceros, señal de un catálogo cada vez más variado.",
+        "en": "The chart mixes first-party releases with plenty of third-party titles, a sign of an increasingly varied catalog."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026362020/ni-zelda-ni-splatoon-pokemon-pokopia-ha-sido-el-juego-de-switch-2-mas-descargado-en-japon-de-2026/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Nintendo ha desvelado los juegos de Switch 2 más descargados en la eShop japonesa durante 2026. Lidera Pokémon Pokopia, lanzado en marzo, seguido de Splatoon Raiders y The Legend of Zelda: Ocarina of Time. Completan el top 5 Fire Emblem: Fortune's Weave y Dragon Quest Monsters 4.",
+          "Más abajo aparecen Dragon Quest VII Reimagined, Mario Kart World (séptimo) y Monster Hunter Wilds (octavo). Según Nintendo Life, Pokopia supera los cinco millones de copias en el mundo y su pase de expansión recibirá una tercera parte en 2027."
+        ],
+        "en": [
+          "Nintendo has revealed the most-downloaded Switch 2 games on Japan's eShop in 2026. Pokémon Pokopia, released in March, leads, followed by Splatoon Raiders and The Legend of Zelda: Ocarina of Time. Fire Emblem: Fortune's Weave and Dragon Quest Monsters 4 round out the top five.",
+          "Further down are Dragon Quest VII Reimagined, Mario Kart World (seventh) and Monster Hunter Wilds (eighth). According to Nintendo Life, Pokopia has sold over five million copies worldwide and its Expansion Pass gets a third part in 2027."
+        ]
+      }
+    },
+    {
+      "id": "demon-slayer-pelicula-ia-103-minutos-retirada-sony",
+      "category": "adaptaciones",
+      "title": {
+        "es": "Retiran una «película» de Demon Slayer hecha con IA tras superar el millón de vistas",
+        "en": "AI-made Demon Slayer \"movie\" pulled after passing a million views"
+      },
+      "dek": {
+        "es": "El vídeo de 103 minutos se publicó el 26 de diciembre y cayó en menos de 48 horas por reclamaciones de derechos.",
+        "en": "The 103-minute video went up on December 26 and was removed in under 48 hours over copyright claims."
+      },
+      "why": {
+        "es": "Reabre el debate sobre las obras de aficionados generadas con IA a partir de propiedades protegidas.",
+        "en": "It reopens the debate over fan works generated with AI from protected properties."
+      },
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/103-minute-ai-generated-demon-slayer-movie-earns-over-a-million-views-before-being-nuked-by-sony-2001014169"
+        },
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds"
+        }
+      ],
+      "body": {
+        "es": [
+          "Un vídeo de 103 minutos presentado como película de aficionados de Demon Slayer, generado con IA y que cubre material que las películas de Ufotable aún no han adaptado, superó el millón de visualizaciones en YouTube antes de ser retirado. Kotaku atribuye las reclamaciones por derechos de autor a Sony Music Entertainment; IGN habla de Sony Pictures, así que las fuentes difieren en qué filial actuó.",
+          "El creador lo define como una animación sin ánimo de lucro, ha respondido públicamente a la retirada y dice que publicará una guía paso a paso sobre cómo se hizo, con las herramientas empleadas."
+        ],
+        "en": [
+          "A 103-minute video presented as a fan-made Demon Slayer movie, generated with AI and covering material Ufotable's films haven't adapted yet, passed a million views on YouTube before being taken down. Kotaku attributes the copyright claims to Sony Music Entertainment, while IGN refers to Sony Pictures, so the sources differ on which Sony arm acted.",
+          "The creator calls it a non-profit fan animation, has responded publicly to the takedown and says they will publish a step-by-step guide on how it was made, including the tools used."
+        ]
+      }
+    },
+    {
+      "id": "mortal-shell-ii-supera-millon-copias-cuatro-meses",
+      "category": "juegos",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/0a4c23b70ced29fac344186ea564dae67c80cfd6/header.jpg",
+        "credit": "Playstack / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2584270/"
+      },
+      "title": {
+        "es": "Mortal Shell II supera el millón de copias vendidas",
+        "en": "Mortal Shell II tops one million copies sold"
+      },
+      "dek": {
+        "es": "Playstack y Cold Symmetry lo anunciaron el 21 de diciembre, unos cuatro meses tras el estreno.",
+        "en": "Playstack and Cold Symmetry announced it on December 21, about four months after launch."
+      },
+      "why": {
+        "es": "Alcanza la cifra seis veces más rápido que el primer juego, que tardó unos tres años.",
+        "en": "It hit the mark about six times faster than the original, which took roughly three years."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million"
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://notebookcheck.net/Mortal-Shell-II-hits-1-million-sales-ahead-of-early-2027-update.1485909.0.html"
+        },
+        {
+          "name": "TechPowerUp",
+          "url": "https://www.techpowerup.com/356098/mortal-shell-2-crosses-1-million-sales-in-4-months"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/mortal-shell-ii-supera-el-millon-de-copias"
+        }
+      ],
+      "body": {
+        "es": [
+          "Mortal Shell II, el soulslike de Cold Symmetry publicado por Playstack, ha superado el millón de copias vendidas en PS5, Xbox Series y PC, según el anuncio del 21 de diciembre. Salió el 20 de agosto y ya había superado las 500.000 unidades en su primer fin de semana.",
+          "Los responsables dicen que lo ha logrado unas seis veces más rápido que el original, que llegó al millón en septiembre de 2023. No han desglosado las ventas por plataforma y preparan una actualización importante para principios de 2027."
+        ],
+        "en": [
+          "Mortal Shell II, the soulslike from Cold Symmetry published by Playstack, has passed one million copies sold across PS5, Xbox Series and PC, per the December 21 announcement. It launched on August 20 and had already topped 500,000 in its opening weekend.",
+          "The team says it got there about six times faster than the original, which reached a million in September 2023. No per-platform breakdown was given, and a major update is planned for early 2027."
+        ]
+      }
+    },
+    {
+      "id": "inazuma-eleven-re-retrasado-sin-fecha-level-5",
+      "category": "juegos",
+      "title": {
+        "es": "Level-5 retrasa Inazuma Eleven RE sin nueva fecha",
+        "en": "Level-5 delays Inazuma Eleven RE with no new date"
+      },
+      "dek": {
+        "es": "El remake del juego de DS ya no saldrá en 2026; la web oficial marca fecha y precio como por decidir.",
+        "en": "The remake of the DS game will no longer launch in 2026; the official site lists date and price as undecided."
+      },
+      "why": {
+        "es": "Es otro aplazamiento para un remake previsto para PC, PS5, Switch y Switch 2.",
+        "en": "It is another delay for a remake planned for PC, PS5, Switch and Switch 2."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date"
+        },
+        {
+          "name": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30433/level-5-delays-inazuma-eleven-re-indefinitely"
+        },
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/inazuma-eleven-re-remake-delayed/"
+        },
+        {
+          "name": "Eurogamer.es",
+          "url": "https://www.eurogamer.es/level-5-retrasa-indefinidamente-el-lanzamiento-de-inazuma-eleven-re"
+        }
+      ],
+      "body": {
+        "es": [
+          "Level-5 anunció el 23 de diciembre que Inazuma Eleven RE, remake del juego de DS de 2008, no llegará en la ventana prevista de 2026. Varios medios hablan de retraso indefinido; lo que consta en las fuentes es que no hay nueva fecha.",
+          "La web oficial indica ahora fecha y precio como pendientes. El juego está en desarrollo para PC, PS5, Switch y Switch 2, y según Eurogamer.es el estudio dice que revisa varios aspectos del título."
+        ],
+        "en": [
+          "Level-5 announced on December 23 that Inazuma Eleven RE, a remake of the 2008 DS game, will not arrive in its planned 2026 window. Several outlets call it an indefinite delay; what the sources actually confirm is that no new date has been set.",
+          "The official website now lists date and price as undecided. The game is in development for PC, PS5, Switch and Switch 2, and per Eurogamer.es the studio says it is reviewing several aspects of the title."
+        ]
+      }
+    },
+    {
+      "id": "yasuda-team-ninja-nuevo-juego-anuncio-2027",
+      "category": "juegos",
+      "title": {
+        "es": "El director de Nioh, Fumihiko Yasuda, espera presentar un juego nuevo en 2027",
+        "en": "Nioh director Fumihiko Yasuda hopes to reveal a new game in 2027"
+      },
+      "dek": {
+        "es": "Lo contó en una serie de entrevistas de Famitsu con creadores japoneses.",
+        "en": "He said so in a Famitsu series of interviews with Japanese creators."
+      },
+      "why": {
+        "es": "Es una aspiración, no un anuncio: no hay título, plataformas ni fecha.",
+        "en": "It is an aspiration rather than an announcement: no title, platforms or date."
+      },
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026362015/team-ninja-anunciara-el-nuevo-juego-del-director-de-nioh-1-y-2-en-2027/"
+        },
+        {
+          "name": "games.gg",
+          "url": "https://games.gg/de/news/team-ninja-fumihiko-yasuda-hofft-auf-enthüllung-eines-neuen-spiels-2027/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Fumihiko Yasuda, responsable de Team Ninja y director de Nioh y Nioh 2, dice que seguirá llevando juegos nuevos a los jugadores en 2027 y que espera poder anunciar un proyecto que lleva varios años dirigiendo. Lo recogen Gematsu a partir de Famitsu y Vandal.",
+          "No se ha revelado el nombre del juego ni si será una entrega de una saga conocida del estudio. Vandal recuerda que Team Ninja viene de lanzar Ninja Gaiden 4 y Nioh 3."
+        ],
+        "en": [
+          "Fumihiko Yasuda, who leads Team Ninja and directed Nioh and Nioh 2, says he will keep delivering new games in 2027 and hopes to reveal a project he has directed for several years. Gematsu reports it from Famitsu, as does Vandal.",
+          "The game's name hasn't been revealed, nor whether it is part of an existing Team Ninja series. Vandal notes the studio is coming off Ninja Gaiden 4 and Nioh 3."
+        ]
+      }
+    },
+    {
+      "id": "pokemon-winds-waves-game-freak-desarrollo-buen-ritmo-2027",
+      "category": "nintendo",
+      "title": {
+        "es": "Game Freak asegura que Pokémon Vientos y Olas avanza a buen ritmo",
+        "en": "Game Freak says Pokémon Winds and Waves is progressing well"
+      },
+      "dek": {
+        "es": "Shigeru Ohmori lo dijo en un reportaje de Famitsu sobre los planes de 182 desarrolladores para 2027.",
+        "en": "Shigeru Ohmori said so in a Famitsu feature on 182 developers' 2027 plans."
+      },
+      "why": {
+        "es": "Es la única confirmación reciente de un juego del que apenas se han dado detalles desde febrero.",
+        "en": "It is the only recent confirmation for a game with few details since February."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026362017/game-freak-lo-confirma-el-desarrollo-de-pokemon-viento-y-oleaje-avanza-a-buen-ritmo/"
+        },
+        {
+          "name": "Tribune.com.pk",
+          "url": "https://tribune.com.pk/story/2647483/game-freak-says-pokemon-winds-and-waves-development-going-strong-amid-leaks"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206"
+        }
+      ],
+      "body": {
+        "es": [
+          "Shigeru Ohmori, de Game Freak, afirma que el desarrollo de Pokémon Vientos y Olas avanza a muy buen ritmo, y que el contenido nuevo del pase de expansión de Pokopia también progresa bien. Lo dijo en Famitsu, según Vandal. El juego, anunciado en febrero de 2026, saldrá en exclusiva para Switch 2 en 2027 sin fecha concreta.",
+          "Vandal supone que la próxima muestra podría ser el Pokémon Presents de finales de febrero, algo que no está confirmado. Kotaku recuerda que Game Freak ha dicho que la serie se alejará del combate por turnos, aunque Pokémon Champions mantendrá ese formato en el terreno competitivo."
+        ],
+        "en": [
+          "Game Freak's Shigeru Ohmori says development of Pokémon Winds and Waves is progressing at a very good pace, and that new Pokopia Expansion Pass content is also going well. He said so in Famitsu, per Vandal. The game, announced in February 2026, is a Switch 2 exclusive due in 2027 with no specific date.",
+          "Vandal speculates the next showing could be the late-February Pokémon Presents, which is unconfirmed. Kotaku recalls Game Freak has said the series will move away from turn-based combat, while Pokémon Champions will keep that format for competitive play."
+        ]
+      }
+    },
+    {
+      "id": "halo-90-millones-unidades-skydance-pelicula-warcraft",
+      "category": "xbox",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/30d8542d35d7919b34e5f5dbe955d04c3f99e6da/header.jpg",
+        "credit": "Xbox Game Studios / Steam",
+        "creditUrl": "https://store.steampowered.com/app/2806050/"
+      },
+      "title": {
+        "es": "Halo supera los 90 millones de copias, según Skydance",
+        "en": "Halo tops 90 million copies sold, per Skydance"
+      },
+      "dek": {
+        "es": "La cifra sale del comunicado del acuerdo de Xbox con Skydance para una película de Halo y una serie de Warcraft.",
+        "en": "The figure comes from the release on Xbox's deal with Skydance for a Halo film and a Warcraft series."
+      },
+      "why": {
+        "es": "Frente a los 81 millones de 2021, la saga habría sumado unos 9 millones, aunque es un cálculo y no hay cifras por juego.",
+        "en": "Versus 81 million in 2021 the series would have added about 9 million, though that is a calculation and no per-game figures exist."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026362008/desvelan-cuanto-ha-vendido-la-saga-halo-desde-antes-del-lanzamiento-de-halo-infinite/"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series"
+        },
+        {
+          "name": "GamesBeat",
+          "url": "https://gamesbeat.com/skydance-and-xbox-partner-on-new-halo-feature-film-and-warcraft-tv-series/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Xbox y Skydance anunciaron a mediados de diciembre que desarrollarán la primera película de Halo y una serie de televisión de Warcraft. El comunicado habla de más de 90 millones de copias vendidas de Halo, contando toda la saga.",
+          "Vandal compara esa cifra con los 81 millones que se conocían antes de Halo Infinite, en 2021, y deduce unos 9 millones más en más de cinco años. Es una estimación del medio: no hay ventas publicadas de Halo Infinite ni de Halo: Campaign Evolved, que salió el 28 de julio de 2026. La película aún no tiene fecha, reparto ni director anunciados."
+        ],
+        "en": [
+          "Xbox and Skydance announced in mid-December that they will develop the first Halo feature film and a Warcraft TV series. The release cites more than 90 million copies of Halo sold across the franchise.",
+          "Vandal compares that figure with the 81 million known before Halo Infinite in 2021 and infers about 9 million more over five-plus years. That is the outlet's own estimate: no sales have been published for Halo Infinite or for Halo: Campaign Evolved, which launched on July 28, 2026. The film has no announced date, cast or director yet."
+        ]
+      }
+    },
+    {
+      "id": "alien-isolation-gratis-epic-games-store-29-diciembre",
+      "category": "pc",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214490/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214490/capsule_616x353.jpg",
+        "credit": "SEGA / Steam",
+        "creditUrl": "https://store.steampowered.com/app/214490/"
+      },
+      "title": {
+        "es": "Epic Games Store regala Alien: Isolation hasta el 29 de diciembre",
+        "en": "Epic Games Store gives away Alien: Isolation until December 29"
+      },
+      "dek": {
+        "es": "La oferta termina a las 17:00 (hora peninsular española).",
+        "en": "The offer ends at 17:00 Spanish peninsular time."
+      },
+      "why": {
+        "es": "El juego se queda para siempre en la biblioteca de quien lo reclame a tiempo.",
+        "en": "It stays in the library of anyone who claims it in time."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026362021/el-mejor-juego-de-alien-ya-puede-ser-tuyo-gratis-y-para-siempre-epic-games-store-regala-alien-isolation/"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/alien-isolation/noticias/buen-regalo-para-pc-te-gusta-terror-date-prisa-reclama-nuevo-juego-gratis-epic-games-porque-pasaras-grande-alien-isolation"
+        }
+      ],
+      "body": {
+        "es": [
+          "Epic Games Store regala Alien: Isolation, el juego de terror de Creative Assembly lanzado en 2014. Se puede reclamar hasta las 17:00 del 29 de diciembre, hora peninsular española, y queda en la biblioteca de forma permanente.",
+          "Vandal menciona que la secuela está prevista para 2027."
+        ],
+        "en": [
+          "Epic Games Store is giving away Alien: Isolation, the horror game released in 2014. It can be claimed until 17:00 on December 29, Spanish peninsular time, and stays in the library permanently.",
+          "Vandal mentions the sequel is planned for 2027."
+        ]
+      }
+    },
+    {
+      "id": "slime-rancher-2-switch-2-13-enero-2027",
+      "category": "indie",
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/library_hero.jpg",
+        "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/capsule_616x353.jpg",
+        "credit": "Monomi Park / Steam",
+        "creditUrl": "https://store.steampowered.com/app/1657630/"
+      },
+      "title": {
+        "es": "Slime Rancher 2 llegará a Switch 2 el 13 de enero de 2027",
+        "en": "Slime Rancher 2 comes to Switch 2 on January 13, 2027"
+      },
+      "dek": {
+        "es": "La versión incluye un juguete de slime exclusivo de Nintendo para usar en el juego.",
+        "en": "The version includes a Nintendo-exclusive slime toy usable in-game."
+      },
+      "why": {
+        "es": "Suma un indie de granjas a un enero ya cargado de debuts en las consolas de Nintendo.",
+        "en": "It adds a farming indie to a January already packed with debuts on Nintendo consoles."
+      },
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy"
+        },
+        {
+          "name": "Nintenderos",
+          "url": "https://www.nintenderos.com/nintendo-switch-2/9-juegos-concretan-sus-debuts-en-nintendo-switch-nintendo-switch-2-slime-rancher-2-rogue-flight-y-mas/"
+        }
+      ],
+      "body": {
+        "es": [
+          "Slime Rancher 2, el juego de granja y exploración de Monomi Park lanzado en otras plataformas, tiene fecha en Switch 2: el 13 de enero de 2027. Había aparecido en el Indie World de octubre.",
+          "Nintendo Life cuenta que la versión incluye un juguete de slime exclusivo, el Glo Glo Squiggle. Nintenderos lo cita entre nueve juegos que concretan sus debuts en las consolas de Nintendo."
+        ],
+        "en": [
+          "Slime Rancher 2, Monomi Park's farming and exploration game already out elsewhere, has a Switch 2 date: January 13, 2027. It had appeared in October's Indie World.",
+          "Nintendo Life says the version includes an exclusive slime toy, the Glo Glo Squiggle. Nintenderos lists it among nine games confirming their debuts on Nintendo consoles."
+        ]
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "text": {
+        "es": "Según IGN, el actor George Anthony Richardson ha demandado a Rockstar por usar supuestamente su imagen en el personaje Boobie de GTA 6.",
+        "en": "According to IGN, actor George Anthony Richardson has sued Rockstar, alleging his likeness was used for the GTA 6 character Boobie."
+      },
+      "source": {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie"
+      }
+    },
+    {
+      "text": {
+        "es": "El actor Michael Jai White, que participa en GTA 6, dice que jugar es «perder el tiempo» y que no piensa jugarlo.",
+        "en": "Michael Jai White, an actor in GTA 6, says gaming is \"wasted time\" and he doesn't plan to play it."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026362023/para-mi-jugar-a-un-videojuego-es-la-definicion-de-perder-el-tiempo-un-actor-de-gta-6-se-niega-jugarlo/"
+      }
+    },
+    {
+      "text": {
+        "es": "Los aficionados critican a Kazunori Yamauchi por compartir una versión de un arte oficial de Gran Turismo generada con IA.",
+        "en": "Fans criticize Kazunori Yamauchi for sharing an AI-generated version of official Gran Turismo art."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026362016/critican-al-creador-de-gran-turismo-por-usar-inteligencia-artificial-para-celebrar-el-aniversario-de-la-saga/"
+      }
+    },
+    {
+      "text": {
+        "es": "Berserk Games admite usar «programación asistida por IA» en Tabletop Simulator, pero niega haber usado arte generado por IA.",
+        "en": "Berserk Games admits using \"AI-assisted programming\" in Tabletop Simulator but denies using AI-generated art."
+      },
+      "source": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/"
+      }
+    },
+    {
+      "text": {
+        "es": "Tres juegos de EA saldrán de Xbox Game Pass Ultimate a principios de 2027, tras actualizarse la lista de EA.",
+        "en": "Three EA games will leave Xbox Game Pass Ultimate in early 2027, after EA updated its listing."
+      },
+      "source": {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/three-ea-games-are-leaving-xbox-game-pass-ultimate-in-early-2027"
+      }
+    },
+    {
+      "text": {
+        "es": "Warhounds reduce su versión de Xbox de 100 GB a 18 GB en una actualización navideña.",
+        "en": "Warhounds cuts its Xbox version from 100GB to 18GB in a Christmas update."
+      },
+      "source": {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/warhounds-dev-cuts-xbox-version-from-100gb-to-18gb-in-major-christmas-update"
+      }
+    },
+    {
+      "text": {
+        "es": "Metroid Ravenous tendrá tarjeta de descarga para Switch 2 con arte lenticular.",
+        "en": "Metroid Ravenous gets a Switch 2 download card with lenticular art."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art"
+      }
+    },
+    {
+      "text": {
+        "es": "PM Studios dice haber convencido a «muchos» socios de evitar las game-key cards en Switch 2.",
+        "en": "PM Studios says it has convinced \"a lot\" of partners to avoid game-key cards on Switch 2."
+      },
+      "source": {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards"
+      }
+    },
+    {
+      "text": {
+        "es": "Square Enix reitera, según Vandal, que Kingdom Hearts 4 llegará en 2027 y será de los más grandes de la saga.",
+        "en": "Square Enix reiterates, per Vandal, that Kingdom Hearts 4 will arrive in 2027 and be among the series' biggest."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026362011/square-enix-insiste-kingdom-hearts-4-sera-uno-de-los-juegos-mas-grandes-de-la-saga-y-llegara-en-2027/"
+      }
+    },
+    {
+      "text": {
+        "es": "Fate/EXTRA Record muestra en un tráiler de casi cuatro minutos su jugabilidad y trajes descargables de pago.",
+        "en": "Fate/EXTRA Record shows nearly four minutes of gameplay and paid costume DLC in a new trailer."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026362018/fateextra-record-muestra-sus-trajes-descargables-de-pago-en-un-gameplay-de-casi-4-minutos-de-gameplay/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "title": "The End of History",
+      "platforms": "PC",
+      "note": {
+        "es": "Sale de acceso anticipado el 11 de enero de 2027",
+        "en": "Leaves Early Access on January 11, 2027"
+      },
+      "url": "https://www.gematsu.com/2026/12/the-end-of-history-launches-january-11-2027"
+    },
+    {
+      "title": "Slime Rancher 2",
+      "platforms": "Switch 2",
+      "note": {
+        "es": "13 de enero de 2027",
+        "en": "January 13, 2027"
+      },
+      "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy"
+    },
+    {
+      "title": "The Lord of the Rings en Fortnite",
+      "platforms": "Fortnite",
+      "note": {
+        "es": "31 de diciembre",
+        "en": "December 31"
+      },
+      "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update"
+    },
+    {
+      "title": "Danganronpa 2×2",
+      "platforms": "Switch 2, Switch, PS5, Xbox Series, PC",
+      "note": {
+        "es": "Enero de 2027",
+        "en": "January 2027"
+      },
+      "url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676"
+    },
+    {
+      "title": "Gundam Blitz Order",
+      "platforms": "Móviles",
+      "note": {
+        "es": "28 de febrero de 2027",
+        "en": "February 28, 2027"
+      },
+      "url": "https://www.3djuegos.com/manga-anime/noticias/despues-decadas-anime-gundam-quiere-reunir-sus-distintas-series-nuevo-videojuego"
+    }
+  ],
+  "social": [
+    {
+      "text": {
+        "es": "Sony, criticada en redes por permitir entrenar IA con datos de jugadores, en una política que ya llevaba meses en vigor.",
+        "en": "Sony faces backlash for allowing AI training on player data, under a policy already months old."
+      },
+      "source": {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training"
+      }
+    },
+    {
+      "text": {
+        "es": "PlayStation, ridiculizada por un consejo en redes sobre tirar la caja de la PS5 que choca con su política de devoluciones.",
+        "en": "PlayStation is mocked over a social post saying it's fine to bin PS5 boxes, at odds with its own return policy."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/playstation-is-now-getting-roasted-over-cardboard-boxes-2001014216"
+      }
+    },
+    {
+      "text": {
+        "es": "Las palabras de Michael Jai White sobre los videojuegos como «tiempo perdido» dividen a los fans de GTA 6.",
+        "en": "Michael Jai White's \"wasted time\" remark about gaming divides GTA 6 fans."
+      },
+      "source": {
+        "name": "Vandal",
+        "url": "https://vandal.elespanol.com/noticia/2026362023/para-mi-jugar-a-un-videojuego-es-la-definicion-de-perder-el-tiempo-un-actor-de-gta-6-se-niega-jugarlo/"
+      }
+    },
+    {
+      "text": {
+        "es": "El vídeo de Demon Slayer hecho con IA reaviva la discusión sobre fan films y derechos.",
+        "en": "The AI-made Demon Slayer video reignites the debate over fan films and copyright."
+      },
+      "source": {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/103-minute-ai-generated-demon-slayer-movie-earns-over-a-million-views-before-being-nuked-by-sony-2001014169"
+      }
+    }
+  ],
+  "steam": [
+    {
+      "name": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "name": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "Queen's Domain",
+      "url": "https://store.steampowered.com/app/1799840/"
+    },
+    {
+      "name": "Schedule I",
+      "url": "https://store.steampowered.com/app/3164500/"
+    },
+    {
+      "name": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870/"
+    },
+    {
+      "name": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200/"
+    }
+  ]
+}
